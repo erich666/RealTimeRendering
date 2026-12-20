@@ -330,7 +330,7 @@ One principle is that even if both objects are moving, only one has to be consid
 <B>Plane/Moving AABB:</B> <I>(location)</I> If the plane's normal is along one of the primary axes, e.g., it is [0 1 0], [0 0 -1], etc., then turn the problem into slab/line segment intersection, similar to plane/moving sphere above. That is, take the thickness of the AABB and make the plane this thick.<br>
 
 <P>
-The general principal of intersecting a moving sphere against an object is to simplify thinking about the problem by making the sphere into a line segment between its center's start and end locations, while "adding" this sphere (a <a href="https://algorist.com/problems/Minkowski_Sum.html">Minkowski sum</a>) to the other object.<br>
+The general principle of intersecting a moving sphere against an object is to simplify thinking about the problem by making the sphere into a line segment between its center's start and end locations, while "adding" this sphere (a <a href="https://algorist.com/problems/Minkowski_Sum.html">Minkowski sum</a>) to the other object.<br>
 <B>Moving Sphere/Sphere:</B> <I>(location)</I> Add the radius of the moving sphere to the static sphere, and treat the moving sphere as a ray. Use this ray to perform ray/sphere intersection. See <a href="https://web.archive.org/web/19991128214140/http://www.gamasutra.com/features/19991018/Gomez_1.htm">Gomez</a> and <a href="http://www.realtimerendering.com/Real-Time_Rendering_4th-Collision_Detection.pdf">RTR4, free Collision Detection chapter</a>..<br>
 <B>Moving Sphere/Triangle:</B> <I>(location)</I> Similar to above, turn the sphere into a ray. The triangle turns into a solid defined by a set of spheres at the vertices, cylinders along the edges, and a slab for the interior of the triangle. See <a href="https://github.com/jrouwe/SweptEllipsoid">Rouw&eacute;'s article and code</a>; <a href="https://www.geometrictools.com/Documentation/IntersectionMovingSphereTriangle.pdf">GTWeb doc</a>; <a href="http://www.realtimerendering.com/Real-Time_Rendering_4th-Collision_Detection.pdf">RTR4, free Collision Detection chapter</a>.; <a href="http://twvideo01.ubm-us.net/o1/vault/gdc2013/slides/822403Gregorius_Dirk_TheSeparatingAxisTest.pdf">Gregorius 2012</a>.<br>
 <B>Moving Sphere/AABB:</B> GTWeb has <a href="https://www.geometrictools.com/Documentation/IntersectionMovingSphereBox.pdf">a more detailed document</a> on this topic. <I>(boolean)</I> A conservative test (i.e., no false misses, but can give false hits when there actually is no overlap) is to make the AABB move, so forming a <a href="http://www.realtimerendering.com/downloads/shaft.zip">shaft</a> (<a href="http://www.erichaines.com/ShaftCulling.pdf">paper</a>) between the beginning and ending position of the AABB. Test the static sphere with shaft testing.<br>
@@ -395,8 +395,8 @@ Many of the non-curved objects which are moving can be treated as forming <a hre
 Scalar values are lowercase italic: <I>a, n, t</I>. Vectors are lowercase bold: <B>p, v, x</B>. Matrices are uppercase bold: <B>M, T</B>. "X" denotes a cross product, "^2" means "squared", "||<B>x</B>||" means the length of vector <B>x</B>.
 
 
-<P><font size="+1">
-<B>Ray/ray:</B></font> <I>(after Goldman, Graphics Gems; see his article for the derivation)</I> Define each ray by an origin <B>o</B> and a normalized (unit vector) direction <B>d</B>. The two lines are then<P>
+<P><span style="font-size:large">
+<B>Ray/ray:</B></span> <I>(after Goldman, Graphics Gems; see his article for the derivation)</I> Define each ray by an origin <B>o</B> and a normalized (unit vector) direction <B>d</B>. The two lines are then<P>
 
 <I>L1(t1)</I> = <B>o1</B> + <B>d1</B>*<I>t1</I><BR>
 <I>L2(t2)</I> = <B>o2</B> + <B>d2</B>*<I>t2</I><BR>
