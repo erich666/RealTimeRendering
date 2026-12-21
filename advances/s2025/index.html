@@ -1,0 +1,3027 @@
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=ProgId content=Word.Document>
+<meta name=Generator content="Microsoft Word 15">
+<meta name=Originator content="Microsoft Word 15">
+<link rel=File-List href="index_files/filelist.xml">
+<link rel=Edit-Time-Data href="index_files/editdata.mso">
+<!--[if !mso]>
+<style>
+v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+w\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+</style>
+<![endif]-->
+<title>Advances in Real-Time Rendering in Games, SIGGRAPH 2025 - Celebrating 20
+years!</title>
+<!--[if gte mso 9]><xml>
+ <o:DocumentProperties>
+  <o:Author>Tatarchuk, Natasha</o:Author>
+  <o:Keywords>Gaming &amp; Interactive, games, rendering, geometry, megalights, Activision, Epic games, geometry, lighting, ReStir, HypeHype, Ubisoft, id Software, NVIDIA</o:Keywords>
+  <o:LastAuthor>Tatarchuk, Natasha</o:LastAuthor>
+  <o:Revision>19</o:Revision>
+  <o:TotalTime>64</o:TotalTime>
+  <o:Created>2025-08-05T06:24:00Z</o:Created>
+  <o:LastSaved>2025-09-30T00:58:00Z</o:LastSaved>
+  <o:Pages>17</o:Pages>
+  <o:Words>3339</o:Words>
+  <o:Characters>19803</o:Characters>
+  <o:Lines>430</o:Lines>
+  <o:Paragraphs>122</o:Paragraphs>
+  <o:CharactersWithSpaces>23020</o:CharactersWithSpaces>
+  <o:Version>16.00</o:Version>
+ </o:DocumentProperties>
+ <o:OfficeDocumentSettings>
+  <o:AllowPNG/>
+ </o:OfficeDocumentSettings>
+</xml><![endif]-->
+<link rel=themeData href="index_files/themedata.thmx">
+<link rel=colorSchemeMapping href="index_files/colorschememapping.xml">
+<!--[if gte mso 9]><xml>
+ <w:WordDocument>
+  <w:View>Print</w:View>
+  <w:Zoom>160</w:Zoom>
+  <w:DontDisplayPageBoundaries/>
+  <w:SpellingState>Clean</w:SpellingState>
+  <w:GrammarState>Clean</w:GrammarState>
+  <w:TrackMoves>false</w:TrackMoves>
+  <w:TrackFormatting/>
+  <w:PunctuationKerning/>
+  <w:ValidateAgainstSchemas/>
+  <w:SaveIfXMLInvalid>false</w:SaveIfXMLInvalid>
+  <w:IgnoreMixedContent>false</w:IgnoreMixedContent>
+  <w:AlwaysShowPlaceholderText>false</w:AlwaysShowPlaceholderText>
+  <w:DoNotPromoteQF/>
+  <w:LidThemeOther>EN-US</w:LidThemeOther>
+  <w:LidThemeAsian>X-NONE</w:LidThemeAsian>
+  <w:LidThemeComplexScript>X-NONE</w:LidThemeComplexScript>
+  <w:Compatibility>
+   <w:BreakWrappedTables/>
+   <w:SnapToGridInCell/>
+   <w:WrapTextWithPunct/>
+   <w:UseAsianBreakRules/>
+   <w:DontGrowAutofit/>
+   <w:SplitPgBreakAndParaMark/>
+   <w:EnableOpenTypeKerning/>
+   <w:DontFlipMirrorIndents/>
+   <w:OverrideTableStyleHps/>
+  </w:Compatibility>
+  <w:BrowserLevel>MicrosoftInternetExplorer4</w:BrowserLevel>
+  <m:mathPr>
+   <m:mathFont m:val="Cambria Math"/>
+   <m:brkBin m:val="before"/>
+   <m:brkBinSub m:val="&#45;-"/>
+   <m:smallFrac m:val="off"/>
+   <m:dispDef/>
+   <m:lMargin m:val="0"/>
+   <m:rMargin m:val="0"/>
+   <m:defJc m:val="centerGroup"/>
+   <m:wrapIndent m:val="1440"/>
+   <m:intLim m:val="subSup"/>
+   <m:naryLim m:val="undOvr"/>
+  </m:mathPr></w:WordDocument>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <w:LatentStyles DefLockedState="false" DefUnhideWhenUsed="false"
+  DefSemiHidden="false" DefQFormat="false" DefPriority="99"
+  LatentStyleCount="376">
+  <w:LsdException Locked="false" Priority="0" QFormat="true" Name="Normal"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 1"/>
+  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="heading 2"/>
+  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="heading 3"/>
+  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="heading 4"/>
+  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="heading 5"/>
+  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="heading 6"/>
+  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="heading 7"/>
+  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="heading 8"/>
+  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="heading 9"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 5"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 6"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 7"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 8"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 9"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 1"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 2"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 3"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 4"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 5"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 6"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 7"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 8"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 9"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Normal Indent"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="footnote text"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="annotation text"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="header"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="footer"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index heading"/>
+  <w:LsdException Locked="false" Priority="35" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="caption"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="table of figures"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="envelope address"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="envelope return"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="footnote reference"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="annotation reference"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="line number"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="page number"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="endnote reference"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="endnote text"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="table of authorities"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="macro"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="toa heading"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Bullet"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Number"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List 5"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Bullet 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Bullet 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Bullet 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Bullet 5"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Number 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Number 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Number 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Number 5"/>
+  <w:LsdException Locked="false" Priority="10" QFormat="true" Name="Title"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Closing"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Signature"/>
+  <w:LsdException Locked="false" Priority="1" SemiHidden="true"
+   UnhideWhenUsed="true" Name="Default Paragraph Font"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text Indent"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Continue"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Continue 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Continue 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Continue 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Continue 5"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Message Header"/>
+  <w:LsdException Locked="false" Priority="11" QFormat="true" Name="Subtitle"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Salutation"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Date"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text First Indent"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text First Indent 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Note Heading"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text Indent 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text Indent 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Block Text"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Hyperlink"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="FollowedHyperlink"/>
+  <w:LsdException Locked="false" Priority="22" QFormat="true" Name="Strong"/>
+  <w:LsdException Locked="false" Priority="20" QFormat="true" Name="Emphasis"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Document Map"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Plain Text"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="E-mail Signature"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Top of Form"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Bottom of Form"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Normal (Web)"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Acronym"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Address"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Cite"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Code"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Definition"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Keyboard"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Preformatted"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Sample"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Typewriter"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Variable"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Normal Table"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="annotation subject"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="No List"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Outline List 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Outline List 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Outline List 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Simple 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Simple 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Simple 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Classic 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Classic 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Classic 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Classic 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Colorful 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Colorful 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Colorful 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Columns 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Columns 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Columns 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Columns 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Columns 5"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 5"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 6"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 7"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 8"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 5"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 6"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 7"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 8"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table 3D effects 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table 3D effects 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table 3D effects 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Contemporary"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Elegant"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Professional"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Subtle 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Subtle 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Web 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Web 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Web 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Balloon Text"/>
+  <w:LsdException Locked="false" Priority="39" Name="Table Grid"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Theme"/>
+  <w:LsdException Locked="false" SemiHidden="true" Name="Placeholder Text"/>
+  <w:LsdException Locked="false" Priority="1" QFormat="true" Name="No Spacing"/>
+  <w:LsdException Locked="false" Priority="60" Name="Light Shading"/>
+  <w:LsdException Locked="false" Priority="61" Name="Light List"/>
+  <w:LsdException Locked="false" Priority="62" Name="Light Grid"/>
+  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1"/>
+  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2"/>
+  <w:LsdException Locked="false" Priority="65" Name="Medium List 1"/>
+  <w:LsdException Locked="false" Priority="66" Name="Medium List 2"/>
+  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1"/>
+  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2"/>
+  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3"/>
+  <w:LsdException Locked="false" Priority="70" Name="Dark List"/>
+  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading"/>
+  <w:LsdException Locked="false" Priority="72" Name="Colorful List"/>
+  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid"/>
+  <w:LsdException Locked="false" Priority="60" Name="Light Shading Accent 1"/>
+  <w:LsdException Locked="false" Priority="61" Name="Light List Accent 1"/>
+  <w:LsdException Locked="false" Priority="62" Name="Light Grid Accent 1"/>
+  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1 Accent 1"/>
+  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2 Accent 1"/>
+  <w:LsdException Locked="false" Priority="65" Name="Medium List 1 Accent 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" Name="Revision"/>
+  <w:LsdException Locked="false" Priority="34" QFormat="true"
+   Name="List Paragraph"/>
+  <w:LsdException Locked="false" Priority="29" QFormat="true" Name="Quote"/>
+  <w:LsdException Locked="false" Priority="30" QFormat="true"
+   Name="Intense Quote"/>
+  <w:LsdException Locked="false" Priority="66" Name="Medium List 2 Accent 1"/>
+  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 1"/>
+  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 1"/>
+  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Accent 1"/>
+  <w:LsdException Locked="false" Priority="70" Name="Dark List Accent 1"/>
+  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading Accent 1"/>
+  <w:LsdException Locked="false" Priority="72" Name="Colorful List Accent 1"/>
+  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid Accent 1"/>
+  <w:LsdException Locked="false" Priority="60" Name="Light Shading Accent 2"/>
+  <w:LsdException Locked="false" Priority="61" Name="Light List Accent 2"/>
+  <w:LsdException Locked="false" Priority="62" Name="Light Grid Accent 2"/>
+  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1 Accent 2"/>
+  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2 Accent 2"/>
+  <w:LsdException Locked="false" Priority="65" Name="Medium List 1 Accent 2"/>
+  <w:LsdException Locked="false" Priority="66" Name="Medium List 2 Accent 2"/>
+  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 2"/>
+  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 2"/>
+  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Accent 2"/>
+  <w:LsdException Locked="false" Priority="70" Name="Dark List Accent 2"/>
+  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading Accent 2"/>
+  <w:LsdException Locked="false" Priority="72" Name="Colorful List Accent 2"/>
+  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid Accent 2"/>
+  <w:LsdException Locked="false" Priority="60" Name="Light Shading Accent 3"/>
+  <w:LsdException Locked="false" Priority="61" Name="Light List Accent 3"/>
+  <w:LsdException Locked="false" Priority="62" Name="Light Grid Accent 3"/>
+  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1 Accent 3"/>
+  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2 Accent 3"/>
+  <w:LsdException Locked="false" Priority="65" Name="Medium List 1 Accent 3"/>
+  <w:LsdException Locked="false" Priority="66" Name="Medium List 2 Accent 3"/>
+  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 3"/>
+  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 3"/>
+  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Accent 3"/>
+  <w:LsdException Locked="false" Priority="70" Name="Dark List Accent 3"/>
+  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading Accent 3"/>
+  <w:LsdException Locked="false" Priority="72" Name="Colorful List Accent 3"/>
+  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid Accent 3"/>
+  <w:LsdException Locked="false" Priority="60" Name="Light Shading Accent 4"/>
+  <w:LsdException Locked="false" Priority="61" Name="Light List Accent 4"/>
+  <w:LsdException Locked="false" Priority="62" Name="Light Grid Accent 4"/>
+  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1 Accent 4"/>
+  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2 Accent 4"/>
+  <w:LsdException Locked="false" Priority="65" Name="Medium List 1 Accent 4"/>
+  <w:LsdException Locked="false" Priority="66" Name="Medium List 2 Accent 4"/>
+  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 4"/>
+  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 4"/>
+  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Accent 4"/>
+  <w:LsdException Locked="false" Priority="70" Name="Dark List Accent 4"/>
+  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading Accent 4"/>
+  <w:LsdException Locked="false" Priority="72" Name="Colorful List Accent 4"/>
+  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid Accent 4"/>
+  <w:LsdException Locked="false" Priority="60" Name="Light Shading Accent 5"/>
+  <w:LsdException Locked="false" Priority="61" Name="Light List Accent 5"/>
+  <w:LsdException Locked="false" Priority="62" Name="Light Grid Accent 5"/>
+  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1 Accent 5"/>
+  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2 Accent 5"/>
+  <w:LsdException Locked="false" Priority="65" Name="Medium List 1 Accent 5"/>
+  <w:LsdException Locked="false" Priority="66" Name="Medium List 2 Accent 5"/>
+  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 5"/>
+  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 5"/>
+  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Accent 5"/>
+  <w:LsdException Locked="false" Priority="70" Name="Dark List Accent 5"/>
+  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading Accent 5"/>
+  <w:LsdException Locked="false" Priority="72" Name="Colorful List Accent 5"/>
+  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid Accent 5"/>
+  <w:LsdException Locked="false" Priority="60" Name="Light Shading Accent 6"/>
+  <w:LsdException Locked="false" Priority="61" Name="Light List Accent 6"/>
+  <w:LsdException Locked="false" Priority="62" Name="Light Grid Accent 6"/>
+  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1 Accent 6"/>
+  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2 Accent 6"/>
+  <w:LsdException Locked="false" Priority="65" Name="Medium List 1 Accent 6"/>
+  <w:LsdException Locked="false" Priority="66" Name="Medium List 2 Accent 6"/>
+  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 6"/>
+  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 6"/>
+  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Accent 6"/>
+  <w:LsdException Locked="false" Priority="70" Name="Dark List Accent 6"/>
+  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading Accent 6"/>
+  <w:LsdException Locked="false" Priority="72" Name="Colorful List Accent 6"/>
+  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid Accent 6"/>
+  <w:LsdException Locked="false" Priority="19" QFormat="true"
+   Name="Subtle Emphasis"/>
+  <w:LsdException Locked="false" Priority="21" QFormat="true"
+   Name="Intense Emphasis"/>
+  <w:LsdException Locked="false" Priority="31" QFormat="true"
+   Name="Subtle Reference"/>
+  <w:LsdException Locked="false" Priority="32" QFormat="true"
+   Name="Intense Reference"/>
+  <w:LsdException Locked="false" Priority="33" QFormat="true" Name="Book Title"/>
+  <w:LsdException Locked="false" Priority="37" SemiHidden="true"
+   UnhideWhenUsed="true" Name="Bibliography"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="TOC Heading"/>
+  <w:LsdException Locked="false" Priority="41" Name="Plain Table 1"/>
+  <w:LsdException Locked="false" Priority="42" Name="Plain Table 2"/>
+  <w:LsdException Locked="false" Priority="43" Name="Plain Table 3"/>
+  <w:LsdException Locked="false" Priority="44" Name="Plain Table 4"/>
+  <w:LsdException Locked="false" Priority="45" Name="Plain Table 5"/>
+  <w:LsdException Locked="false" Priority="40" Name="Grid Table Light"/>
+  <w:LsdException Locked="false" Priority="46" Name="Grid Table 1 Light"/>
+  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2"/>
+  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3"/>
+  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4"/>
+  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark"/>
+  <w:LsdException Locked="false" Priority="51" Name="Grid Table 6 Colorful"/>
+  <w:LsdException Locked="false" Priority="52" Name="Grid Table 7 Colorful"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="Grid Table 1 Light Accent 1"/>
+  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2 Accent 1"/>
+  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3 Accent 1"/>
+  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4 Accent 1"/>
+  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 1"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="Grid Table 6 Colorful Accent 1"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="Grid Table 7 Colorful Accent 1"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="Grid Table 1 Light Accent 2"/>
+  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2 Accent 2"/>
+  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3 Accent 2"/>
+  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4 Accent 2"/>
+  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 2"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="Grid Table 6 Colorful Accent 2"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="Grid Table 7 Colorful Accent 2"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="Grid Table 1 Light Accent 3"/>
+  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2 Accent 3"/>
+  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3 Accent 3"/>
+  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4 Accent 3"/>
+  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 3"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="Grid Table 6 Colorful Accent 3"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="Grid Table 7 Colorful Accent 3"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="Grid Table 1 Light Accent 4"/>
+  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2 Accent 4"/>
+  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3 Accent 4"/>
+  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4 Accent 4"/>
+  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 4"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="Grid Table 6 Colorful Accent 4"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="Grid Table 7 Colorful Accent 4"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="Grid Table 1 Light Accent 5"/>
+  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2 Accent 5"/>
+  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3 Accent 5"/>
+  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4 Accent 5"/>
+  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 5"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="Grid Table 6 Colorful Accent 5"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="Grid Table 7 Colorful Accent 5"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="Grid Table 1 Light Accent 6"/>
+  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2 Accent 6"/>
+  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3 Accent 6"/>
+  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4 Accent 6"/>
+  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 6"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="Grid Table 6 Colorful Accent 6"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="Grid Table 7 Colorful Accent 6"/>
+  <w:LsdException Locked="false" Priority="46" Name="List Table 1 Light"/>
+  <w:LsdException Locked="false" Priority="47" Name="List Table 2"/>
+  <w:LsdException Locked="false" Priority="48" Name="List Table 3"/>
+  <w:LsdException Locked="false" Priority="49" Name="List Table 4"/>
+  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark"/>
+  <w:LsdException Locked="false" Priority="51" Name="List Table 6 Colorful"/>
+  <w:LsdException Locked="false" Priority="52" Name="List Table 7 Colorful"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="List Table 1 Light Accent 1"/>
+  <w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent 1"/>
+  <w:LsdException Locked="false" Priority="48" Name="List Table 3 Accent 1"/>
+  <w:LsdException Locked="false" Priority="49" Name="List Table 4 Accent 1"/>
+  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark Accent 1"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="List Table 6 Colorful Accent 1"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="List Table 7 Colorful Accent 1"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="List Table 1 Light Accent 2"/>
+  <w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent 2"/>
+  <w:LsdException Locked="false" Priority="48" Name="List Table 3 Accent 2"/>
+  <w:LsdException Locked="false" Priority="49" Name="List Table 4 Accent 2"/>
+  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark Accent 2"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="List Table 6 Colorful Accent 2"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="List Table 7 Colorful Accent 2"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="List Table 1 Light Accent 3"/>
+  <w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent 3"/>
+  <w:LsdException Locked="false" Priority="48" Name="List Table 3 Accent 3"/>
+  <w:LsdException Locked="false" Priority="49" Name="List Table 4 Accent 3"/>
+  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark Accent 3"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="List Table 6 Colorful Accent 3"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="List Table 7 Colorful Accent 3"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="List Table 1 Light Accent 4"/>
+  <w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent 4"/>
+  <w:LsdException Locked="false" Priority="48" Name="List Table 3 Accent 4"/>
+  <w:LsdException Locked="false" Priority="49" Name="List Table 4 Accent 4"/>
+  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark Accent 4"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="List Table 6 Colorful Accent 4"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="List Table 7 Colorful Accent 4"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="List Table 1 Light Accent 5"/>
+  <w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent 5"/>
+  <w:LsdException Locked="false" Priority="48" Name="List Table 3 Accent 5"/>
+  <w:LsdException Locked="false" Priority="49" Name="List Table 4 Accent 5"/>
+  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark Accent 5"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="List Table 6 Colorful Accent 5"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="List Table 7 Colorful Accent 5"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="List Table 1 Light Accent 6"/>
+  <w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent 6"/>
+  <w:LsdException Locked="false" Priority="48" Name="List Table 3 Accent 6"/>
+  <w:LsdException Locked="false" Priority="49" Name="List Table 4 Accent 6"/>
+  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark Accent 6"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="List Table 6 Colorful Accent 6"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="List Table 7 Colorful Accent 6"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Mention"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Smart Hyperlink"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Hashtag"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Unresolved Mention"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Smart Link"/>
+ </w:LatentStyles>
+</xml><![endif]-->
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;
+	mso-font-charset:0;
+	mso-generic-font-family:roman;
+	mso-font-pitch:variable;
+	mso-font-signature:-536869121 1107305727 33554432 0 415 0;}
+@font-face
+	{font-family:Aptos;
+	mso-font-charset:0;
+	mso-generic-font-family:swiss;
+	mso-font-pitch:variable;
+	mso-font-signature:536871559 3 0 0 415 0;}
+@font-face
+	{font-family:Roboto;
+	panose-1:2 0 0 0 0 0 0 0 0 0;
+	mso-font-charset:0;
+	mso-generic-font-family:auto;
+	mso-font-pitch:variable;
+	mso-font-signature:-536870145 1342185563 32 0 415 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-parent:"";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:0in;
+	line-height:105%;
+	mso-pagination:widow-orphan;
+	font-size:11.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Aptos;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;}
+h1
+	{mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-link:"Heading 1 Char";
+	mso-style-next:Normal;
+	margin-top:.25in;
+	margin-right:0in;
+	margin-bottom:4.0pt;
+	margin-left:0in;
+	line-height:105%;
+	mso-pagination:widow-orphan lines-together;
+	page-break-after:avoid;
+	mso-outline-level:1;
+	font-size:20.0pt;
+	font-family:"Aptos Display",sans-serif;
+	mso-ascii-font-family:"Aptos Display";
+	mso-ascii-theme-font:major-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Aptos Display";
+	mso-hansi-theme-font:major-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;
+	font-weight:normal;}
+h2
+	{mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-qformat:yes;
+	mso-style-link:"Heading 2 Char";
+	mso-style-next:Normal;
+	margin-top:8.0pt;
+	margin-right:0in;
+	margin-bottom:4.0pt;
+	margin-left:0in;
+	line-height:105%;
+	mso-pagination:widow-orphan lines-together;
+	page-break-after:avoid;
+	mso-outline-level:2;
+	font-size:16.0pt;
+	font-family:"Aptos Display",sans-serif;
+	mso-ascii-font-family:"Aptos Display";
+	mso-ascii-theme-font:major-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Aptos Display";
+	mso-hansi-theme-font:major-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;
+	font-weight:normal;}
+h3
+	{mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-qformat:yes;
+	mso-style-link:"Heading 3 Char";
+	mso-style-next:Normal;
+	margin-top:8.0pt;
+	margin-right:0in;
+	margin-bottom:4.0pt;
+	margin-left:0in;
+	line-height:105%;
+	mso-pagination:widow-orphan lines-together;
+	page-break-after:avoid;
+	mso-outline-level:3;
+	font-size:14.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;
+	font-weight:normal;}
+h4
+	{mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-qformat:yes;
+	mso-style-link:"Heading 4 Char";
+	mso-style-next:Normal;
+	margin-top:4.0pt;
+	margin-right:0in;
+	margin-bottom:2.0pt;
+	margin-left:0in;
+	line-height:105%;
+	mso-pagination:widow-orphan lines-together;
+	page-break-after:avoid;
+	mso-outline-level:4;
+	font-size:11.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;
+	font-weight:normal;
+	font-style:italic;}
+h5
+	{mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-qformat:yes;
+	mso-style-link:"Heading 5 Char";
+	mso-style-next:Normal;
+	margin-top:4.0pt;
+	margin-right:0in;
+	margin-bottom:2.0pt;
+	margin-left:0in;
+	line-height:105%;
+	mso-pagination:widow-orphan lines-together;
+	page-break-after:avoid;
+	mso-outline-level:5;
+	font-size:11.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;
+	font-weight:normal;}
+h6
+	{mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-qformat:yes;
+	mso-style-link:"Heading 6 Char";
+	mso-style-next:Normal;
+	margin-top:2.0pt;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:0in;
+	line-height:105%;
+	mso-pagination:widow-orphan lines-together;
+	page-break-after:avoid;
+	mso-outline-level:6;
+	font-size:11.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#595959;
+	mso-themecolor:text1;
+	mso-themetint:166;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;
+	font-weight:normal;
+	font-style:italic;}
+p.MsoHeading7, li.MsoHeading7, div.MsoHeading7
+	{mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-qformat:yes;
+	mso-style-link:"Heading 7 Char";
+	mso-style-next:Normal;
+	margin-top:2.0pt;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:0in;
+	line-height:105%;
+	mso-pagination:widow-orphan lines-together;
+	page-break-after:avoid;
+	mso-outline-level:7;
+	font-size:11.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#595959;
+	mso-themecolor:text1;
+	mso-themetint:166;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;}
+p.MsoHeading8, li.MsoHeading8, div.MsoHeading8
+	{mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-qformat:yes;
+	mso-style-link:"Heading 8 Char";
+	mso-style-next:Normal;
+	margin:0in;
+	line-height:105%;
+	mso-pagination:widow-orphan lines-together;
+	page-break-after:avoid;
+	mso-outline-level:8;
+	font-size:11.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#272727;
+	mso-themecolor:text1;
+	mso-themetint:216;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;
+	font-style:italic;}
+p.MsoHeading9, li.MsoHeading9, div.MsoHeading9
+	{mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-qformat:yes;
+	mso-style-link:"Heading 9 Char";
+	mso-style-next:Normal;
+	margin:0in;
+	line-height:105%;
+	mso-pagination:widow-orphan lines-together;
+	page-break-after:avoid;
+	mso-outline-level:9;
+	font-size:11.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#272727;
+	mso-themecolor:text1;
+	mso-themetint:216;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;}
+p.MsoTitle, li.MsoTitle, div.MsoTitle
+	{mso-style-noshow:yes;
+	mso-style-priority:10;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-link:"Title Char";
+	mso-style-next:Normal;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:4.0pt;
+	margin-left:0in;
+	mso-add-space:auto;
+	line-height:normal;
+	mso-pagination:widow-orphan;
+	font-size:28.0pt;
+	font-family:"Aptos Display",sans-serif;
+	mso-ascii-font-family:"Aptos Display";
+	mso-ascii-theme-font:major-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Aptos Display";
+	mso-hansi-theme-font:major-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	letter-spacing:-.5pt;
+	mso-font-kerning:14.0pt;
+	mso-ligatures:standardcontextual;}
+p.MsoTitleCxSpFirst, li.MsoTitleCxSpFirst, div.MsoTitleCxSpFirst
+	{mso-style-noshow:yes;
+	mso-style-priority:10;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-link:"Title Char";
+	mso-style-next:Normal;
+	mso-style-type:export-only;
+	margin:0in;
+	mso-add-space:auto;
+	line-height:normal;
+	mso-pagination:widow-orphan;
+	font-size:28.0pt;
+	font-family:"Aptos Display",sans-serif;
+	mso-ascii-font-family:"Aptos Display";
+	mso-ascii-theme-font:major-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Aptos Display";
+	mso-hansi-theme-font:major-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	letter-spacing:-.5pt;
+	mso-font-kerning:14.0pt;
+	mso-ligatures:standardcontextual;}
+p.MsoTitleCxSpMiddle, li.MsoTitleCxSpMiddle, div.MsoTitleCxSpMiddle
+	{mso-style-noshow:yes;
+	mso-style-priority:10;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-link:"Title Char";
+	mso-style-next:Normal;
+	mso-style-type:export-only;
+	margin:0in;
+	mso-add-space:auto;
+	line-height:normal;
+	mso-pagination:widow-orphan;
+	font-size:28.0pt;
+	font-family:"Aptos Display",sans-serif;
+	mso-ascii-font-family:"Aptos Display";
+	mso-ascii-theme-font:major-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Aptos Display";
+	mso-hansi-theme-font:major-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	letter-spacing:-.5pt;
+	mso-font-kerning:14.0pt;
+	mso-ligatures:standardcontextual;}
+p.MsoTitleCxSpLast, li.MsoTitleCxSpLast, div.MsoTitleCxSpLast
+	{mso-style-noshow:yes;
+	mso-style-priority:10;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-link:"Title Char";
+	mso-style-next:Normal;
+	mso-style-type:export-only;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:4.0pt;
+	margin-left:0in;
+	mso-add-space:auto;
+	line-height:normal;
+	mso-pagination:widow-orphan;
+	font-size:28.0pt;
+	font-family:"Aptos Display",sans-serif;
+	mso-ascii-font-family:"Aptos Display";
+	mso-ascii-theme-font:major-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Aptos Display";
+	mso-hansi-theme-font:major-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	letter-spacing:-.5pt;
+	mso-font-kerning:14.0pt;
+	mso-ligatures:standardcontextual;}
+p.MsoSubtitle, li.MsoSubtitle, div.MsoSubtitle
+	{mso-style-noshow:yes;
+	mso-style-priority:11;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-link:"Subtitle Char";
+	mso-style-next:Normal;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:0in;
+	line-height:105%;
+	mso-pagination:widow-orphan;
+	font-size:14.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#595959;
+	mso-themecolor:text1;
+	mso-themetint:166;
+	letter-spacing:.75pt;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;}
+a:link, span.MsoHyperlink
+	{mso-style-noshow:yes;
+	mso-style-priority:99;
+	color:#467886;
+	mso-themecolor:hyperlink;
+	text-decoration:underline;
+	text-underline:single;}
+a:visited, span.MsoHyperlinkFollowed
+	{mso-style-noshow:yes;
+	mso-style-priority:99;
+	color:#96607D;
+	mso-themecolor:followedhyperlink;
+	text-decoration:underline;
+	text-underline:single;}
+p
+	{mso-style-noshow:yes;
+	mso-style-priority:99;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:0in;
+	line-height:105%;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:Aptos;
+	mso-fareast-theme-font:minor-latin;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;}
+p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
+	{mso-style-noshow:yes;
+	mso-style-priority:34;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:.5in;
+	mso-add-space:auto;
+	line-height:105%;
+	mso-pagination:widow-orphan;
+	font-size:11.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Aptos;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;}
+p.MsoListParagraphCxSpFirst, li.MsoListParagraphCxSpFirst, div.MsoListParagraphCxSpFirst
+	{mso-style-noshow:yes;
+	mso-style-priority:34;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-type:export-only;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	mso-add-space:auto;
+	line-height:105%;
+	mso-pagination:widow-orphan;
+	font-size:11.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Aptos;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;}
+p.MsoListParagraphCxSpMiddle, li.MsoListParagraphCxSpMiddle, div.MsoListParagraphCxSpMiddle
+	{mso-style-noshow:yes;
+	mso-style-priority:34;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-type:export-only;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	mso-add-space:auto;
+	line-height:105%;
+	mso-pagination:widow-orphan;
+	font-size:11.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Aptos;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;}
+p.MsoListParagraphCxSpLast, li.MsoListParagraphCxSpLast, div.MsoListParagraphCxSpLast
+	{mso-style-noshow:yes;
+	mso-style-priority:34;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-type:export-only;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:.5in;
+	mso-add-space:auto;
+	line-height:105%;
+	mso-pagination:widow-orphan;
+	font-size:11.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Aptos;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;}
+p.MsoQuote, li.MsoQuote, div.MsoQuote
+	{mso-style-noshow:yes;
+	mso-style-priority:29;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-link:"Quote Char";
+	mso-style-next:Normal;
+	margin-top:8.0pt;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:0in;
+	text-align:center;
+	line-height:105%;
+	mso-pagination:widow-orphan;
+	font-size:11.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Aptos;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	color:#404040;
+	mso-themecolor:text1;
+	mso-themetint:191;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;
+	font-style:italic;}
+p.MsoIntenseQuote, li.MsoIntenseQuote, div.MsoIntenseQuote
+	{mso-style-noshow:yes;
+	mso-style-priority:30;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-link:"Intense Quote Char";
+	mso-style-next:Normal;
+	margin-top:.25in;
+	margin-right:.6in;
+	margin-bottom:.25in;
+	margin-left:.6in;
+	text-align:center;
+	line-height:105%;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-top-alt:solid #0F4761 .5pt;
+	mso-border-top-themecolor:accent1;
+	mso-border-top-themeshade:191;
+	mso-border-bottom-alt:solid #0F4761 .5pt;
+	mso-border-bottom-themecolor:accent1;
+	mso-border-bottom-themeshade:191;
+	padding:0in;
+	mso-padding-alt:10.0pt 0in 10.0pt 0in;
+	font-size:11.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Aptos;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;
+	font-style:italic;}
+span.MsoIntenseEmphasis
+	{mso-style-priority:21;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;
+	font-style:italic;}
+span.MsoIntenseReference
+	{mso-style-priority:32;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	font-variant:small-caps;
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;
+	letter-spacing:.25pt;
+	font-weight:bold;}
+span.Heading1Char
+	{mso-style-name:"Heading 1 Char";
+	mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Heading 1";
+	mso-ansi-font-size:20.0pt;
+	mso-bidi-font-size:20.0pt;
+	font-family:"Aptos Display",sans-serif;
+	mso-ascii-font-family:"Aptos Display";
+	mso-ascii-theme-font:major-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Aptos Display";
+	mso-hansi-theme-font:major-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;}
+span.Heading2Char
+	{mso-style-name:"Heading 2 Char";
+	mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Heading 2";
+	mso-ansi-font-size:16.0pt;
+	mso-bidi-font-size:16.0pt;
+	font-family:"Aptos Display",sans-serif;
+	mso-ascii-font-family:"Aptos Display";
+	mso-ascii-theme-font:major-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Aptos Display";
+	mso-hansi-theme-font:major-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;}
+span.Heading3Char
+	{mso-style-name:"Heading 3 Char";
+	mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Heading 3";
+	mso-ansi-font-size:14.0pt;
+	mso-bidi-font-size:14.0pt;
+	font-family:"Times New Roman",serif;
+	mso-ascii-font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Times New Roman";
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;}
+span.Heading4Char
+	{mso-style-name:"Heading 4 Char";
+	mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Heading 4";
+	font-family:"Times New Roman",serif;
+	mso-ascii-font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Times New Roman";
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;
+	font-style:italic;}
+span.Heading5Char
+	{mso-style-name:"Heading 5 Char";
+	mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Heading 5";
+	font-family:"Times New Roman",serif;
+	mso-ascii-font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Times New Roman";
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;}
+span.Heading6Char
+	{mso-style-name:"Heading 6 Char";
+	mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Heading 6";
+	font-family:"Times New Roman",serif;
+	mso-ascii-font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Times New Roman";
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#595959;
+	mso-themecolor:text1;
+	mso-themetint:166;
+	font-style:italic;}
+p.msonormal0, li.msonormal0, div.msonormal0
+	{mso-style-name:msonormal;
+	mso-style-noshow:yes;
+	mso-style-priority:99;
+	mso-style-unhide:no;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:0in;
+	line-height:105%;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:Aptos;
+	mso-fareast-theme-font:minor-latin;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;}
+span.Heading7Char
+	{mso-style-name:"Heading 7 Char";
+	mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Heading 7";
+	font-family:"Times New Roman",serif;
+	mso-ascii-font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Times New Roman";
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#595959;
+	mso-themecolor:text1;
+	mso-themetint:166;}
+span.Heading8Char
+	{mso-style-name:"Heading 8 Char";
+	mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Heading 8";
+	font-family:"Times New Roman",serif;
+	mso-ascii-font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Times New Roman";
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#272727;
+	mso-themecolor:text1;
+	mso-themetint:216;
+	font-style:italic;}
+span.Heading9Char
+	{mso-style-name:"Heading 9 Char";
+	mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Heading 9";
+	font-family:"Times New Roman",serif;
+	mso-ascii-font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Times New Roman";
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#272727;
+	mso-themecolor:text1;
+	mso-themetint:216;}
+span.TitleChar
+	{mso-style-name:"Title Char";
+	mso-style-priority:10;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:Title;
+	mso-ansi-font-size:28.0pt;
+	mso-bidi-font-size:28.0pt;
+	font-family:"Aptos Display",sans-serif;
+	mso-ascii-font-family:"Aptos Display";
+	mso-ascii-theme-font:major-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Aptos Display";
+	mso-hansi-theme-font:major-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	letter-spacing:-.5pt;
+	mso-font-kerning:14.0pt;}
+span.SubtitleChar
+	{mso-style-name:"Subtitle Char";
+	mso-style-priority:11;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:Subtitle;
+	mso-ansi-font-size:14.0pt;
+	mso-bidi-font-size:14.0pt;
+	font-family:"Times New Roman",serif;
+	mso-ascii-font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Times New Roman";
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#595959;
+	mso-themecolor:text1;
+	mso-themetint:166;
+	letter-spacing:.75pt;}
+span.QuoteChar
+	{mso-style-name:"Quote Char";
+	mso-style-priority:29;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:Quote;
+	color:#404040;
+	mso-themecolor:text1;
+	mso-themetint:191;
+	font-style:italic;}
+span.IntenseQuoteChar
+	{mso-style-name:"Intense Quote Char";
+	mso-style-priority:30;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Intense Quote";
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;
+	font-style:italic;}
+span.SpellE
+	{mso-style-name:"";
+	mso-spl-e:yes;}
+span.GramE
+	{mso-style-name:"";
+	mso-gram-e:yes;}
+.MsoChpDefault
+	{mso-style-type:export-only;
+	mso-default-props:yes;
+	font-size:10.0pt;
+	mso-ansi-font-size:10.0pt;
+	mso-bidi-font-size:10.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Aptos;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	mso-font-kerning:0pt;
+	mso-ligatures:none;}
+@page WordSection1
+	{size:8.5in 11.0in;
+	margin:1.0in 1.0in 1.0in 1.0in;
+	mso-header-margin:.5in;
+	mso-footer-margin:.5in;
+	mso-paper-source:0;}
+div.WordSection1
+	{page:WordSection1;}
+ /* List Definitions */
+ @list l0
+	{mso-list-id:1277054841;
+	mso-list-template-ids:989991290;}
+@list l0:level1
+	{mso-level-tab-stop:.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l0:level2
+	{mso-level-tab-stop:1.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l0:level3
+	{mso-level-tab-stop:1.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l0:level4
+	{mso-level-tab-stop:2.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l0:level5
+	{mso-level-tab-stop:2.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l0:level6
+	{mso-level-tab-stop:3.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l0:level7
+	{mso-level-tab-stop:3.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l0:level8
+	{mso-level-tab-stop:4.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l0:level9
+	{mso-level-tab-stop:4.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l1
+	{mso-list-id:1607885944;
+	mso-list-template-ids:752017860;}
+ol
+	{margin-bottom:0in;}
+ul
+	{margin-bottom:0in;}
+-->
+</style>
+<!--[if gte mso 10]>
+<style>
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:"Table Normal";
+	mso-tstyle-rowband-size:0;
+	mso-tstyle-colband-size:0;
+	mso-style-noshow:yes;
+	mso-style-priority:99;
+	mso-style-parent:"";
+	mso-padding-alt:0in 5.4pt 0in 5.4pt;
+	mso-para-margin:0in;
+	mso-pagination:widow-orphan;
+	font-size:10.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;}
+table.MsoTableGrid
+	{mso-style-name:"Table Grid";
+	mso-tstyle-rowband-size:0;
+	mso-tstyle-colband-size:0;
+	mso-style-priority:39;
+	mso-style-unhide:no;
+	border:solid windowtext 1.0pt;
+	mso-border-alt:solid windowtext .5pt;
+	mso-padding-alt:0in 5.4pt 0in 5.4pt;
+	mso-border-insideh:.5pt solid windowtext;
+	mso-border-insidev:.5pt solid windowtext;
+	mso-para-margin:0in;
+	mso-pagination:widow-orphan;
+	font-size:11.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;}
+</style>
+<![endif]--><!--[if gte mso 9]><xml>
+ <o:shapedefaults v:ext="edit" spidmax="1029"/>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <o:shapelayout v:ext="edit">
+  <o:idmap v:ext="edit" data="1"/>
+ </o:shapelayout></xml><![endif]-->
+</head>
+
+<body lang=EN-US link="#467886" vlink="#96607D" style='tab-interval:.5in;
+word-wrap:break-word'>
+
+<div class=WordSection1>
+
+<p class=MsoNormal><span style='mso-ligatures:none;mso-no-proof:yes'><!--[if gte vml 1]><v:shapetype
+ id="_x0000_t75" coordsize="21600,21600" o:spt="75" o:preferrelative="t"
+ path="m@4@5l@4@11@9@11@9@5xe" filled="f" stroked="f">
+ <v:stroke joinstyle="miter"/>
+ <v:formulas>
+  <v:f eqn="if lineDrawn pixelLineWidth 0"/>
+  <v:f eqn="sum @0 1 0"/>
+  <v:f eqn="sum 0 0 @1"/>
+  <v:f eqn="prod @2 1 2"/>
+  <v:f eqn="prod @3 21600 pixelWidth"/>
+  <v:f eqn="prod @3 21600 pixelHeight"/>
+  <v:f eqn="sum @0 0 1"/>
+  <v:f eqn="prod @6 1 2"/>
+  <v:f eqn="prod @7 21600 pixelWidth"/>
+  <v:f eqn="sum @8 21600 0"/>
+  <v:f eqn="prod @7 21600 pixelHeight"/>
+  <v:f eqn="sum @10 21600 0"/>
+ </v:formulas>
+ <v:path o:extrusionok="f" gradientshapeok="t" o:connecttype="rect"/>
+ <o:lock v:ext="edit" aspectratio="t"/>
+</v:shapetype><v:shape id="_x0000_i1043" type="#_x0000_t75" style='width:467.25pt;
+ height:141.75pt;visibility:visible;mso-wrap-style:square'>
+ <v:imagedata src="index_files/image001.png" o:title=""/>
+</v:shape><![endif]--><![if !vml]><img width=623 height=189
+src="index_files/image007.png" v:shapes="_x0000_i1043"><![endif]></span></p>
+
+<p class=MsoNormal><span style='mso-ligatures:none;mso-no-proof:yes'><!--[if gte vml 1]><v:shape
+ id="Picture_x0020_2" o:spid="_x0000_i1042" type="#_x0000_t75" style='width:273pt;
+ height:68.25pt;visibility:visible;mso-wrap-style:square'>
+ <v:imagedata src="index_files/image003.jpg" o:title=""/>
+</v:shape><![endif]--><![if !vml]><img width=364 height=91
+src="index_files/image013.jpg" v:shapes="Picture_x0020_2"><![endif]></span></p>
+
+<p class=MsoNormal><span style='mso-ligatures:none;mso-no-proof:yes'><!--[if gte vml 1]><v:shape
+ id="_x0000_i1041" type="#_x0000_t75" style='width:820.5pt;height:1in;
+ visibility:visible;mso-wrap-style:square'>
+ <v:imagedata src="index_files/image006.png" o:title=""/>
+</v:shape><![endif]--><![if !vml]><img width=1094 height=96
+src="index_files/image019.png" v:shapes="_x0000_i1041"><![endif]></span></p>
+
+<h2 style='margin-top:.25in;margin-right:0in;margin-bottom:6.0pt;margin-left:
+0in;line-height:115%'><b><span style='font-family:Roboto'>Course Description<o:p></o:p></span></b></h2>
+
+<p class=MsoNormal><br>
+<span style='font-size:12.0pt;line-height:105%;font-family:Roboto'>Modern video
+games employ a variety of sophisticated algorithms to produce groundbreaking 3D
+rendering pushing the visual boundaries and interactive experience of rich
+environments. This course brings state-of-the-art and production-proven
+rendering techniques for fast, interactive rendering of complex and engaging
+virtual worlds of video games.&nbsp;<o:p></o:p></span></p>
+
+<p class=MsoNormal><span style='font-size:12.0pt;line-height:105%;font-family:
+Roboto'>In 2025, SIGGRAPH will celebrate the 20th anniversary of the Advances
+in Real-Time Rendering in Games program - one of the most enduring and
+influential research innovation forums in computer graphics. Since its
+inception in 2006, the program has served as a launchpad for groundbreaking
+rendering techniques that have fundamentally reshaped how artists, rendering
+engineers and game developers simulate lighting, geometry, and motion in
+real-time applications, especially in video games. <o:p></o:p></span></p>
+
+<p class=MsoNormal><span style='font-size:12.0pt;line-height:105%;font-family:
+Roboto'>From the introduction of physically based shading models and temporal
+antialiasing to breakthroughs in ray tracing and neural-enhanced image quality,
+the Advances in Real-Time Rendering in Games course has consistently
+spotlighted state-of-the-art techniques shaping the evolution of video games,
+virtual productions, architectural visualization, and interactive experiences
+at scale. <o:p></o:p></span></p>
+
+<p class=MsoNormal><span style='font-size:12.0pt;line-height:105%;font-family:
+Roboto'>The 2025 program will feature speakers from leading studios and engine
+teams including Activision, Ubisoft, Epic Games, id Software, <span
+class=SpellE>MachineGames</span>, <span class=SpellE>HypeHype</span>, and
+NVIDIA. As the 20th anniversary of the course, this year will also include a
+special retrospective honoring two decades of innovation, impact and shared
+technical progress in the real-time graphics community. <o:p></o:p></span></p>
+
+<p class=MsoNormal><span style='font-size:12.0pt;line-height:105%;font-family:
+Roboto'>The presenters will cover a wide range of topics, from innovations in
+subsurface scattering and real-time path tracing, new methods for performant
+order-independent transparency, practical ray tracing for large-scale dynamic
+open worlds, efficient multi-platform strand-based hair and fur rendering
+methods, and multiple real-time stochastic direct lighting approaches for many
+lights rendering, targeted from high-end to low-end mobile GPUs, and other
+real-time performance global illumination methods.&nbsp;<o:p></o:p></span></p>
+
+<p class=MsoNormal><span style='font-size:12.0pt;line-height:105%;font-family:
+Roboto'>Whether you’re a rendering engineer, a game developer, or simply
+passionate about real-time visuals, this is the course to attend, if you want
+to see the latest and greatest rendering techniques in production today.<o:p></o:p></span></p>
+
+<h2 style='text-align:justify;mso-pagination:widow-orphan;page-break-after:
+auto'><span style='font-family:Roboto;mso-fareast-font-family:Arial'><a
+href="http://advances.realtimerendering.com/"><b style='mso-bidi-font-weight:
+normal'><span style='font-size:11.0pt;line-height:105%;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto;color:#1155CC'>Previous years’ Advances
+course slides: go here</span></b></a></span><span style='font-family:Roboto;
+mso-fareast-font-family:Roboto;mso-bidi-font-family:Roboto'><o:p></o:p></span></h2>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<h2 style='mso-pagination:widow-orphan;page-break-after:auto'><b
+style='mso-bidi-font-weight:normal'><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'>Syllabus<o:p></o:p></span></b></h2>
+
+<h4 style='margin-top:12.0pt;mso-pagination:widow-orphan;page-break-after:auto'><span
+style='mso-fareast-font-family:Arial'><a
+href="https://s2025.conference-schedule.org/presentation/?id=gensubcur_112&amp;sess=sess352"><b
+style='mso-bidi-font-weight:normal'><span style='font-size:14.0pt;line-height:
+105%;font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto;color:#1155CC'>Advances in Real-Time Rendering in Games: Part I</span></b></a></span><b
+style='mso-bidi-font-weight:normal'><u><span style='font-size:14.0pt;
+line-height:105%;font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto;color:#1155CC'><o:p></o:p></span></u></b></h4>
+
+<h4 style='margin-top:12.0pt;mso-pagination:widow-orphan;page-break-after:auto'><a
+name="_ichn1ffchzw"></a><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto;color:black'>Tuesday, 12 August 2025 9:00 am - 12:15 pm PST <o:p></o:p></span></b></h4>
+
+<p class=MsoNormal><a name="_v6gk55e6h25z"></a><b style='mso-bidi-font-weight:
+normal'><span style='font-family:Roboto;mso-fareast-font-family:Roboto;
+mso-bidi-font-family:Roboto;color:black'>Location: </span></b><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto;color:black'>West Building, Ballroom C<br style='mso-special-character:
+line-break'>
+<![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
+<![endif]></span><span style='mso-fareast-font-family:Arial'><o:p></o:p></span></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'><a href="#intro">Advances in Real-Time Rendering in Games - a 20th Year
+Retrospective, and a Look Ahead</a><br>
+</span></b><span style='font-family:Roboto;mso-fareast-font-family:Roboto;
+mso-bidi-font-family:Roboto'>Natalya Tatarchuk (Activision)<o:p></o:p></span></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'><a href="#avoit">Adaptive Voxel-Based Order-Independent Transparency</a><br>
+</span></b><span style='font-family:Roboto;mso-fareast-font-family:Roboto;
+mso-bidi-font-family:Roboto'>Micha&#322; Drobot (Activision) <b
+style='mso-bidi-font-weight:normal'><o:p></o:p></b></span></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'><a href="#anvil">Ray Tracing the World of <i>Assassin's Creed Shadows</i></a><br>
+</span></b><span style='font-family:Roboto;mso-fareast-font-family:Roboto;
+mso-bidi-font-family:Roboto'>Luc Leblanc (Ubisoft)<br>
+Melino Conte (Ubisoft)<o:p></o:p></span></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'><a href="#hair">Strand-based hair and fur rendering in <i>Indiana Jones
+and the Great Circle</i></a><br>
+</span></b><span style='font-family:Roboto;mso-fareast-font-family:Roboto;
+mso-bidi-font-family:Roboto'>Sergei Kulikov (<span class=SpellE>MachineGames</span>
+Sweden AB)<b style='mso-bidi-font-weight:normal'><o:p></o:p></b></span></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'>Closing Notes for Part I<br>
+</span></b><span style='font-family:Roboto;mso-fareast-font-family:Roboto;
+mso-bidi-font-family:Roboto'>Natalya Tatarchuk (Activision)<o:p></o:p></span></p>
+
+<p class=MsoNormal><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'><o:p>&nbsp;</o:p></span></p>
+
+<h4 style='margin-top:12.0pt;mso-pagination:widow-orphan;page-break-after:auto'><span
+style='mso-fareast-font-family:Arial'><a
+href="https://s2025.conference-schedule.org/presentation/?id=gensubcur_113&amp;sess=sess351"><b
+style='mso-bidi-font-weight:normal'><span style='font-size:14.0pt;line-height:
+105%;font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto;color:#1155CC'>Advances in Real-Time Rendering in Games: Part II</span></b></a></span><b
+style='mso-bidi-font-weight:normal'><u><span style='font-size:14.0pt;
+line-height:105%;font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto;color:#1155CC'><o:p></o:p></span></u></b></h4>
+
+<h4 style='margin-top:12.0pt;mso-pagination:widow-orphan;page-break-after:auto'><b
+style='mso-bidi-font-weight:normal'><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto;color:black'>Tuesday, 12 August 2025, 2:00
+pm - 5:15 pm PST<o:p></o:p></span></b></h4>
+
+<h4 style='margin-top:12.0pt;mso-pagination:widow-orphan;page-break-after:auto'><a
+name="_5vtze72vnki3"></a><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto;color:black'>Location: </span></b><span style='font-family:Roboto;
+mso-fareast-font-family:Roboto;mso-bidi-font-family:Roboto;color:black'>West
+Building, Ballroom C<o:p></o:p></span></h4>
+
+<p class=MsoNormal><span style='font-family:"Arial",sans-serif;mso-fareast-font-family:
+Arial'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'>Welcome and Introduction to Part II<br>
+</span></b><span style='font-family:Roboto;mso-fareast-font-family:Roboto;
+mso-bidi-font-family:Roboto'>Natalya Tatarchuk (Activision)<o:p></o:p></span></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'><a href="#doom">Fast as Hell:<i> idTech8</i> Global Illumination</a><br>
+</span></b><span style='font-family:Roboto;mso-fareast-font-family:Roboto;
+mso-bidi-font-family:Roboto'>Tiago Sousa (id Software)<b style='mso-bidi-font-weight:
+normal'><o:p></o:p></b></span></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'><a href="#hypehype">Stochastic Tile-Based Lighting in <span
+class=SpellE><i>HypeHype</i></span></a><br>
+</span></b><span style='font-family:Roboto;mso-fareast-font-family:Roboto;
+mso-bidi-font-family:Roboto'>Jarkko Lempiäinen (<span class=SpellE>HypeHype</span>)<b
+style='mso-bidi-font-weight:normal'><o:p></o:p></b></span></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'><a href="#nvidia">Real-Time Subsurface Scattering via Hybrid <span
+class=SpellE>ReSTIR</span>-Path-Tracing and Diffusion</a><br>
+</span></b><span style='font-family:Roboto;mso-fareast-font-family:Roboto;
+mso-bidi-font-family:Roboto'>Tanki Zhang (NVIDIA)<b style='mso-bidi-font-weight:
+normal'><o:p></o:p></b></span></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'><a href="#megalights"><span class=SpellE>MegaLights</span>: Stochastic
+Direct Lighting in <i>Unreal Engine 5</i></a><br>
+</span></b><span style='font-family:Roboto;mso-fareast-font-family:Roboto;
+mso-bidi-font-family:Roboto'>Krzysztof Narkowicz (Epic Games)<br>
+Tiago Costa (Epic Games)<b style='mso-bidi-font-weight:normal'><o:p></o:p></b></span></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'>Closing Notes for Advances in Real-Time Rendering in Games, 2024<br>
+</span></b><span style='font-family:Roboto;mso-fareast-font-family:Roboto;
+mso-bidi-font-family:Roboto'>Natalya Tatarchuk (Activision)<o:p></o:p></span></p>
+
+<p class=MsoNormal><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'><o:p>&nbsp;</o:p></span></p>
+
+<h2><span style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'>Prerequisites<o:p></o:p></span></h2>
+
+<p class=MsoNormal><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'><span style='mso-spacerun:yes'> </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-bottom:15.0pt;text-align:justify;line-height:
+135%'><span style='font-family:Roboto;mso-fareast-font-family:Roboto;
+mso-bidi-font-family:Roboto;background:white;mso-highlight:white'>Working
+knowledge of modern real-time graphics APIs like DirectX or Vulkan or Metal and
+a solid basis in commonly used graphics algorithms. Familiarity with the
+concepts of programmable shading and shading languages. Familiarity with
+shipping gaming consoles hardware and software capabilities is a plus but not
+required.<o:p></o:p></span></p>
+
+<h2><a name="_juzthurkcxtm"></a><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'>Intended Audience<o:p></o:p></span></h2>
+
+<p class=MsoNormal><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'><span style='mso-spacerun:yes'> </span><o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-bottom:15.0pt;text-align:justify;line-height:
+135%'><span style='font-family:Roboto;mso-fareast-font-family:Roboto;
+mso-bidi-font-family:Roboto;background:white;mso-highlight:white'>Technical
+practitioners and developers of graphics engines for visualization, games, or
+effects rendering who are interested in interactive rendering.</span><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'><o:p></o:p></span></p>
+
+<h2><a name="_e8ja5f4buvaa"></a><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'>Course Organizer<o:p></o:p></span></h2>
+
+<p class=MsoNormal style='text-align:justify;background:white'><!--[if gte vml 1]><v:shape
+ id="image14.jpg" o:spid="_x0000_s1028" type="#_x0000_t75" alt="A person in a black coat&#10;&#10;Description automatically generated"
+ style='position:absolute;left:0;text-align:left;margin-left:0;margin-top:0;
+ width:127.9pt;height:146pt;z-index:251659264;visibility:visible;
+ mso-wrap-style:square;mso-width-percent:0;mso-height-percent:0;
+ mso-wrap-distance-left:9pt;mso-wrap-distance-top:0;mso-wrap-distance-right:9pt;
+ mso-wrap-distance-bottom:0;mso-position-horizontal:absolute;
+ mso-position-horizontal-relative:text;mso-position-vertical:absolute;
+ mso-position-vertical-relative:text;mso-width-percent:0;mso-height-percent:0;
+ mso-width-relative:page;mso-height-relative:page'>
+ <v:imagedata src="index_files/image005.jpg" o:title="A person in a black coat&#10;&#10;Description automatically generated"/>
+ <w:wrap type="square"/>
+</v:shape><![endif]--><![if !vml]><img width=171 height=195
+src="index_files/image021.jpg" align=left hspace=12
+alt="A person in a black coat&#10;&#10;Description automatically generated"
+v:shapes="image14.jpg"><![endif]><b><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto;color:#212121;background:white;mso-highlight:
+white'>Natalya Tatarchuk </span></b><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto;color:#212121;background:white;mso-highlight:
+white'>is a graphics engineer and rendering enthusiast at heart, currently
+serving as Chief Technology Officer at Activision Publishing. In this role, she
+leads the technology strategy and execution across major Activision
+franchises—including <i>Call of Duty</i>—driving innovation at the intersection
+of cutting-edge tech and game development at scale.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-align:justify;background:white'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto;color:#212121;background:white;mso-highlight:white'>Previously, Natalya
+was Distinguished Technical Fellow and Chief Architect, VP of W&#275;t&#257;
+Tools at Unity, where she advanced state-of-the-art rendering, graphics
+performance, and character creation tools for film and games. Before that, as
+VP of Graphics for the Unity Editor and Engine, she led Unity’s graphics
+initiatives across the real-time rendering stack.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-align:justify;background:white'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto;color:#212121;background:white;mso-highlight:white'>Natalya’s roots in
+AAA game development include nearly a decade at Bungie, where she contributed
+to the groundbreaking visuals and engine architecture for Destiny and the Halo
+franchise—including Halo 3: ODST and Halo: Reach. She led the graphics group and
+contributed to engine development, the visual innovation and cross-platform
+rendering of Destiny franchise (still shipping on that technology even now).<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-align:justify;background:white'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto;color:#212121;background:white;mso-highlight:white'>Earlier in her
+career, she worked at AMD’s Graphics Products Group, where she pushed the
+boundaries of parallel computing and explored advanced real-time graphics
+techniques, graphics hardware design, and next-generation API development.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-align:justify;background:white'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto;color:#212121;background:white;mso-highlight:white'>One of Natalya’s
+passions is fostering knowledge-sharing in the real-time graphics community, as
+she strongly believes that advancing the state of the art is always more
+powerful when done together. For over two decades, she has organized and
+curated some of the industry's most influential technical forums, including the
+<a href="http://advances.realtimerendering.com/">Advances in Real-Time
+Rendering</a>, <a href="http://openproblems.realtimerendering.com/">Open
+Problems in Real-Time Rendering</a>, and Rendering Engine Architecture courses.
+Most recently, she has co-organized <a
+href="https://enginearchitecture.org/org.htm">Rendering Engine Architecture
+conferences</a> with a few gaming industry colleagues.&nbsp;<o:p></o:p></span></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal style='background:white'><span lang=EN style='font-family:
+Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:Roboto;color:red;
+mso-ansi-language:EN'><o:p>&nbsp;</o:p></span></p>
+
+<h2><a name="_gihb4g51ptwv"></a><b style='mso-bidi-font-weight:normal'><span
+style='font-size:17.0pt;line-height:105%;font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'>Talks</span></b><b style='mso-bidi-font-weight:
+normal'><span style='font-size:17.0pt;line-height:105%;font-family:Roboto;
+mso-fareast-font-family:Roboto;mso-bidi-font-family:Roboto;color:windowtext'><o:p></o:p></span></b></h2>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-size:20.0pt;line-height:105%;font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal><a name=intro></a><b style='mso-bidi-font-weight:normal'><span
+style='font-size:20.0pt;line-height:105%;font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'>Advances in Real-Time Rendering in Games -
+a 20th Year Retrospective, and a Look Ahead<o:p></o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'>Abstract</span></b><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'>: This talk provides the context behind the
+history of Advances in Real-Time Rendering in Games course since its inception,
+as well as explaining the goals of what this session aims to achieve. This
+year, the speaker not only further delves into the analysis of current trends
+scene in gamers, player perspectives for video games, and explores what that
+means for trends for gaming technology in rendering and related areas, as well
+as platforms, and beyond, but also builds a retrospective of the last two
+decades of Advances in Real-Time Rendering in Games session, and looks back at
+what the program has introduced and shared w/ the graphics development and
+research community over the years. It’ll be a fun memory lane trip! <o:p></o:p></span></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'>Speaker Bio: </span></b><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'><o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-align:justify;background:white'><!--[if gte vml 1]><v:shape
+ id="Picture_x0020_3" o:spid="_x0000_s1027" type="#_x0000_t75" alt="A person in a black coat&#10;&#10;Description automatically generated"
+ style='position:absolute;left:0;text-align:left;margin-left:0;margin-top:0;
+ width:127.9pt;height:146pt;z-index:251669504;visibility:visible;
+ mso-wrap-style:square;mso-width-percent:0;mso-height-percent:0;
+ mso-wrap-distance-left:9pt;mso-wrap-distance-top:0;mso-wrap-distance-right:9pt;
+ mso-wrap-distance-bottom:0;mso-position-horizontal:absolute;
+ mso-position-horizontal-relative:text;mso-position-vertical:absolute;
+ mso-position-vertical-relative:text;mso-width-percent:0;mso-height-percent:0;
+ mso-width-relative:page;mso-height-relative:page'>
+ <v:imagedata src="index_files/image005.jpg" o:title="A person in a black coat&#10;&#10;Description automatically generated"/>
+ <w:wrap type="square"/>
+</v:shape><![endif]--><![if !vml]><img width=171 height=195
+src="index_files/image023.jpg" align=left hspace=12
+alt="A person in a black coat&#10;&#10;Description automatically generated"
+v:shapes="Picture_x0020_3"><![endif]><b><span style='font-family:Roboto;
+mso-fareast-font-family:Roboto;mso-bidi-font-family:Roboto;color:#212121;
+background:white;mso-highlight:white'>Natalya Tatarchuk </span></b><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto;color:#212121;background:white;mso-highlight:white'>is a graphics engineer
+and rendering enthusiast at heart, currently serving as Chief Technology
+Officer at Activision Publishing. In this role, she leads the technology
+strategy and execution across major Activision franchises—including <i>Call of
+Duty</i>—driving innovation at the intersection of cutting-edge tech and game
+development at scale.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-align:justify;background:white'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto;color:#212121;background:white;mso-highlight:white'>Previously, Natalya
+was Distinguished Technical Fellow and Chief Architect, VP of W&#275;t&#257;
+Tools at Unity, where she advanced state-of-the-art rendering, graphics
+performance, and character creation tools for film and games. Before that, as
+VP of Graphics for the Unity Editor and Engine, she led Unity’s graphics
+initiatives across the real-time rendering stack.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-align:justify;background:white'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto;color:#212121;background:white;mso-highlight:white'>Natalya’s roots in
+AAA game development include nearly a decade at Bungie, where she contributed
+to the groundbreaking visuals and engine architecture for Destiny and the Halo
+franchise—including Halo 3: ODST and Halo: Reach. She led the graphics group and
+contributed to engine development, the visual innovation and cross-platform
+rendering of Destiny franchise (still shipping on that technology even now).<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-align:justify;background:white'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto;color:#212121;background:white;mso-highlight:white'>Earlier in her
+career, she worked at AMD’s Graphics Products Group, where she pushed the
+boundaries of parallel computing and explored advanced real-time graphics
+techniques, graphics hardware design, and next-generation API development.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-align:justify;background:white'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto;color:#212121;background:white;mso-highlight:white'>One of Natalya’s
+passions is fostering knowledge-sharing in the real-time graphics community, as
+she strongly believes that advancing the state of the art is always more
+powerful when done together. For over two decades, she has organized and
+curated some of the industry's most influential technical forums, including the
+<a href="http://advances.realtimerendering.com/">Advances in Real-Time
+Rendering</a>, <a href="http://openproblems.realtimerendering.com/">Open
+Problems in Real-Time Rendering</a>, and Rendering Engine Architecture courses.
+Most recently, she has co-organized <a
+href="https://enginearchitecture.org/org.htm">Rendering Engine Architecture
+conferences</a> with a few gaming industry colleagues.&nbsp;<o:p></o:p></span></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'>Materials</span></b><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto;mso-bidi-font-weight:bold'> (Updated 9/29/2025):
+<a href="content/Advances_s2025_Tatarchuk_partI.pdf">PDF</a> (8 MB)<o:p></o:p></span></p>
+
+<p class=MsoNormal><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto;mso-bidi-font-weight:bold'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal><a name=avoit></a><b style='mso-bidi-font-weight:normal'><span
+style='font-size:20.0pt;line-height:105%;font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-size:20.0pt;line-height:105%;font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'>ADAPTIVE VOXEL-BASED ORDER-INDEPENDENT
+TRANSPARENCY<o:p></o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto;mso-ligatures:none;mso-no-proof:yes'><!--[if gte vml 1]><v:shape id="Picture_x0020_3"
+ o:spid="_x0000_i1040" type="#_x0000_t75" alt="A person in a smokey area&#10;&#10;AI-generated content may be incorrect."
+ style='width:599.25pt;height:337.5pt;visibility:visible;mso-wrap-style:square'>
+ <v:imagedata src="index_files/image017.jpg" o:title="A person in a smokey area&#10;&#10;AI-generated content may be incorrect"/>
+</v:shape><![endif]--><![if !vml]><img border=0 width=799 height=450
+src="index_files/image025.jpg"
+alt="A person in a smokey area&#10;&#10;AI-generated content may be incorrect."
+v:shapes="Picture_x0020_3"><![endif]></span></b><b style='mso-bidi-font-weight:
+normal'><span style='font-family:Roboto;mso-fareast-font-family:Roboto;
+mso-bidi-font-family:Roboto'><o:p></o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'>Abstract</span></b><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'>: Rendering transparent objects and effects
+in real-time with high performance remains a significant challenge in game
+development. This talk explores the journey of the <i>Call of Duty</i>
+rendering engine as it transitioned to order-independent transparency (OIT)
+while supporting active game releases.<o:p></o:p></span></p>
+
+<p class=MsoNormal><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'>Several established algorithms for
+rendering transparency offer varying trade-offs in accuracy, robustness, and
+performance. However, <span class=GramE>none</span> fully met the unique
+requirements of the <i>Call of Duty</i> franchise’s unique requirements, where
+visual accuracy is critical for gameplay and performance is paramount. This
+insight led to the development of a novel OIT technique: <i>Adaptive
+Voxel-Based Order-Independent Transparency (AVBOIT)</i>. <o:p></o:p></span></p>
+
+<p class=MsoNormal><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'>This presentation covers the principles
+behind AVBOIT, its implementation details, and its performance profile across
+various hardware platforms. It also evaluates the advantages and limitations of
+this novel method, providing a balanced perspective on its practical impact.
+The talk includes a comparative analysis with industry-standard transparency
+algorithms and discusses practical applications using existing game content,
+highlighting game-specific challenges and solutions. Finally, it addresses ongoing
+work and potential future extensions for the method.<o:p></o:p></span></p>
+
+<p class=MsoNormal><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'>Speaker Bio: </span></b><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'><o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-align:justify;background:white'><!--[if gte vml 1]><v:shape
+ id="Picture_x0020_2" o:spid="_x0000_s1026" type="#_x0000_t75" style='position:absolute;
+ left:0;text-align:left;margin-left:0;margin-top:4.3pt;width:135.35pt;height:2in;
+ z-index:251663360;visibility:visible;mso-wrap-style:square;
+ mso-width-percent:0;mso-height-percent:0;mso-wrap-distance-left:9pt;
+ mso-wrap-distance-top:0;mso-wrap-distance-right:9pt;
+ mso-wrap-distance-bottom:0;mso-position-horizontal:absolute;
+ mso-position-horizontal-relative:text;mso-position-vertical:absolute;
+ mso-position-vertical-relative:text;mso-width-percent:0;mso-height-percent:0;
+ mso-width-relative:page;mso-height-relative:page'>
+ <v:imagedata src="index_files/image008.png" o:title=""/>
+ <w:wrap type="square"/>
+</v:shape><![endif]--><![if !vml]><img width=180 height=192
+src="index_files/image027.png" align=left hspace=12 v:shapes="Picture_x0020_2"><![endif]><b><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto;color:#212121;background:white;mso-highlight:white'>Michal Drobot</span></b><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto;color:#212121;background:white;mso-highlight:white'>, a Technical Fellow
+at Activision, serves as the Franchise Rendering Director for the<i> Call of
+Dut</i>y series. <o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-align:justify;background:white'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto;color:#212121;background:white;mso-highlight:white'>Over the past
+decade, Michal has driven rendering architecture for seven <i>Call of Duty </i>titles,
+collaborating with Activision studios to bring their creative visions to life.
+Previously, he contributed to the design and optimization of the 3D renderer
+for <i>Far Cry 4</i> at Ubisoft Montreal. Prior to that, he worked at Guerrilla
+Games, where he designed and optimized the rendering pipeline for the
+PlayStation 4 launch title <i>Killzone: Shadow Fall</i>. <o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-align:justify;background:white'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto;color:#212121;background:white;mso-highlight:white'>Michal specializes
+in rendering algorithms, rendering architectures, hardware optimization, and
+low-level performance enhancements.<a name=anvil></a><o:p></o:p></span></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'>Materials</span></b><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto;mso-bidi-font-weight:bold'> (Updated 9/29/2025):
+<a href="content/AVBOIT_SIG2025_MDROBOT-final.pdf">PDF</a> (6 MB)<o:p></o:p></span></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-size:20.0pt;line-height:105%;font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-size:20.0pt;line-height:105%;font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-size:20.0pt;line-height:105%;font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-size:20.0pt;line-height:105%;font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'>RAY TRACING THE WORLD OF <i>ASSASSIN'S
+CREED SHADOWS</i><o:p></o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto;mso-ligatures:none;mso-no-proof:yes'><!--[if gte vml 1]><v:shape id="Picture_x0020_4"
+ o:spid="_x0000_i1039" type="#_x0000_t75" alt="A collage of buildings covered in snow&#10;&#10;AI-generated content may be incorrect."
+ style='width:549.75pt;height:309pt;visibility:visible;mso-wrap-style:square'>
+ <v:imagedata src="index_files/image010.jpg" o:title="A collage of buildings covered in snow&#10;&#10;AI-generated content may be incorrect"/>
+</v:shape><![endif]--><![if !vml]><img border=0 width=733 height=412
+src="index_files/image031.jpg"
+alt="A collage of buildings covered in snow&#10;&#10;AI-generated content may be incorrect."
+v:shapes="Picture_x0020_4"><![endif]></span></b><b style='mso-bidi-font-weight:
+normal'><span style='font-family:Roboto;mso-fareast-font-family:Roboto;
+mso-bidi-font-family:Roboto'><o:p></o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'>Abstract</span></b><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'>: <i>Assassin’s Creed Shadows</i> was
+developed with the Anvil game engine and is set in feudal Japan. For this game,
+we developed a ray-traced global illumination solution supporting large-scale
+dynamic open-worlds and their specificities. We will present the algorithms we
+rely on, the choices made for the foundation of our ray tracing pipeline, the
+reasoning behind them and their detailed performance. The talk will also cover
+the many challenges we faced due to the accurate depiction of this historical period
+such as translucent geometries, thin walls, small windows and large quantities
+of dense vegetation. We will also give insight into the challenges of
+implementing specular reflection inside our global illumination solution in the
+short period given by the delayed launch.<o:p></o:p></span></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'>Speakers Bio: <o:p></o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'><o:p>&nbsp;</o:p></span></b></p>
+
+<table class=MsoTableGrid border=0 cellspacing=0 cellpadding=0
+ style='border-collapse:collapse;border:none;mso-yfti-tbllook:1184;mso-padding-alt:
+ 0in 5.4pt 0in 5.4pt;mso-border-insideh:none;mso-border-insidev:none'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes'>
+  <td width=206 valign=top style='width:2.15in;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;text-align:justify;line-height:
+  normal'><span style='mso-ligatures:none;mso-no-proof:yes'><!--[if gte vml 1]><v:shape
+   id="image14.jpg" o:spid="_x0000_i1038" type="#_x0000_t75" alt="A person smiling for the camera&#10;&#10;AI-generated content may be incorrect."
+   style='width:2in;height:2in;visibility:visible;mso-wrap-style:square'>
+   <v:imagedata src="index_files/image012.jpg" o:title="A person smiling for the camera&#10;&#10;AI-generated content may be incorrect"/>
+  </v:shape><![endif]--><![if !vml]><img border=0 width=192 height=192
+  src="index_files/image039.jpg"
+  alt="A person smiling for the camera&#10;&#10;AI-generated content may be incorrect."
+  v:shapes="image14.jpg"><![endif]></span><b><span style='font-family:Roboto;
+  color:black'><br style='mso-special-character:line-break'>
+  <![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
+  <![endif]><o:p></o:p></span></b></p>
+  </td>
+  <td width=418 valign=top style='width:4.35in;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;text-align:justify;line-height:
+  normal'><b><span style='font-family:Roboto;mso-fareast-font-family:Roboto;
+  mso-bidi-font-family:Roboto;color:#212121;background:white;mso-highlight:
+  white'>Luc Leblanc</span></b><span style='font-family:Roboto;mso-fareast-font-family:
+  Roboto;mso-bidi-font-family:Roboto;color:#212121;background:white;mso-highlight:
+  white'> is a Technical Lead for Anvil’s rendering team specializing in ray
+  tracing and lighting topics. He has a research background from his PhD in
+  addition to 25 years of experience in the rendering field and over 12 years
+  of experience in the video-game industry. Notably, he was the main
+  contributor for global illumination and ray tracing development at Eidos
+  Montreal and for ray-traced specular global illumination on <i>Assassin's
+  Creed Shadows</i> at Ubisoft Montreal.</span><b><span style='font-family:
+  Roboto;color:black'><o:p></o:p></span></b></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:1;mso-yfti-lastrow:yes'>
+  <td width=206 valign=top style='width:2.15in;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;text-align:justify;line-height:
+  normal'><b style='mso-bidi-font-weight:normal'><span style='font-family:Roboto;
+  color:black;mso-ligatures:none;mso-no-proof:yes'><!--[if gte vml 1]><v:shape
+   id="Picture_x0020_5" o:spid="_x0000_i1037" type="#_x0000_t75" alt="A person sitting in a chair&#10;&#10;AI-generated content may be incorrect."
+   style='width:2in;height:2in;visibility:visible;mso-wrap-style:square'>
+   <v:imagedata src="index_files/image014.jpg" o:title="A person sitting in a chair&#10;&#10;AI-generated content may be incorrect"/>
+  </v:shape><![endif]--><![if !vml]><img border=0 width=192 height=192
+  src="index_files/image045.jpg"
+  alt="A person sitting in a chair&#10;&#10;AI-generated content may be incorrect."
+  v:shapes="Picture_x0020_5"><![endif]></span></b><b><span style='font-family:
+  Roboto;color:black'><o:p></o:p></span></b></p>
+  </td>
+  <td width=418 valign=top style='width:4.35in;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;text-align:justify;line-height:
+  normal'><b><span style='font-family:Roboto;color:black'>Melino Conte </span></b><span
+  style='font-family:Roboto;color:black'>is Team Lead and contributor for
+  Anvil’s rendering team specializing in ray tracing and lighting topics. He
+  has 10 years’ experience in the rendering field and 7 years of experience in
+  the video game industry. Melino previously worked on rendering for <i>Marvel's
+  Guardians of the Galaxy</i> title at Eidos Montreal and contributed on the
+  ray tracing topics for <i>Assassin's Creed Shadows</i> at Ubisoft Montreal.<b><o:p></o:p></b></span></p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'>Materials</span></b><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto;mso-bidi-font-weight:bold'> (Updated
+8/26/2025): <a
+href="content/Advances%202025%20-%20Raytracing%20the%20world%20of%20Assassin's%20Creed%20Shadows.pdf">PDF</a>
+(14 MB)<o:p></o:p></span></p>
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/2K-rwy4aMmU?si=DhhnQ2llQCNSgU3E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<p class=MsoNormal style='text-align:justify;background:white'><b><span
+style='font-family:Roboto;color:black'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal style='text-align:justify;background:white'><b><span
+style='font-family:Roboto;color:black'><span style='mso-spacerun:yes'> </span></span></b><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto;color:#212121;background:white;mso-highlight:white'><o:p></o:p></span></p>
+
+<p class=MsoNormal><a name=hair></a><b style='mso-bidi-font-weight:normal'><span
+style='font-size:20.0pt;line-height:105%;font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'>STRAND-BASED HAIR AND FUR RENDERING IN <i>INDIANA
+JONES AND THE GREAT CIRCLE</i><o:p></o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto;mso-ligatures:none;mso-no-proof:yes'><!--[if gte vml 1]><v:shape id="Picture_x0020_6"
+ o:spid="_x0000_i1036" type="#_x0000_t75" alt="A person in a hat and glasses&#10;&#10;AI-generated content may be incorrect."
+ style='width:536.25pt;height:301.5pt;visibility:visible;mso-wrap-style:square'>
+ <v:imagedata src="index_files/image016.jpg" o:title="A person in a hat and glasses&#10;&#10;AI-generated content may be incorrect"/>
+</v:shape><![endif]--><![if !vml]><img border=0 width=715 height=402
+src="index_files/image046.jpg"
+alt="A person in a hat and glasses&#10;&#10;AI-generated content may be incorrect."
+v:shapes="Picture_x0020_6"><![endif]></span></b><b style='mso-bidi-font-weight:
+normal'><span style='font-family:Roboto;mso-fareast-font-family:Roboto;
+mso-bidi-font-family:Roboto'><o:p></o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'>Abstract</span></b><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'>: Strand hair systems are quickly becoming
+more widely adopted in video games. These systems offer very high levels of
+visual fidelity and help artists reduce iteration time when creating hair
+assets. However, performance constraints often considerably limit strand hair
+usage, especially on lower-end hardware.<o:p></o:p></span></p>
+
+<p class=MsoNormal><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'>In this talk, we will present our take on
+strand-based hair rendering with a focus on performance across a wide range of
+hardware. We will cover design constraints and decisions, various GPU
+optimizations for hair rasterization and shading, and problems we had to solve
+on our road to ship &quot;<i>Indiana Jones and the Great Circle</i>&quot; as a
+60 Hz game, using strands as the only solution for human hair rendering.<o:p></o:p></span></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'>Speakers Bio: </span></b><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'><o:p></o:p></span></p>
+
+<table class=MsoTableGrid border=0 cellspacing=0 cellpadding=0
+ style='border-collapse:collapse;border:none;mso-yfti-tbllook:1184;mso-padding-alt:
+ 0in 5.4pt 0in 5.4pt;mso-border-insideh:none;mso-border-insidev:none'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes;mso-yfti-lastrow:yes'>
+  <td width=206 valign=top style='width:2.15in;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b
+  style='mso-bidi-font-weight:normal'><span style='font-family:Roboto;
+  mso-fareast-font-family:Roboto;mso-bidi-font-family:Roboto;mso-ligatures:
+  none;mso-no-proof:yes'><!--[if gte vml 1]><v:shape id="Picture_x0020_7"
+   o:spid="_x0000_i1035" type="#_x0000_t75" alt="A person standing in front of a body of water&#10;&#10;AI-generated content may be incorrect."
+   style='width:2in;height:2in;visibility:visible;mso-wrap-style:square'>
+   <v:imagedata src="index_files/image018.png" o:title="A person standing in front of a body of water&#10;&#10;AI-generated content may be incorrect"/>
+  </v:shape><![endif]--><![if !vml]><img border=0 width=192 height=192
+  src="index_files/image047.png"
+  alt="A person standing in front of a body of water&#10;&#10;AI-generated content may be incorrect."
+  v:shapes="Picture_x0020_7"><![endif]></span></b><b style='mso-bidi-font-weight:
+  normal'><span style='font-family:Roboto;mso-fareast-font-family:Roboto;
+  mso-bidi-font-family:Roboto'><o:p></o:p></span></b></p>
+  </td>
+  <td width=1072 valign=top style='width:803.7pt;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+  Roboto'>Sergei Kulikov </span></b><span style='font-family:Roboto;mso-fareast-font-family:
+  Roboto;mso-bidi-font-family:Roboto;mso-bidi-font-weight:bold'>is a senior
+  render programmer at <span class=SpellE>MachineGames</span>, where he has
+  worked on <i>Indiana Jones and the Great Circle</i> for the last 2.5 years.
+  His current focus area is character rendering and lighting technology.<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+  Roboto;mso-bidi-font-weight:bold'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+  Roboto;mso-bidi-font-weight:bold'>Earlier he worked as a graphics programmer
+  at <span class=SpellE><span class=GramE>My.Games</span></span> on <i>War
+  Robots: Frontiers</i> and <i>Armored Warfare</i>. Before joining game
+  development, he spent several years at Siemens working on CAD systems<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b
+  style='mso-bidi-font-weight:normal'><span style='font-family:Roboto;
+  mso-fareast-font-family:Roboto;mso-bidi-font-family:Roboto'><o:p>&nbsp;</o:p></span></b></p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'>Materials</span></b><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto;mso-bidi-font-weight:bold'> (Updated
+11/11/2025): <a
+href="content/Strand%20Hair%20in%20IJGC%20-%20Final%20Slides%20(Post-Conference).pptx">PPTX</a>
+(114 MB), <a
+href="content/Strand%20Hair%20in%20IJGC%20-%20Final%20Slides%20(Post-Conference).pdf">PDF</a>
+(3 MB)<o:p></o:p></span></p>
+
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/jSE1XXBEK-w?si=nu-0qUaRO7o06QEu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal><a name=doom></a><b style='mso-bidi-font-weight:normal'><span
+style='font-size:20.0pt;line-height:105%;font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'>FAST AS HELL: IDTECH8 GLOBAL ILLUMINATION<o:p></o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto;mso-ligatures:none;mso-no-proof:yes'><!--[if gte vml 1]><v:shape id="Picture_x0020_8"
+ o:spid="_x0000_i1034" type="#_x0000_t75" style='width:588.75pt;height:318.75pt;
+ visibility:visible;mso-wrap-style:square'>
+ <v:imagedata src="index_files/image020.jpg" o:title=""/>
+</v:shape><![endif]--><![if !vml]><img border=0 width=785 height=425
+src="index_files/image048.jpg" v:shapes="Picture_x0020_8"><![endif]></span></b><b
+style='mso-bidi-font-weight:normal'><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'><o:p></o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'>Abstract</span></b><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'>: Learn about <span class=SpellE>idTech</span>
+8 and how id Software transitioned from a pre-baked global illumination to a
+&quot;fast as hell&quot; real-time solution, enabling <i>DOOM The Dark Ages</i>
+to achieve 60hz or higher on all platforms.<o:p></o:p></span></p>
+
+<p class=MsoNormal><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'>Speakers Bio: </span></b><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'><o:p></o:p></span></p>
+
+<table class=MsoTableGrid border=0 cellspacing=0 cellpadding=0
+ style='border-collapse:collapse;border:none;mso-yfti-tbllook:1184;mso-padding-alt:
+ 0in 5.4pt 0in 5.4pt;mso-border-insideh:none;mso-border-insidev:none'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes;mso-yfti-lastrow:yes'>
+  <td width=206 valign=top style='width:2.15in;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b
+  style='mso-bidi-font-weight:normal'><span style='font-family:Roboto;
+  mso-fareast-font-family:Roboto;mso-bidi-font-family:Roboto;mso-ligatures:
+  none;mso-no-proof:yes'><!--[if gte vml 1]><v:shape id="Picture_x0020_9"
+   o:spid="_x0000_i1033" type="#_x0000_t75" alt="A person with a beard and mustache&#10;&#10;AI-generated content may be incorrect."
+   style='width:2in;height:2in;visibility:visible;mso-wrap-style:square'>
+   <v:imagedata src="index_files/image022.jpg" o:title="A person with a beard and mustache&#10;&#10;AI-generated content may be incorrect"/>
+  </v:shape><![endif]--><![if !vml]><img border=0 width=192 height=192
+  src="index_files/image049.jpg"
+  alt="A person with a beard and mustache&#10;&#10;AI-generated content may be incorrect."
+  v:shapes="Picture_x0020_9"><![endif]></span></b><b style='mso-bidi-font-weight:
+  normal'><span style='font-family:Roboto;mso-fareast-font-family:Roboto;
+  mso-bidi-font-family:Roboto'><o:p></o:p></span></b></p>
+  </td>
+  <td width=1084 valign=top style='width:812.7pt;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+  Roboto'>Tiago Sousa</span></b><b style='mso-bidi-font-weight:normal'><span
+  style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+  Roboto'> </span></b><span style='font-family:Roboto;mso-fareast-font-family:
+  Roboto;mso-bidi-font-family:Roboto;mso-bidi-font-weight:bold'>is id
+  Software’s Rendering Technical Director, where most recently contributed to
+  the id Tech 8 game engine and the critically acclaimed <i>DOOM The Dark Ages</i>.
+  <o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+  Roboto;mso-bidi-font-weight:bold'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+  Roboto;mso-bidi-font-weight:bold'>With over 20 years of experience in the
+  video game industry, Tiago is passionate about computer graphics technology
+  and has worked on notable titles, including <i>Far Cry</i>, the <i>Crysis</i>
+  trilogy, <i>DOOM (2016)</i>, <i>DOOM Eternal</i>, <i>Wolfenstein II: The New
+  Colossus</i>, and others.</span><b style='mso-bidi-font-weight:normal'><span
+  style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+  Roboto'><o:p></o:p></span></b></p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'>Materials</span></b><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto;mso-bidi-font-weight:bold'> (Updated
+8/25/2025): <a href="content/SOUSA_SIGGRAPH_2025_Final.pptx">PPTX</a> (96 MB), <a
+href="content/SOUSA_SIGGRAPH_2025_Final.pdf">PDF</a> (3 MB)<o:p></o:p></span></p>
+
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/VTrdeqMMMK0?si=IabcmplimFdOooXn" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<p class=MsoNormal><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto;mso-bidi-font-weight:bold'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal><a name=hypehype></a><b style='mso-bidi-font-weight:normal'><span
+style='font-size:20.0pt;line-height:105%;font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'>STOCHASTIC TILE-BASED LIGHTING IN HYPEHYPE<o:p></o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto;mso-ligatures:none;mso-no-proof:yes'><!--[if gte vml 1]><v:shape id="Picture_x0020_10"
+ o:spid="_x0000_i1032" type="#_x0000_t75" alt="A screenshot of a video game&#10;&#10;AI-generated content may be incorrect."
+ style='width:489pt;height:274.5pt;visibility:visible;mso-wrap-style:square'>
+ <v:imagedata src="index_files/image024.jpg" o:title="A screenshot of a video game&#10;&#10;AI-generated content may be incorrect"/>
+</v:shape><![endif]--><![if !vml]><img border=0 width=652 height=366
+src="index_files/image050.jpg"
+alt="A screenshot of a video game&#10;&#10;AI-generated content may be incorrect."
+v:shapes="Picture_x0020_10"><![endif]></span></b><b style='mso-bidi-font-weight:
+normal'><span style='font-family:Roboto;mso-fareast-font-family:Roboto;
+mso-bidi-font-family:Roboto'><o:p></o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'>Abstract</span></b><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'>: <span class=SpellE><i>HypeHype</i></span>
+is a gaming platform supporting user-generated content across a wide range of
+devices, from low-end mobile phones to high-end PCs. To give creators complete
+freedom in lighting their scenes, our lighting solution must deliver consistent
+results with high performance across all the target platforms. In this talk, we
+present a novel stochastic tile-based lighting algorithm that enables fully
+dynamic, fixed-cost local lighting with shadows—even on low-end mobile GPUs.<o:p></o:p></span></p>
+
+<p class=MsoNormal><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'>The algorithm is optimized for GPU wave
+coherence and efficient memory bandwidth usage, and it uses a two-stage light
+sampling strategy:<o:p></o:p></span></p>
+
+<ol style='margin-top:0in' start=1 type=1>
+ <li class=MsoNormal style='mso-list:l0 level1 lfo3;tab-stops:list .5in'><span
+     style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+     Roboto'>Big-Tile Sampling: The screen is divided into large tiles, and a
+     subset of lights is selected per tile using Stratified Reservoir Sampling
+     (SRS) guided by a coarse PDF.<o:p></o:p></span></li>
+ <li class=MsoNormal style='mso-list:l0 level1 lfo3;tab-stops:list .5in'><span
+     style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+     Roboto'>Small-Tile Resampling: We resample smaller tiles from the big-tile
+     reservoirs using a more refined PDF for high quality light samples.<o:p></o:p></span></li>
+</ol>
+
+<p class=MsoNormal><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'>By sharing light samples across small tile
+pixels, the algorithm <span class=GramE>amortizes</span> resampling costs and
+improves GPU coherence, achieving efficient performance even on constrained
+devices. We will discuss the design choices, implementation details, and
+performance optimizations that make this approach scalable down to entry-level
+mobile hardware.<o:p></o:p></span></p>
+
+<p class=MsoNormal><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'>Speakers Bio: </span></b><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'><o:p></o:p></span></p>
+
+<table class=MsoTableGrid border=0 cellspacing=0 cellpadding=0
+ style='border-collapse:collapse;border:none;mso-yfti-tbllook:1184;mso-padding-alt:
+ 0in 5.4pt 0in 5.4pt;mso-border-insideh:none;mso-border-insidev:none'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes;mso-yfti-lastrow:yes'>
+  <td width=206 valign=top style='width:2.15in;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b
+  style='mso-bidi-font-weight:normal'><span style='font-family:Roboto;
+  mso-fareast-font-family:Roboto;mso-bidi-font-family:Roboto;mso-ligatures:
+  none;mso-no-proof:yes'><!--[if gte vml 1]><v:shape id="Picture_x0020_11"
+   o:spid="_x0000_i1031" type="#_x0000_t75" alt="A person with a beard&#10;&#10;AI-generated content may be incorrect."
+   style='width:2in;height:2in;visibility:visible;mso-wrap-style:square'>
+   <v:imagedata src="index_files/image026.jpg" o:title="A person with a beard&#10;&#10;AI-generated content may be incorrect"/>
+  </v:shape><![endif]--><![if !vml]><img border=0 width=192 height=192
+  src="index_files/image051.jpg"
+  alt="A person with a beard&#10;&#10;AI-generated content may be incorrect."
+  v:shapes="Picture_x0020_11"><![endif]></span></b><b style='mso-bidi-font-weight:
+  normal'><span style='font-family:Roboto;mso-fareast-font-family:Roboto;
+  mso-bidi-font-family:Roboto'><o:p></o:p></span></b></p>
+  </td>
+  <td width=1090 valign=top style='width:11.35in;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+  Roboto'>Jarkko Lempiäinen</span></b><b style='mso-bidi-font-weight:normal'><span
+  style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+  Roboto'> </span></b><span style='font-family:Roboto;mso-fareast-font-family:
+  Roboto;mso-bidi-font-family:Roboto;mso-bidi-font-weight:bold'>is a veteran
+  graphics programmer who has been professionally developing real-time
+  rendering technology for games and interactive applications since 1999.
+  Before joining <span class=SpellE>HypeHype</span> as Principal Graphics
+  Engineer to help shape its mobile platform, he contributed to numerous
+  large-scale AAA productions, working across multiple studios and game engines
+  in both lead and senior engineering roles.<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+  Roboto;mso-bidi-font-weight:bold'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+  Roboto;mso-bidi-font-weight:bold'>His passion for computer graphics began
+  well before his professional career. In the early 1980s, he started writing
+  small games on the ZX Spectrum 48 and continued experimenting with graphics
+  on 286-era PCs - long before the advent of GPUs. Starting from the early
+  ’90s, he was active in the <span class=SpellE>demoscene</span>, sharpening
+  his skills in low-level optimization and visual effects. That deep-rooted
+  enthusiasm for pushing visual fidelity and technical limits continues to
+  inspire his work today.<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b
+  style='mso-bidi-font-weight:normal'><span style='font-family:Roboto;
+  mso-fareast-font-family:Roboto;mso-bidi-font-family:Roboto'><o:p>&nbsp;</o:p></span></b></p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'>Materials</span></b><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto;mso-bidi-font-weight:bold'> (Updated
+8/25/2025): <a href="content/s2025_stb_lighting_v1.1.pptx">PPTX</a> (108 MB), <a
+href="content/s2025_stb_lighting_v1.1_notes.pdf">PDF</a> (3 MB)<o:p></o:p></span></p>
+
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/8O44TBN4sQc?si=UgxPdkd3Nber_pGN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal><a name=nvidia></a><b style='mso-bidi-font-weight:normal'><span
+style='font-size:20.0pt;line-height:105%;font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'>REAL-TIME SUBSURFACE SCATTERING VIA HYBRID
+RESTIR-PATH-TRACING AND DIFFUSION<o:p></o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto;mso-ligatures:none;mso-no-proof:yes'><!--[if gte vml 1]><v:shape id="Picture_x0020_12"
+ o:spid="_x0000_i1030" type="#_x0000_t75" alt="A blue statue of a dog&#10;&#10;AI-generated content may be incorrect."
+ style='width:468.75pt;height:263.25pt;visibility:visible;mso-wrap-style:square'>
+ <v:imagedata src="index_files/image028.jpg" o:title="A blue statue of a dog&#10;&#10;AI-generated content may be incorrect"/>
+</v:shape><![endif]--><![if !vml]><img border=0 width=625 height=351
+src="index_files/image052.jpg"
+alt="A blue statue of a dog&#10;&#10;AI-generated content may be incorrect."
+v:shapes="Picture_x0020_12"><![endif]></span></b><b style='mso-bidi-font-weight:
+normal'><span style='font-family:Roboto;mso-fareast-font-family:Roboto;
+mso-bidi-font-family:Roboto'><o:p></o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'>Abstract</span></b><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'>: This presentation introduces a novel
+hybrid solution for real-time subsurface scattering (SSS) that approaches
+path-traced quality while maintaining interactive performance. Traditional
+real-time SSS relies on diffusion approximations, but these methods often
+produce artifacts when handling thin or curved regions, such as nostrils and
+ears, due to their semi-infinite medium assumption. To address this limitation,
+we combine a brute-force volumetric path tracing component for single
+scattering with a newly derived, physically based diffusion profile for
+multiple scattering. This hybrid approach accurately captures the subtle
+transmission and scattering behaviors across a wide range of translucent
+materials, improving visual fidelity and reducing unwanted artifacts.
+Additionally, we demonstrate how <span class=SpellE>ReSTIR</span> can be
+integrated into this workflow to accelerate path-traced single-scattering
+computation. By leveraging <span class=SpellE>ReSTIR’s</span> reservoir-based
+sampling, our method strategically reuses samples over space and time, reducing
+noise and computational cost without sacrificing quality. As a result, users
+can achieve the appearance of path tracing—even in challenging scenarios—at
+frame rates suitable for real-time applications.<o:p></o:p></span></p>
+
+<p class=MsoNormal><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'>Attendees will learn practical strategies
+for implementing this hybrid approach in their own rendering pipelines. We
+emphasize how to balance physical rigor with efficient sampling and filtering,
+ensuring consistent, near-ground-truth results for numerous types of assets and
+lighting conditions. This talk empowers developers and technical artists to
+adopt path-tracer-level SSS in real-time environments, marking a significant
+step toward more lifelike digital humans, film-quality virtual production, and other
+use cases demanding high-fidelity translucency at interactive speeds.<o:p></o:p></span></p>
+
+<p class=MsoNormal><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'>Speakers Bio: </span></b><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'><o:p></o:p></span></p>
+
+<table class=MsoTableGrid border=0 cellspacing=0 cellpadding=0
+ style='border-collapse:collapse;border:none;mso-yfti-tbllook:1184;mso-padding-alt:
+ 0in 5.4pt 0in 5.4pt;mso-border-insideh:none;mso-border-insidev:none'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes;mso-yfti-lastrow:yes'>
+  <td width=206 valign=top style='width:2.15in;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b
+  style='mso-bidi-font-weight:normal'><span style='font-family:Roboto;
+  mso-fareast-font-family:Roboto;mso-bidi-font-family:Roboto;mso-ligatures:
+  none;mso-no-proof:yes'><!--[if gte vml 1]><v:shape id="Picture_x0020_13"
+   o:spid="_x0000_i1029" type="#_x0000_t75" alt="A person taking a selfie&#10;&#10;AI-generated content may be incorrect."
+   style='width:2in;height:2in;visibility:visible;mso-wrap-style:square'>
+   <v:imagedata src="index_files/image030.jpg" o:title="A person taking a selfie&#10;&#10;AI-generated content may be incorrect"/>
+  </v:shape><![endif]--><![if !vml]><img border=0 width=192 height=192
+  src="index_files/image053.jpg"
+  alt="A person taking a selfie&#10;&#10;AI-generated content may be incorrect."
+  v:shapes="Picture_x0020_13"><![endif]></span></b><b style='mso-bidi-font-weight:
+  normal'><span style='font-family:Roboto;mso-fareast-font-family:Roboto;
+  mso-bidi-font-family:Roboto'><o:p></o:p></span></b></p>
+  </td>
+  <td width=1108 valign=top style='width:830.7pt;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b
+  style='mso-bidi-font-weight:normal'><span style='font-family:Roboto;
+  mso-fareast-font-family:Roboto;mso-bidi-font-family:Roboto'>Tianyi
+  &quot;Tanki&quot; Zhang </span></b><span style='font-family:Roboto;
+  mso-fareast-font-family:Roboto;mso-bidi-font-family:Roboto;mso-bidi-font-weight:
+  bold'>is a senior real-time rendering engineer at NVIDIA, working on the
+  Omniverse RTX Renderer. As a rendering engineer, his focus includes real-time
+  path tracing light transport algorithms and systems, path tracing real-time
+  neural graphics primitive (Gaussian, <span class=SpellE>NeRF</span>),
+  ultra-realistic XR pipeline integrating path tracing and compositing.
+  Previously, Tanki was a Rendering Engineer Intern at Epic Games, contributing
+  to real-time ray tracing features for Unreal Engine. With a background in
+  computer science, game development, and art design, he is passionate about
+  pushing the boundaries of computer graphics and shaping its future.</span><b
+  style='mso-bidi-font-weight:normal'><span style='font-family:Roboto;
+  mso-fareast-font-family:Roboto;mso-bidi-font-family:Roboto'><o:p></o:p></span></b></p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'>Materials</span></b><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto;mso-bidi-font-weight:bold'> (Updated
+8/25/2025): <a href="content/sss-siggraph-2025-advances-published.pptx">PPTX</a>
+(395 MB), <a href="content/sss-siggraph-2025-advances-published.pdf">PDF</a>
+(6.3 MB)<o:p></o:p></span></p>
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/AtFBbMnUgoc?si=vYFpI1rsaS5yEbLo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal><a name=megalights></a><b style='mso-bidi-font-weight:normal'><span
+style='font-size:20.0pt;line-height:105%;font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'>MEGALIGHTS: STOCHASTIC DIRECT LIGHTING IN <i>UNREAL
+ENGINE 5<o:p></o:p></i></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto;mso-ligatures:none;mso-no-proof:yes'><!--[if gte vml 1]><v:shape id="Picture_x0020_14"
+ o:spid="_x0000_i1028" type="#_x0000_t75" alt="A large circular structure with lights&#10;&#10;AI-generated content may be incorrect."
+ style='width:468pt;height:263.25pt;visibility:visible;mso-wrap-style:square'>
+ <v:imagedata src="index_files/image032.jpg" o:title="A large circular structure with lights&#10;&#10;AI-generated content may be incorrect"/>
+</v:shape><![endif]--><![if !vml]><img border=0 width=624 height=351
+src="index_files/image054.jpg"
+alt="A large circular structure with lights&#10;&#10;AI-generated content may be incorrect."
+v:shapes="Picture_x0020_14"><![endif]></span></b><b style='mso-bidi-font-weight:
+normal'><span style='font-family:Roboto;mso-fareast-font-family:Roboto;
+mso-bidi-font-family:Roboto'><o:p></o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'>Abstract</span></b><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'>: <span class=SpellE>MegaLights</span>, <i>Unreal
+Engine 5</i>’s new stochastic direct lighting path, enables artists to place
+orders of magnitude more dynamic and shadowed area lights than they could ever
+before. It’s designed to support current generation consoles and leverages ray
+tracing to enable realistic soft shadows from various types of area lights.<o:p></o:p></span></p>
+
+<p class=MsoNormal><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'>We surveyed existing explicit light
+sampling techniques such as light hierarchies or reservoir resampling-based
+approaches and found them difficult to scale to current generation consoles.
+Our talk will discuss how we overcome these challenges.<br>
+<br>
+We will explain all parts of a complete direct lighting solution: how we sample
+lights, guide rays, our ray tracing pipeline, handle ray tracing geometry
+mismatches, scalability, translucency, volumetric effects, sample shading and
+denoising, while still being able to fit in the target hardware constraints.<o:p></o:p></span></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'>Speakers Bio: </span></b><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'><o:p></o:p></span></p>
+
+<table class=MsoTableGrid border=0 cellspacing=0 cellpadding=0
+ style='border-collapse:collapse;border:none;mso-yfti-tbllook:1184;mso-padding-alt:
+ 0in 5.4pt 0in 5.4pt;mso-border-insideh:none;mso-border-insidev:none'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes'>
+  <td width=206 valign=top style='width:2.15in;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b
+  style='mso-bidi-font-weight:normal'><span style='font-family:Roboto;
+  mso-fareast-font-family:Roboto;mso-bidi-font-family:Roboto;mso-ligatures:
+  none;mso-no-proof:yes'><!--[if gte vml 1]><v:shape id="Picture_x0020_15"
+   o:spid="_x0000_i1027" type="#_x0000_t75" alt="A person with blonde hair wearing a plaid shirt&#10;&#10;AI-generated content may be incorrect."
+   style='width:2in;height:2in;visibility:visible;mso-wrap-style:square'>
+   <v:imagedata src="index_files/image034.jpg" o:title="A person with blonde hair wearing a plaid shirt&#10;&#10;AI-generated content may be incorrect"/>
+  </v:shape><![endif]--><![if !vml]><img border=0 width=192 height=192
+  src="index_files/image034.jpg"
+  alt="A person with blonde hair wearing a plaid shirt&#10;&#10;AI-generated content may be incorrect."
+  v:shapes="Picture_x0020_15"><![endif]></span></b><b style='mso-bidi-font-weight:
+  normal'><span style='font-family:Roboto;mso-fareast-font-family:Roboto;
+  mso-bidi-font-family:Roboto'><o:p></o:p></span></b></p>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b
+  style='mso-bidi-font-weight:normal'><span style='font-family:Roboto;
+  mso-fareast-font-family:Roboto;mso-bidi-font-family:Roboto'><o:p>&nbsp;</o:p></span></b></p>
+  </td>
+  <td width=1090 valign=top style='width:11.35in;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b
+  style='mso-bidi-font-weight:normal'><span style='font-family:Roboto;
+  mso-fareast-font-family:Roboto;mso-bidi-font-family:Roboto'>Krzysztof
+  Narkowicz</span></b><span style='font-family:Roboto;mso-fareast-font-family:
+  Roboto;mso-bidi-font-family:Roboto;mso-bidi-font-weight:bold'> is an
+  Engineering Fellow in Graphics at Epic Games, where he co-founded Lumen and
+  works on lighting. Prior to that, he spent over a decade working on smaller
+  game titles at 11 Bit Studios and Flying Wild Hog. He loves working with
+  artists, pretty pixels and coding “close to the metal”.<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b
+  style='mso-bidi-font-weight:normal'><span style='font-family:Roboto;
+  mso-fareast-font-family:Roboto;mso-bidi-font-family:Roboto'><o:p>&nbsp;</o:p></span></b></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:1;mso-yfti-lastrow:yes'>
+  <td width=206 valign=top style='width:2.15in;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b
+  style='mso-bidi-font-weight:normal'><span style='font-family:Roboto;
+  mso-fareast-font-family:Roboto;mso-bidi-font-family:Roboto;mso-ligatures:
+  none;mso-no-proof:yes'><!--[if gte vml 1]><v:shape id="Picture_x0020_16"
+   o:spid="_x0000_i1026" type="#_x0000_t75" alt="A person in a scarf&#10;&#10;AI-generated content may be incorrect."
+   style='width:2in;height:153.75pt;visibility:visible;mso-wrap-style:square'>
+   <v:imagedata src="index_files/image035.jpg" o:title="A person in a scarf&#10;&#10;AI-generated content may be incorrect"/>
+  </v:shape><![endif]--><![if !vml]><img border=0 width=192 height=205
+  src="index_files/image055.jpg"
+  alt="A person in a scarf&#10;&#10;AI-generated content may be incorrect."
+  v:shapes="Picture_x0020_16"><![endif]></span></b><b style='mso-bidi-font-weight:
+  normal'><span style='font-family:Roboto;mso-fareast-font-family:Roboto;
+  mso-bidi-font-family:Roboto'><o:p></o:p></span></b></p>
+  </td>
+  <td width=1090 valign=top style='width:11.35in;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+  Roboto'>Tiago Costa</span></b><span style='font-family:Roboto;mso-fareast-font-family:
+  Roboto;mso-bidi-font-family:Roboto;mso-bidi-font-weight:bold'> is a Principal
+  Rendering Programmer at Epic Games, working on ray tracing and other
+  rendering features. Previously he worked at Rockstar North, Apple and Meta
+  Reality Labs.</span><b style='mso-bidi-font-weight:normal'><span
+  style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+  Roboto'><o:p></o:p></span></b></p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'>Materials</span></b><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto;mso-bidi-font-weight:bold'> (Updated
+8/25/2025): <a href="content/MegaLights_Stochastic_Direct_Lighting_2025.pdf">PDF</a>
+(14 MB)<o:p></o:p></span></p>
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/dmmN8_c8Tb0?si=VkJkhx0SArJdErOD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'><o:p>&nbsp;</o:p></span></b></p>
+
+<p class=MsoNormal><i><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'><o:p>&nbsp;</o:p></span></i></p>
+
+<p class=MsoNormal><i><span style='font-family:Roboto;mso-fareast-font-family:
+Roboto;mso-bidi-font-family:Roboto'><o:p>&nbsp;</o:p></span></i></p>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-family:Roboto;
+mso-fareast-font-family:Roboto;mso-bidi-font-family:Roboto'>Direct contact:<br>
+</span><span style='font-family:Roboto;mso-fareast-font-family:Roboto;
+mso-bidi-font-family:Roboto;mso-ligatures:none;mso-no-proof:yes'><!--[if gte vml 1]><v:shape
+ id="Picture_x0020_1" o:spid="_x0000_i1025" type="#_x0000_t75" style='width:339.75pt;
+ height:25.5pt;visibility:visible;mso-wrap-style:square'>
+ <v:imagedata src="index_files/image037.jpg" o:title=""/>
+</v:shape><![endif]--><![if !vml]><img border=0 width=453 height=34
+src="index_files/image056.jpg" v:shapes="Picture_x0020_1"><![endif]></span><span
+style='font-family:Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:
+Roboto'><o:p></o:p></span></p>
+
+<p class=MsoNormal><span style='font-size:12.0pt;line-height:105%;font-family:
+Roboto;mso-bidi-font-family:"Times New Roman"'><a
+href="https://bsky.app/profile/ceruleite.bsky.social"><span class=SpellE><span
+class=GramE>ceruleite.bsky</span>.social</span></a><br>
+</span><span style='font-size:12.0pt;line-height:105%;font-family:Roboto;
+mso-fareast-font-family:Roboto;mso-bidi-font-family:Roboto'><a
+href="https://mastodon.gamedev.place/@mirror2mask">Mastodon @mirror2mask</a></span><span
+style='font-size:12.0pt;line-height:105%;font-family:Roboto;mso-bidi-font-family:
+"Times New Roman"'> <br style='mso-special-character:line-break'>
+<![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
+<![endif]></span><b style='mso-bidi-font-weight:normal'><span style='font-family:
+Roboto;mso-fareast-font-family:Roboto;mso-bidi-font-family:Roboto'><o:p></o:p></span></b></p>
+
+</div>
+
+</body>
+
+</html>

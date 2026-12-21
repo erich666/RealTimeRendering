@@ -1,0 +1,2314 @@
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=ProgId content=Word.Document>
+<meta name=Generator content="Microsoft Word 14">
+<meta name=Originator content="Microsoft Word 14">
+<link rel=File-List href="index_files/filelist.xml">
+<link rel=Edit-Time-Data href="index_files/editdata.mso">
+<!--[if !mso]>
+<style>
+v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+w\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+</style>
+<![endif]-->
+<title>Advances in Real-Time Rendering in 3D Graphics and Games - SIGGRAPH 2013</title>
+<!--[if gte mso 9]><xml>
+ <o:DocumentProperties>
+  <o:Author>natashat</o:Author>
+  <o:LastAuthor>Natasha Tatarchuk</o:LastAuthor>
+  <o:Revision>14</o:Revision>
+  <o:TotalTime>1290</o:TotalTime>
+  <o:LastPrinted>2011-08-17T07:58:00Z</o:LastPrinted>
+  <o:Created>2013-07-17T02:48:00Z</o:Created>
+  <o:LastSaved>2013-08-11T22:05:00Z</o:LastSaved>
+  <o:Pages>4</o:Pages>
+  <o:Words>2142</o:Words>
+  <o:Characters>12212</o:Characters>
+  <o:Company>Bungie Studios</o:Company>
+  <o:Lines>101</o:Lines>
+  <o:Paragraphs>28</o:Paragraphs>
+  <o:CharactersWithSpaces>14326</o:CharactersWithSpaces>
+  <o:Version>14.00</o:Version>
+ </o:DocumentProperties>
+ <o:OfficeDocumentSettings>
+  <o:AllowPNG/>
+ </o:OfficeDocumentSettings>
+</xml><![endif]-->
+<link rel=themeData href="index_files/themedata.thmx">
+<link rel=colorSchemeMapping href="index_files/colorschememapping.xml">
+<!--[if gte mso 9]><xml>
+ <w:WordDocument>
+  <w:Zoom>120</w:Zoom>
+  <w:SpellingState>Clean</w:SpellingState>
+  <w:GrammarState>Clean</w:GrammarState>
+  <w:TrackMoves>false</w:TrackMoves>
+  <w:TrackFormatting/>
+  <w:ValidateAgainstSchemas/>
+  <w:SaveIfXMLInvalid>false</w:SaveIfXMLInvalid>
+  <w:IgnoreMixedContent>false</w:IgnoreMixedContent>
+  <w:AlwaysShowPlaceholderText>false</w:AlwaysShowPlaceholderText>
+  <w:DoNotPromoteQF/>
+  <w:LidThemeOther>EN-US</w:LidThemeOther>
+  <w:LidThemeAsian>X-NONE</w:LidThemeAsian>
+  <w:LidThemeComplexScript>X-NONE</w:LidThemeComplexScript>
+  <w:Compatibility>
+   <w:BreakWrappedTables/>
+   <w:SplitPgBreakAndParaMark/>
+  </w:Compatibility>
+  <w:BrowserLevel>MicrosoftInternetExplorer4</w:BrowserLevel>
+  <m:mathPr>
+   <m:mathFont m:val="Cambria Math"/>
+   <m:brkBin m:val="before"/>
+   <m:brkBinSub m:val="&#45;-"/>
+   <m:smallFrac m:val="off"/>
+   <m:dispDef/>
+   <m:lMargin m:val="0"/>
+   <m:rMargin m:val="0"/>
+   <m:defJc m:val="centerGroup"/>
+   <m:wrapIndent m:val="1440"/>
+   <m:intLim m:val="subSup"/>
+   <m:naryLim m:val="undOvr"/>
+  </m:mathPr></w:WordDocument>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <w:LatentStyles DefLockedState="false" DefUnhideWhenUsed="true"
+  DefSemiHidden="true" DefQFormat="false" DefPriority="99"
+  LatentStyleCount="267">
+  <w:LsdException Locked="false" Priority="0" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Normal"/>
+  <w:LsdException Locked="false" Priority="9" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="heading 1"/>
+  <w:LsdException Locked="false" Priority="9" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="heading 2"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 3"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 4"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 5"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 6"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 7"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 8"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 9"/>
+  <w:LsdException Locked="false" Priority="39" Name="toc 1"/>
+  <w:LsdException Locked="false" Priority="39" Name="toc 2"/>
+  <w:LsdException Locked="false" Priority="39" Name="toc 3"/>
+  <w:LsdException Locked="false" Priority="39" Name="toc 4"/>
+  <w:LsdException Locked="false" Priority="39" Name="toc 5"/>
+  <w:LsdException Locked="false" Priority="39" Name="toc 6"/>
+  <w:LsdException Locked="false" Priority="39" Name="toc 7"/>
+  <w:LsdException Locked="false" Priority="39" Name="toc 8"/>
+  <w:LsdException Locked="false" Priority="39" Name="toc 9"/>
+  <w:LsdException Locked="false" Priority="35" QFormat="true" Name="caption"/>
+  <w:LsdException Locked="false" Priority="10" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Title"/>
+  <w:LsdException Locked="false" Priority="1" Name="Default Paragraph Font"/>
+  <w:LsdException Locked="false" Priority="11" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Subtitle"/>
+  <w:LsdException Locked="false" Priority="22" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Strong"/>
+  <w:LsdException Locked="false" Priority="20" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Emphasis"/>
+  <w:LsdException Locked="false" Priority="59" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Table Grid"/>
+  <w:LsdException Locked="false" UnhideWhenUsed="false" Name="Placeholder Text"/>
+  <w:LsdException Locked="false" Priority="1" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="No Spacing"/>
+  <w:LsdException Locked="false" Priority="60" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Shading"/>
+  <w:LsdException Locked="false" Priority="61" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light List"/>
+  <w:LsdException Locked="false" Priority="62" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Grid"/>
+  <w:LsdException Locked="false" Priority="63" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 1"/>
+  <w:LsdException Locked="false" Priority="64" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 2"/>
+  <w:LsdException Locked="false" Priority="65" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 1"/>
+  <w:LsdException Locked="false" Priority="66" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 2"/>
+  <w:LsdException Locked="false" Priority="67" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 1"/>
+  <w:LsdException Locked="false" Priority="68" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 2"/>
+  <w:LsdException Locked="false" Priority="69" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 3"/>
+  <w:LsdException Locked="false" Priority="70" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Dark List"/>
+  <w:LsdException Locked="false" Priority="71" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Shading"/>
+  <w:LsdException Locked="false" Priority="72" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful List"/>
+  <w:LsdException Locked="false" Priority="73" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Grid"/>
+  <w:LsdException Locked="false" Priority="60" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Shading Accent 1"/>
+  <w:LsdException Locked="false" Priority="61" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light List Accent 1"/>
+  <w:LsdException Locked="false" Priority="62" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Grid Accent 1"/>
+  <w:LsdException Locked="false" Priority="63" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 1 Accent 1"/>
+  <w:LsdException Locked="false" Priority="64" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 2 Accent 1"/>
+  <w:LsdException Locked="false" Priority="65" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 1 Accent 1"/>
+  <w:LsdException Locked="false" UnhideWhenUsed="false" Name="Revision"/>
+  <w:LsdException Locked="false" Priority="34" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="List Paragraph"/>
+  <w:LsdException Locked="false" Priority="29" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Quote"/>
+  <w:LsdException Locked="false" Priority="30" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Intense Quote"/>
+  <w:LsdException Locked="false" Priority="66" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 2 Accent 1"/>
+  <w:LsdException Locked="false" Priority="67" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 1 Accent 1"/>
+  <w:LsdException Locked="false" Priority="68" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 2 Accent 1"/>
+  <w:LsdException Locked="false" Priority="69" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 3 Accent 1"/>
+  <w:LsdException Locked="false" Priority="70" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Dark List Accent 1"/>
+  <w:LsdException Locked="false" Priority="71" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Shading Accent 1"/>
+  <w:LsdException Locked="false" Priority="72" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful List Accent 1"/>
+  <w:LsdException Locked="false" Priority="73" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Grid Accent 1"/>
+  <w:LsdException Locked="false" Priority="60" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Shading Accent 2"/>
+  <w:LsdException Locked="false" Priority="61" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light List Accent 2"/>
+  <w:LsdException Locked="false" Priority="62" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Grid Accent 2"/>
+  <w:LsdException Locked="false" Priority="63" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 1 Accent 2"/>
+  <w:LsdException Locked="false" Priority="64" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 2 Accent 2"/>
+  <w:LsdException Locked="false" Priority="65" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 1 Accent 2"/>
+  <w:LsdException Locked="false" Priority="66" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 2 Accent 2"/>
+  <w:LsdException Locked="false" Priority="67" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 1 Accent 2"/>
+  <w:LsdException Locked="false" Priority="68" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 2 Accent 2"/>
+  <w:LsdException Locked="false" Priority="69" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 3 Accent 2"/>
+  <w:LsdException Locked="false" Priority="70" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Dark List Accent 2"/>
+  <w:LsdException Locked="false" Priority="71" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Shading Accent 2"/>
+  <w:LsdException Locked="false" Priority="72" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful List Accent 2"/>
+  <w:LsdException Locked="false" Priority="73" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Grid Accent 2"/>
+  <w:LsdException Locked="false" Priority="60" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Shading Accent 3"/>
+  <w:LsdException Locked="false" Priority="61" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light List Accent 3"/>
+  <w:LsdException Locked="false" Priority="62" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Grid Accent 3"/>
+  <w:LsdException Locked="false" Priority="63" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 1 Accent 3"/>
+  <w:LsdException Locked="false" Priority="64" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 2 Accent 3"/>
+  <w:LsdException Locked="false" Priority="65" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 1 Accent 3"/>
+  <w:LsdException Locked="false" Priority="66" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 2 Accent 3"/>
+  <w:LsdException Locked="false" Priority="67" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 1 Accent 3"/>
+  <w:LsdException Locked="false" Priority="68" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 2 Accent 3"/>
+  <w:LsdException Locked="false" Priority="69" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 3 Accent 3"/>
+  <w:LsdException Locked="false" Priority="70" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Dark List Accent 3"/>
+  <w:LsdException Locked="false" Priority="71" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Shading Accent 3"/>
+  <w:LsdException Locked="false" Priority="72" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful List Accent 3"/>
+  <w:LsdException Locked="false" Priority="73" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Grid Accent 3"/>
+  <w:LsdException Locked="false" Priority="60" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Shading Accent 4"/>
+  <w:LsdException Locked="false" Priority="61" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light List Accent 4"/>
+  <w:LsdException Locked="false" Priority="62" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Grid Accent 4"/>
+  <w:LsdException Locked="false" Priority="63" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 1 Accent 4"/>
+  <w:LsdException Locked="false" Priority="64" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 2 Accent 4"/>
+  <w:LsdException Locked="false" Priority="65" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 1 Accent 4"/>
+  <w:LsdException Locked="false" Priority="66" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 2 Accent 4"/>
+  <w:LsdException Locked="false" Priority="67" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 1 Accent 4"/>
+  <w:LsdException Locked="false" Priority="68" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 2 Accent 4"/>
+  <w:LsdException Locked="false" Priority="69" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 3 Accent 4"/>
+  <w:LsdException Locked="false" Priority="70" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Dark List Accent 4"/>
+  <w:LsdException Locked="false" Priority="71" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Shading Accent 4"/>
+  <w:LsdException Locked="false" Priority="72" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful List Accent 4"/>
+  <w:LsdException Locked="false" Priority="73" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Grid Accent 4"/>
+  <w:LsdException Locked="false" Priority="60" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Shading Accent 5"/>
+  <w:LsdException Locked="false" Priority="61" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light List Accent 5"/>
+  <w:LsdException Locked="false" Priority="62" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Grid Accent 5"/>
+  <w:LsdException Locked="false" Priority="63" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 1 Accent 5"/>
+  <w:LsdException Locked="false" Priority="64" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 2 Accent 5"/>
+  <w:LsdException Locked="false" Priority="65" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 1 Accent 5"/>
+  <w:LsdException Locked="false" Priority="66" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 2 Accent 5"/>
+  <w:LsdException Locked="false" Priority="67" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 1 Accent 5"/>
+  <w:LsdException Locked="false" Priority="68" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 2 Accent 5"/>
+  <w:LsdException Locked="false" Priority="69" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 3 Accent 5"/>
+  <w:LsdException Locked="false" Priority="70" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Dark List Accent 5"/>
+  <w:LsdException Locked="false" Priority="71" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Shading Accent 5"/>
+  <w:LsdException Locked="false" Priority="72" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful List Accent 5"/>
+  <w:LsdException Locked="false" Priority="73" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Grid Accent 5"/>
+  <w:LsdException Locked="false" Priority="60" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Shading Accent 6"/>
+  <w:LsdException Locked="false" Priority="61" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light List Accent 6"/>
+  <w:LsdException Locked="false" Priority="62" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Grid Accent 6"/>
+  <w:LsdException Locked="false" Priority="63" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 1 Accent 6"/>
+  <w:LsdException Locked="false" Priority="64" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 2 Accent 6"/>
+  <w:LsdException Locked="false" Priority="65" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 1 Accent 6"/>
+  <w:LsdException Locked="false" Priority="66" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 2 Accent 6"/>
+  <w:LsdException Locked="false" Priority="67" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 1 Accent 6"/>
+  <w:LsdException Locked="false" Priority="68" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 2 Accent 6"/>
+  <w:LsdException Locked="false" Priority="69" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 3 Accent 6"/>
+  <w:LsdException Locked="false" Priority="70" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Dark List Accent 6"/>
+  <w:LsdException Locked="false" Priority="71" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Shading Accent 6"/>
+  <w:LsdException Locked="false" Priority="72" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful List Accent 6"/>
+  <w:LsdException Locked="false" Priority="73" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Grid Accent 6"/>
+  <w:LsdException Locked="false" Priority="19" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Subtle Emphasis"/>
+  <w:LsdException Locked="false" Priority="21" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Intense Emphasis"/>
+  <w:LsdException Locked="false" Priority="31" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Subtle Reference"/>
+  <w:LsdException Locked="false" Priority="32" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Intense Reference"/>
+  <w:LsdException Locked="false" Priority="33" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Book Title"/>
+  <w:LsdException Locked="false" Priority="37" Name="Bibliography"/>
+  <w:LsdException Locked="false" Priority="39" QFormat="true" Name="TOC Heading"/>
+ </w:LatentStyles>
+</xml><![endif]-->
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:Cambria;
+	panose-1:2 4 5 3 5 4 6 3 2 4;
+	mso-font-charset:0;
+	mso-generic-font-family:roman;
+	mso-font-pitch:variable;
+	mso-font-signature:-536870145 1073743103 0 0 415 0;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;
+	mso-font-charset:0;
+	mso-generic-font-family:swiss;
+	mso-font-pitch:variable;
+	mso-font-signature:-536870145 1073786111 1 0 415 0;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;
+	mso-font-charset:0;
+	mso-generic-font-family:swiss;
+	mso-font-pitch:variable;
+	mso-font-signature:-520081665 -1073717157 41 0 66047 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-parent:"";
+	margin:0in;
+	margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman","serif";
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:#212121;}
+h2
+	{mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-link:"Heading 2 Char";
+	mso-margin-top-alt:auto;
+	margin-right:0in;
+	mso-margin-bottom-alt:auto;
+	margin-left:0in;
+	mso-pagination:widow-orphan;
+	mso-outline-level:2;
+	font-size:18.0pt;
+	font-family:"Times New Roman","serif";
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:#212121;
+	font-weight:bold;}
+h4
+	{mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-qformat:yes;
+	mso-style-link:"Heading 4 Char";
+	mso-style-next:Normal;
+	margin-top:10.0pt;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:0in;
+	margin-bottom:.0001pt;
+	mso-pagination:widow-orphan lines-together;
+	page-break-after:avoid;
+	mso-outline-level:4;
+	font-size:12.0pt;
+	font-family:"Cambria","serif";
+	mso-ascii-font-family:Cambria;
+	mso-ascii-theme-font:major-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:Cambria;
+	mso-hansi-theme-font:major-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#4F81BD;
+	mso-themecolor:accent1;
+	font-weight:bold;
+	font-style:italic;}
+a:link, span.MsoHyperlink
+	{mso-style-priority:99;
+	color:black;
+	text-decoration:underline;
+	text-underline:single;}
+a:visited, span.MsoHyperlinkFollowed
+	{mso-style-noshow:yes;
+	mso-style-priority:99;
+	color:black;
+	text-decoration:underline;
+	text-underline:single;}
+p
+	{mso-style-priority:99;
+	mso-margin-top-alt:auto;
+	margin-right:0in;
+	mso-margin-bottom-alt:auto;
+	margin-left:0in;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman","serif";
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:#212121;}
+p.MsoAcetate, li.MsoAcetate, div.MsoAcetate
+	{mso-style-noshow:yes;
+	mso-style-priority:99;
+	mso-style-link:"Balloon Text Char";
+	margin:0in;
+	margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:8.0pt;
+	font-family:"Tahoma","sans-serif";
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:#212121;}
+span.Heading2Char
+	{mso-style-name:"Heading 2 Char";
+	mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Heading 2";
+	mso-ansi-font-size:13.0pt;
+	mso-bidi-font-size:13.0pt;
+	font-family:"Cambria","serif";
+	mso-ascii-font-family:Cambria;
+	mso-ascii-theme-font:major-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:Cambria;
+	mso-hansi-theme-font:major-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#4F81BD;
+	mso-themecolor:accent1;
+	font-weight:bold;}
+span.Heading4Char
+	{mso-style-name:"Heading 4 Char";
+	mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Heading 4";
+	mso-ansi-font-size:12.0pt;
+	mso-bidi-font-size:12.0pt;
+	font-family:"Cambria","serif";
+	mso-ascii-font-family:Cambria;
+	mso-ascii-theme-font:major-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:Cambria;
+	mso-hansi-theme-font:major-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#4F81BD;
+	mso-themecolor:accent1;
+	font-weight:bold;
+	font-style:italic;}
+span.BalloonTextChar
+	{mso-style-name:"Balloon Text Char";
+	mso-style-noshow:yes;
+	mso-style-priority:99;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Balloon Text";
+	mso-ansi-font-size:8.0pt;
+	mso-bidi-font-size:8.0pt;
+	font-family:"Tahoma","sans-serif";
+	mso-ascii-font-family:Tahoma;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	mso-hansi-font-family:Tahoma;
+	mso-bidi-font-family:Tahoma;
+	color:#212121;}
+span.yshortcuts
+	{mso-style-name:yshortcuts;
+	mso-style-unhide:no;}
+span.yiv749260864apple-converted-space
+	{mso-style-name:yiv749260864apple-converted-space;
+	mso-style-unhide:no;}
+span.apple-tab-span
+	{mso-style-name:apple-tab-span;
+	mso-style-unhide:no;}
+span.SpellE
+	{mso-style-name:"";
+	mso-spl-e:yes;}
+span.GramE
+	{mso-style-name:"";
+	mso-gram-e:yes;}
+.MsoChpDefault
+	{mso-style-type:export-only;
+	mso-default-props:yes;
+	font-size:10.0pt;
+	mso-ansi-font-size:10.0pt;
+	mso-bidi-font-size:10.0pt;}
+@page WordSection1
+	{size:8.5in 11.0in;
+	margin:1.0in 1.0in 1.0in 1.0in;
+	mso-header-margin:.5in;
+	mso-footer-margin:.5in;
+	mso-paper-source:0;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+<!--[if gte mso 10]>
+<style>
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:"Table Normal";
+	mso-tstyle-rowband-size:0;
+	mso-tstyle-colband-size:0;
+	mso-style-noshow:yes;
+	mso-style-priority:99;
+	mso-style-parent:"";
+	mso-padding-alt:0in 5.4pt 0in 5.4pt;
+	mso-para-margin:0in;
+	mso-para-margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:10.0pt;
+	font-family:"Times New Roman","serif";}
+table.MsoTableGrid
+	{mso-style-name:"Table Grid";
+	mso-tstyle-rowband-size:0;
+	mso-tstyle-colband-size:0;
+	mso-style-priority:59;
+	mso-style-unhide:no;
+	border:solid windowtext 1.0pt;
+	mso-border-alt:solid windowtext .5pt;
+	mso-padding-alt:0in 5.4pt 0in 5.4pt;
+	mso-border-insideh:.5pt solid windowtext;
+	mso-border-insidev:.5pt solid windowtext;
+	mso-para-margin:0in;
+	mso-para-margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:10.0pt;
+	font-family:"Times New Roman","serif";}
+</style>
+<![endif]--><!--[if gte mso 9]><xml>
+ <o:shapedefaults v:ext="edit" spidmax="1026"/>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <o:shapelayout v:ext="edit">
+  <o:idmap v:ext="edit" data="1"/>
+ </o:shapelayout></xml><![endif]-->
+</head>
+
+<body bgcolor=white lang=EN-US link=black vlink=black style='tab-interval:.5in'
+alink="#000000">
+
+<div class=WordSection1>
+
+<p class=MsoNormal><span style='mso-fareast-font-family:"Times New Roman"'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal><span style='mso-fareast-font-family:"Times New Roman"'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal><span style='mso-fareast-font-family:"Times New Roman";
+mso-no-proof:yes'><!--[if gte vml 1]><v:shapetype id="_x0000_t75" coordsize="21600,21600"
+ o:spt="75" o:preferrelative="t" path="m@4@5l@4@11@9@11@9@5xe" filled="f"
+ stroked="f">
+ <v:stroke joinstyle="miter"/>
+ <v:formulas>
+  <v:f eqn="if lineDrawn pixelLineWidth 0"/>
+  <v:f eqn="sum @0 1 0"/>
+  <v:f eqn="sum 0 0 @1"/>
+  <v:f eqn="prod @2 1 2"/>
+  <v:f eqn="prod @3 21600 pixelWidth"/>
+  <v:f eqn="prod @3 21600 pixelHeight"/>
+  <v:f eqn="sum @0 0 1"/>
+  <v:f eqn="prod @6 1 2"/>
+  <v:f eqn="prod @7 21600 pixelWidth"/>
+  <v:f eqn="sum @8 21600 0"/>
+  <v:f eqn="prod @7 21600 pixelHeight"/>
+  <v:f eqn="sum @10 21600 0"/>
+ </v:formulas>
+ <v:path o:extrusionok="f" gradientshapeok="t" o:connecttype="rect"/>
+ <o:lock v:ext="edit" aspectratio="t"/>
+</v:shapetype><v:shape id="Picture_x0020_3" o:spid="_x0000_i1039" type="#_x0000_t75"
+ style='width:558.75pt;height:71.25pt;visibility:visible;mso-wrap-style:square'>
+ <v:imagedata src="index_files/image001.jpg" o:title=""/>
+</v:shape><![endif]--><![if !vml]><img width=745 height=95
+src="index_files/image002.jpg" v:shapes="Picture_x0020_3"><![endif]></span><span
+style='mso-fareast-font-family:"Times New Roman"'><o:p></o:p></span></p>
+
+<blockquote style='margin-top:5.0pt;margin-bottom:5.0pt'>
+
+<h2><span style='font-family:"Arial","sans-serif";mso-fareast-font-family:"Times New Roman"'>Course
+Description</span><span style='mso-fareast-font-family:"Times New Roman"'><o:p></o:p></span></h2>
+
+<table class=MsoNormalTable border=0 cellspacing=0 cellpadding=0
+ style='mso-cellspacing:0in;mso-yfti-tbllook:1184;mso-padding-alt:0in 0in 0in 0in'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes;mso-yfti-lastrow:yes'>
+  <td valign=top style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal style='text-align:justify'><span style='font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+  Calibri;mso-bidi-theme-font:minor-latin'>Advances in real-time graphics
+  research and the ever-increasing power of mainstream GPUs and consoles
+  continue to generate an explosion of innovative algorithms suitable for fast,
+  interactive rendering of complex and engaging virtual worlds. Every year, the
+  latest video games employ a vast variety of sophisticated algorithms to
+  produce ground-breaking 3D rendering that pushes the visual boundaries and
+  interactive experience of rich environments.<o:p></o:p></span></p>
+  <p class=MsoNormal style='text-align:justify'><span style='font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+  Calibri;mso-bidi-theme-font:minor-latin'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal style='text-align:justify'><span style='font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+  Calibri;mso-bidi-theme-font:minor-latin'>The first part of the course
+  includes speakers from the makers of several innovative game companies, such
+  as Bungie, Intel, and Avalanche, as well as game-oriented research from
+  Chalmers University of Technology. Topics covered in the first part include
+  practical methods of real game-rendering pipelines and shipping game engines,
+  order-independent transparency and novel GPU-friendly data structures,
+  programmable blending, and clustered shading for lighting complex scenes in
+  real-time. <o:p></o:p></span></p>
+  <p class=MsoNormal style='text-align:justify'><span style='font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+  Calibri;mso-bidi-theme-font:minor-latin'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal style='text-align:justify'><span style='font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+  Calibri;mso-bidi-theme-font:minor-latin'>The second part of the course
+  includes speakers from the state-of-the-art games, such as <span
+  class=SpellE>Crytek</span>, CD Project RED, and Studio Gobo. Topics covered
+  in the second part of the course include practical methods of real
+  game-rendering pipelines and shipping game engines, real-time radiosity
+  solution targeted toward games, efficient rendering of ocean water, character
+  pipeline, and novel methods for antialiasing, and variety of other graphics
+  gems from shipping engines. We will complete the day with a panel amongst all
+  of the speakers for parts I and II focused on practical game production
+  pipelines and challenges for cross-generation development.<o:p></o:p></span></p>
+  <p class=MsoNormal style='text-align:justify'><span style='font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+  Calibri;mso-bidi-theme-font:minor-latin'><o:p>&nbsp;</o:p></span></p>
+  <p style='margin:0in;margin-bottom:.0001pt;text-align:justify'><b
+  style='mso-bidi-font-weight:normal'><span style='font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+  Calibri;mso-bidi-theme-font:minor-latin'>This is the course to attend if you
+  are in the game development industry or want to learn the latest and greatest
+  techniques in real-time rendering domain!</span></b><b style='mso-bidi-font-weight:
+  normal'><span style='font-size:11.5pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+  Calibri;mso-bidi-theme-font:minor-latin;color:#333333;mso-bidi-font-style:
+  italic'><o:p></o:p></span></b></p>
+  <p class=MsoNormal style='text-align:justify'><b style='mso-bidi-font-weight:
+  normal'><span style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  color:windowtext'><o:p>&nbsp;</o:p></span></b></p>
+  </td>
+  <td width=20 valign=top style='width:15.0pt;padding:0in 0in 0in 0in'></td>
+  <td valign=top style='padding:0in 0in 0in 0in'>
+  <p class=MsoNormal align=center style='text-align:center'><span
+  style='mso-fareast-font-family:"Times New Roman"'><o:p>&nbsp;</o:p></span></p>
+  </td>
+ </tr>
+</table>
+
+</blockquote>
+
+<div class=MsoNormal align=center style='text-align:center'><span
+style='mso-fareast-font-family:"Times New Roman"'>
+
+<hr size=2 width="100%" noshade style='color:#A0A0A0' align=center>
+
+</span></div>
+
+<blockquote style='margin-top:5.0pt;margin-bottom:5.0pt'>
+
+<h2><a name=syllabus><span style='font-family:"Calibri","sans-serif";
+mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+minor-latin'>Syllabus<o:p></o:p></span></a></h2>
+
+<h4><span style='mso-bookmark:syllabus'></span><a
+href="http://s2013.siggraph.org/attendees/courses/events/advances-real-time-rendering-games-part-i"><span
+style='mso-bookmark:syllabus'><span style='white-space:pre-wrap'><span
+style='font-size:14.0pt;mso-bidi-font-size:11.5pt;font-family:"Calibri","sans-serif";
+mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+Calibri;mso-bidi-theme-font:minor-latin;color:#F05505;text-decoration:none;
+text-underline:none'>Advances in Real-Time Rendering in Games: Part I</span></span></span><span
+style='mso-bookmark:syllabus'></span></a><span style='mso-bookmark:syllabus'><span
+style='font-size:16.0pt;mso-bidi-font-size:12.0pt;font-family:"Calibri","sans-serif";
+mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+Calibri;mso-bidi-theme-font:minor-latin;color:black'><o:p></o:p></span></span></h4>
+
+<h4><span style='mso-bookmark:syllabus'><span style='white-space:pre-wrap'><span
+style='font-size:11.5pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;
+mso-bidi-theme-font:minor-latin;color:#333333;font-weight:normal'>TUESDAY, JULY
+23, 2013 - 9:00AM TO 12:15PM</span></span></span><span style='mso-bookmark:
+syllabus'><span style='font-size:11.5pt;font-family:"Calibri","sans-serif";
+mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+Calibri;mso-bidi-theme-font:minor-latin;color:#333333'> | Anaheim Convention
+Center, Ballroom AB</span></span></h4>
+
+<h4><span style='mso-bookmark:syllabus'></span><a
+href="http://s2013.siggraph.org/attendees/courses/events/advances-real-time-rendering-games-part-ii"><span
+style='mso-bookmark:syllabus'><span style='white-space:pre-wrap'><span
+style='font-size:14.0pt;mso-bidi-font-size:11.5pt;font-family:"Calibri","sans-serif";
+mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+Calibri;mso-bidi-theme-font:minor-latin;color:#F05505;text-decoration:none;
+text-underline:none'>Advances in Real-Time Rendering in Games: Part II</span></span></span><span
+style='mso-bookmark:syllabus'></span></a><span style='mso-bookmark:syllabus'><span
+style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+minor-latin;color:black'><o:p></o:p></span></span></h4>
+
+<h4><span style='mso-bookmark:syllabus'><span style='white-space:pre-wrap'><span
+style='font-size:11.5pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;
+mso-bidi-theme-font:minor-latin;color:#333333;font-weight:normal'>TUESDAY, JULY
+23, 2013 -&nbsp;2:00PM&nbsp;TO&nbsp;5:15PM </span></span></span><span
+style='mso-bookmark:syllabus'><span style='font-size:11.5pt;font-family:"Calibri","sans-serif";
+mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+Calibri;mso-bidi-theme-font:minor-latin;color:#333333'>| Anaheim Convention
+Center, Ballroom AB</span></span></h4>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><o:p>&nbsp;</o:p></span></p>
+
+<h4><span style='mso-bookmark:syllabus'></span><a
+href="http://s2012.siggraph.org/attendees/sessions/advances-real-time-rendering-games-part-i"><span
+style='mso-bookmark:syllabus'><span style='white-space:pre-wrap'><span
+style='font-size:18.0pt;mso-bidi-font-size:11.5pt;font-family:"Calibri","sans-serif";
+mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+Calibri;mso-bidi-theme-font:minor-latin;color:#F05505;text-decoration:none;
+text-underline:none'>Advances in Real-Time Rendering in Games: Part I</span></span></span><span
+style='mso-bookmark:syllabus'></span></a><span style='mso-bookmark:syllabus'><span
+style='font-size:20.0pt;mso-bidi-font-size:12.0pt;font-family:"Calibri","sans-serif";
+mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+Calibri;mso-bidi-theme-font:minor-latin;color:black'><o:p></o:p></span></span></h4>
+
+<h4><span style='mso-bookmark:syllabus'><span style='white-space:pre-wrap'><span
+style='font-size:18.0pt;mso-bidi-font-size:11.5pt;font-family:"Calibri","sans-serif";
+mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+Calibri;mso-bidi-theme-font:minor-latin;color:#333333;mso-bidi-font-weight:
+normal'>TUESDAY, JULY 23, 2013 - 9:00AM TO 12:15PM</span></span></span><span
+style='mso-bookmark:syllabus'><span style='font-size:18.0pt;mso-bidi-font-size:
+11.5pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+minor-latin;color:#333333'> | Anaheim Convention Center, Ballroom AB</span></span><span
+style='mso-bookmark:syllabus'><span style='font-size:20.0pt;mso-bidi-font-size:
+12.0pt'><o:p></o:p></span></span></h4>
+
+<p class=MsoNormal style='margin-bottom:5.0pt'><span style='mso-bookmark:syllabus'><span
+style='font-size:13.5pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;
+mso-bidi-theme-font:minor-latin;color:black'><o:p>&nbsp;</o:p></span></span></p>
+
+<p class=MsoNormal><span style='white-space:pre-wrap'><span style='mso-bookmark:
+syllabus'><b style='mso-bidi-font-weight:normal'><span style='font-family:"Calibri","sans-serif";
+mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+Calibri;mso-bidi-theme-font:minor-latin'>09:00 am <o:p></o:p></span></b></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><b style='mso-bidi-font-weight:
+normal'><span style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;
+mso-bidi-theme-font:minor-latin'>Natalya Tatarchuk (Bungie) <o:p></o:p></span></b></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><span style='font-family:
+"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin'>Welcome!<o:p></o:p></span></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><span style='font-family:
+"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin'><o:p>&nbsp;</o:p></span></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><b style='mso-bidi-font-weight:
+normal'><span style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;
+mso-bidi-theme-font:minor-latin'>09:10 am<o:p></o:p></span></b></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><b style='mso-bidi-font-weight:
+normal'><span style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;
+mso-bidi-theme-font:minor-latin'>Natalya Tatarchuk (Bungie) <o:p></o:p></span></b></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><span style='font-size:
+11.5pt;font-family:"Calibri","sans-serif";mso-fareast-font-family:"Times New Roman";
+color:black'>MYTHIC SCIENCE FICTION IN REAL-TIME: DESTINY RENDERING ENGINE<o:p></o:p></span></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><span style='font-family:
+"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin'><o:p>&nbsp;</o:p></span></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><b style='mso-bidi-font-weight:
+normal'><span style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;
+mso-bidi-theme-font:minor-latin'>10:10 am<o:p></o:p></span></b></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><b style='mso-bidi-font-weight:
+normal'><span style='font-size:11.5pt;font-family:"Calibri","sans-serif";
+mso-fareast-font-family:"Times New Roman";color:black'>Marco <span
+class=SpellE>Salvi</span> (Intel)<o:p></o:p></span></b></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><span style='font-size:
+11.5pt;font-family:"Calibri","sans-serif";mso-fareast-font-family:"Times New Roman";
+color:black'>PIXEL SYNCHRONIZATION: SOLVING OLD GRAPHICS PROBLEMS WITH NEW DATA
+STRUCTURES<o:p></o:p></span></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><span style='font-family:
+"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin'><o:p>&nbsp;</o:p></span></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><b style='mso-bidi-font-weight:
+normal'><span style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;
+mso-bidi-theme-font:minor-latin'>11:00 am<o:p></o:p></span></b></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><b style='mso-bidi-font-weight:
+normal'><span style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;
+mso-bidi-theme-font:minor-latin'>Emil <span class=SpellE>Persson</span>
+(Avalanche), Ola Olsson (<span style='mso-bidi-font-weight:bold'>Chalmers
+University of Technology)</span><o:p></o:p></span></b></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><span style='font-size:
+11.5pt;font-family:"Calibri","sans-serif";mso-fareast-font-family:"Times New Roman";
+color:black'>PRACTICAL CLUSTERED DEFERRED AND FORWARD SHADING<o:p></o:p></span></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><span style='font-family:
+"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin'><o:p>&nbsp;</o:p></span></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><b style='mso-bidi-font-weight:
+normal'><span style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;
+mso-bidi-theme-font:minor-latin'>12:00pm <o:p></o:p></span></b></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><span style='font-family:
+"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin'>GENERAL
+Q&amp;A<o:p></o:p></span></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'></span><a
+href="http://s2012.siggraph.org/attendees/sessions/advances-real-time-rendering-games-part-ii"><span
+style='mso-bookmark:syllabus'><span style='white-space:pre-wrap'><span
+style='font-size:18.0pt;mso-bidi-font-size:11.5pt;font-family:"Calibri","sans-serif";
+mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+Calibri;mso-bidi-theme-font:minor-latin;color:#F05505;text-decoration:none;
+text-underline:none'><span style='white-space:pre-wrap'>Advances in Real-Time
+Rendering in Games: Part II</span></span></span></span><span style='mso-bookmark:
+syllabus'></span></a><span style='mso-bookmark:syllabus'><span
+style='font-size:20.0pt;mso-bidi-font-size:12.0pt;font-family:"Calibri","sans-serif";
+mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+Calibri;mso-bidi-theme-font:minor-latin;color:black'><o:p></o:p></span></span></p>
+
+<p class=MsoNormal style='margin-right:.5in'><span style='mso-bookmark:syllabus'><span
+style='white-space:pre-wrap'><b><i><span style='font-size:18.0pt;mso-bidi-font-size:
+11.5pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+minor-latin;color:#333333'>TUESDAY, JULY 23, 2013
+-&nbsp;2:00PM&nbsp;TO&nbsp;5:15PM | Anaheim Convention Center, Ballroom AB<o:p></o:p></span></i></b></span></p>
+
+</span>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><b><span
+style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+minor-latin;color:windowtext'><o:p>&nbsp;</o:p></span></b></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><b><span
+style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+minor-latin;color:windowtext'><o:p>&nbsp;</o:p></span></b></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><b><span
+style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+minor-latin;color:windowtext'>02:00 pm<o:p></o:p></span></b></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><b><span
+style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+minor-latin;color:windowtext'>Natalya Tatarchuk (Bungie)<o:p></o:p></span></b></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><span style='font-family:
+"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+color:windowtext;mso-bidi-font-weight:bold'>Welcome Back!<o:p></o:p></span></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><span style='font-family:
+"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+color:windowtext;mso-bidi-font-weight:bold'><o:p>&nbsp;</o:p></span></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><b><span
+style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+minor-latin;color:windowtext'>02:05 pm<br>
+<span class=SpellE>Balazs</span> <span class=SpellE>Torok</span>, Krzysztof <span
+class=SpellE>Krzy</span> (</span></b></span><span style='mso-bookmark:syllabus'><b><span
+style='font-size:11.5pt;font-family:"Calibri","sans-serif";color:black'>CD <span
+class=SpellE>Projekt</span> RED</span>)</b></span><span style='mso-bookmark:
+syllabus'><b style='mso-bidi-font-weight:normal'><span style='font-family:"Calibri","sans-serif";
+mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+Calibri;mso-bidi-theme-font:minor-latin;color:windowtext'><o:p></o:p></span></b></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><span style='font-size:
+11.5pt;font-family:"Calibri","sans-serif";mso-fareast-font-family:"Times New Roman";
+color:black'>THE <i>REDENGINE 3 </i>CHARACTER PIPELINE<o:p></o:p></span></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><b><span
+style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+minor-latin;color:windowtext'><o:p>&nbsp;</o:p></span></b></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><b><span
+style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+minor-latin;color:windowtext'>03:05 pm<o:p></o:p></span></b></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><span class=SpellE><b><span
+style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+minor-latin;color:windowtext'>Huw</span></b></span></span><span
+style='mso-bookmark:syllabus'><b><span style='font-family:"Calibri","sans-serif";
+mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+Calibri;mso-bidi-theme-font:minor-latin;color:windowtext'> Bowles (Studio Gobo)</span></b></span><span
+style='mso-bookmark:syllabus'><span style='font-family:"Calibri","sans-serif";
+mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+Calibri;mso-bidi-theme-font:minor-latin;color:windowtext'><o:p></o:p></span></span></p>
+
+<p style='margin:0in;margin-bottom:.0001pt'><span style='mso-bookmark:syllabus'><span
+style='white-space:pre-wrap'><span style='font-size:11.5pt;font-family:"Calibri","sans-serif";
+mso-fareast-font-family:"Times New Roman";color:black'>OCEANS ON A SHOESTRING:
+SHAPE REPRESENTATION, MESHING AND SHADING</span><o:p></o:p></span></p>
+
+</span>
+
+<p style='margin:0in;margin-bottom:.0001pt'><span style='mso-bookmark:syllabus'><span
+style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+minor-latin;color:windowtext;mso-bidi-font-style:italic'><o:p>&nbsp;</o:p></span></span></p>
+
+<p style='margin:0in;margin-bottom:.0001pt'><span style='mso-bookmark:syllabus'><b><span
+style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+minor-latin'>03:50 pm<o:p></o:p></span></b></span></p>
+
+<p style='margin:0in;margin-bottom:.0001pt'><span style='mso-bookmark:syllabus'><b><span
+style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+minor-latin;color:windowtext'>Tiago Sousa (<span class=SpellE>Crytek</span>)</span></b></span><span
+style='mso-bookmark:syllabus'><b><span style='font-family:"Calibri","sans-serif";
+mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+Calibri;mso-bidi-theme-font:minor-latin'><o:p></o:p></span></b></span></p>
+
+<p style='margin:0in;margin-bottom:.0001pt'><span style='mso-bookmark:syllabus'><span
+style='font-size:11.5pt;font-family:"Calibri","sans-serif";mso-fareast-font-family:
+"Times New Roman";color:black'>GRAPHICS GEMS FROM CRYENGINE 3<o:p></o:p></span></span></p>
+
+<p style='margin:0in;margin-bottom:.0001pt'><span style='mso-bookmark:syllabus'><span
+style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+minor-latin;color:windowtext'><o:p>&nbsp;</o:p></span></span></p>
+
+<p style='margin:0in;margin-bottom:.0001pt'><span style='mso-bookmark:syllabus'><b
+style='mso-bidi-font-weight:normal'><span style='font-family:"Calibri","sans-serif";
+mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+Calibri;mso-bidi-theme-font:minor-latin;color:windowtext'>4:50 pm<o:p></o:p></span></b></span></p>
+
+<p class=MsoNormal style='text-align:justify'><span style='mso-bookmark:syllabus'><b
+style='mso-bidi-font-weight:normal'><span style='font-family:"Calibri","sans-serif";
+mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+Calibri;mso-bidi-theme-font:minor-latin'>Natalya Tatarchuk, Marco <span
+class=SpellE>Salvi</span>, Emil <span class=SpellE>Persson</span>, Ola Olsson, <span
+class=SpellE>Balazs</span> <span class=SpellE>Torok</span>, Krzysztof <span
+class=SpellE>Krzy</span>, <span class=SpellE>Huw</span> Bowles, Tiago Sousa<o:p></o:p></span></b></span></p>
+
+<p class=MsoNormal style='text-align:justify'><span style='mso-bookmark:syllabus'><span
+style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+minor-latin'>GAME DEVELOPER ROUND TABLE: PRACTICAL RENDERING PIPELINES FOR GAME
+ENGINES AND CHALLENGES FOR CROSS-GENERATION DEVELOPMENT<o:p></o:p></span></span></p>
+
+<p style='margin:0in;margin-bottom:.0001pt'><span style='mso-bookmark:syllabus'><span
+style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+minor-latin;color:windowtext'><o:p>&nbsp;</o:p></span></span></p>
+
+<p style='margin:0in;margin-bottom:.0001pt'><span style='mso-bookmark:syllabus'><b
+style='mso-bidi-font-weight:normal'><span style='font-family:"Calibri","sans-serif";
+mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+Calibri;mso-bidi-theme-font:minor-latin;color:windowtext;background:white'>05:15</span></b></span><span
+style='mso-bookmark:syllabus'><span style='font-family:"Calibri","sans-serif";
+mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+Calibri;mso-bidi-theme-font:minor-latin;color:windowtext;background:white'> <b
+style='mso-bidi-font-weight:normal'>pm<o:p></o:p></b></span></span></p>
+
+<p style='margin:0in;margin-bottom:.0001pt'><span style='mso-bookmark:syllabus'><b
+style='mso-bidi-font-weight:normal'><span style='font-family:"Calibri","sans-serif";
+mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+Calibri;mso-bidi-theme-font:minor-latin;color:windowtext;background:white'>Natalya
+Tatarchuk<o:p></o:p></span></b></span></p>
+
+<p style='margin:0in;margin-bottom:.0001pt'><span style='mso-bookmark:syllabus'><span
+style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+minor-latin;color:windowtext;background:white'>CLOSING REMARKS<o:p></o:p></span></span></p>
+
+<table class=MsoTableGrid border=0 cellspacing=0 cellpadding=0
+ style='border-collapse:collapse;border:none;mso-yfti-tbllook:1184;mso-padding-alt:
+ 0in 5.4pt 0in 5.4pt;mso-border-insideh:none;mso-border-insidev:none'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes;mso-yfti-lastrow:yes'>
+  <td width=319 valign=top style='width:239.4pt;padding:0in 5.4pt 0in 5.4pt'><span
+  style='mso-bookmark:syllabus'><a name=intro></a></span>
+  <p class=MsoNormal style='margin-top:5.0pt;margin-right:.5in;margin-bottom:
+  5.0pt;margin-left:0in'><span style='mso-bookmark:syllabus'><span
+  style='mso-bookmark:intro'><span style='font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'><o:p>&nbsp;</o:p></span></span></span></p>
+  </td>
+  <span style='mso-bookmark:syllabus'><span style='mso-bookmark:intro'></span></span>
+  <td width=652 valign=top style='width:489.2pt;padding:0in 5.4pt 0in 5.4pt'><span
+  style='mso-bookmark:syllabus'><span style='mso-bookmark:intro'></span></span>
+  <h2 style='margin-right:.5in;text-align:justify'><span style='mso-bookmark:
+  syllabus'><span style='mso-bookmark:intro'><span style='font-size:12.0pt;
+  font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:minor-latin;
+  mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;font-weight:
+  normal;mso-bidi-font-weight:bold'><o:p>&nbsp;</o:p></span></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'><span style='mso-bookmark:intro'></span></span>
+ </tr>
+</table>
+
+<span style='mso-bookmark:intro'></span>
+
+<div class=MsoNormal align=center style='text-align:center'><span
+style='mso-bookmark:syllabus'><span style='mso-fareast-font-family:"Times New Roman"'>
+
+<hr size=2 width="100%" noshade style='color:#A0A0A0' align=center>
+
+</span></span></div>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><span style='mso-fareast-font-family:
+"Times New Roman"'><o:p>&nbsp;</o:p></span></span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.5in;margin-bottom:5.0pt;
+margin-left:0in'><span style='mso-bookmark:syllabus'><b><span style='font-size:
+18.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:minor-latin;
+mso-bidi-font-family:Arial;mso-bidi-font-style:italic'>MYTHIC SCIENCE FICTION
+IN REAL-TIME: DESTINY RENDERING ENGINE<o:p></o:p></span></b></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><span style='font-family:
+"Arial","sans-serif";mso-fareast-font-family:"Times New Roman"'><o:p>&nbsp;</o:p></span></span></p>
+
+<table class=MsoTableGrid border=0 cellspacing=0 cellpadding=0
+ style='border-collapse:collapse;border:none;mso-yfti-tbllook:1184;mso-padding-alt:
+ 0in 5.4pt 0in 5.4pt;mso-border-insideh:none;mso-border-insidev:none'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes'>
+  <td width=428 valign=top style='width:321.3pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 align=right style='margin-right:.5in;text-align:right'><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold;mso-no-proof:yes'><!--[if gte vml 1]><v:shape
+   id="Picture_x0020_14" o:spid="_x0000_i1038" type="#_x0000_t75" style='width:252.75pt;
+   height:142.5pt;visibility:visible;mso-wrap-style:square'>
+   <v:imagedata src="index_files/image003.jpg" o:title=""/>
+  </v:shape><![endif]--><![if !vml]><img border=0 width=337 height=190
+  src="index_files/image004.jpg" v:shapes="Picture_x0020_14"><![endif]></span></span><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'><o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+  <td width=658 valign=top style='width:493.7pt;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='text-align:justify'><span style='mso-bookmark:syllabus'><b
+  style='mso-bidi-font-weight:normal'><i style='mso-bidi-font-style:normal'><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:minor-latin;
+  mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin'>Abstract</span></i></b></span><span
+  style='mso-bookmark:syllabus'><b style='mso-bidi-font-weight:normal'><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:minor-latin;
+  mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin'>: </span></b></span><span
+  style='mso-bookmark:syllabus'><span style='font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;color:black'>In
+  this talk, the author will present the driving concepts and design principles
+  for the upcoming AAA title 'Destiny', describe the new engine developed to
+  bring this game to life focusing on several key technologies that have helped
+  shape the visuals for the game. Following that, the author will then turn
+  towards research needs that the game titles are facing going forward, with
+  focus on relevant technologies and practical pipelines.</span></span></span><span
+  style='mso-bookmark:syllabus'><span style='font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'><o:p></o:p></span></span></p>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+ </tr>
+ <tr style='mso-yfti-irow:1'>
+  <td width=428 valign=top style='width:321.3pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 align=right style='margin-right:.5in;text-align:right'><span
+  style='mso-bookmark:syllabus'><i style='mso-bidi-font-style:normal'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'>Presenters</span></i></span><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'>:<o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+  <td width=658 valign=top style='width:493.7pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 style='margin-right:.5in'><span style='mso-bookmark:syllabus'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'>Natalya Tatarchuk<br
+  style='mso-special-character:line-break'>
+  <![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
+  <![endif]><o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+ </tr>
+ <tr style='mso-yfti-irow:2'>
+  <td width=428 valign=top style='width:321.3pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 align=right style='margin-right:.5in;text-align:right'><span
+  style='mso-bookmark:syllabus'><i style='mso-bidi-font-style:normal'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'>Authors: <o:p></o:p></span></i></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+  <td width=658 valign=top style='width:493.7pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 style='margin-right:.5in'><span style='mso-bookmark:syllabus'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'>Natalya Tatarchuk, Chris Tchou,
+  Joe Venzon<br style='mso-special-character:line-break'>
+  <![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
+  <![endif]><o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+ </tr>
+ <tr style='mso-yfti-irow:3'>
+  <td width=428 valign=top style='width:321.3pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 align=right style='margin-right:.5in;text-align:right'><span
+  style='mso-bookmark:syllabus'><i style='mso-bidi-font-style:normal'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'>Affiliation</span></i></span><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'>: <o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+  <td width=658 valign=top style='width:493.7pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 style='margin-right:.5in'><span style='mso-bookmark:syllabus'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'>Bungie<br style='mso-special-character:
+  line-break'>
+  <![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
+  <![endif]><o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+ </tr>
+ <tr style='mso-yfti-irow:4'>
+  <td width=428 valign=top style='width:321.3pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 align=right style='margin-right:.5in;text-align:right'><span
+  style='mso-bookmark:syllabus'><i style='mso-bidi-font-style:normal'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'>Bios</span></i></span><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'>: <o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+  <td width=658 valign=top style='width:493.7pt;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='text-align:justify'><span style='mso-bookmark:syllabus'><i><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-hansi-theme-font:minor-latin;color:black'>Natalya Tatarchuk</span></i></span><span
+  style='mso-bookmark:syllabus'><span style='white-space:pre-wrap'><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-hansi-theme-font:minor-latin;color:black'> is an Engineering Architect
+  currently working on state-of-the art next-gen rendering engine and game graphics
+  for the upcoming Bungie game 'Destiny'. Previously she was a graphics
+  software architect and a project lead in the Game Computing Application Group
+  at AMD Graphics Products Group (Office of the CTO) where she pushed parallel
+  computing boundaries investigating innovative real-time graphics techniques.
+  Additionally, she had been the lead of ATI’s demo team creating the
+  innovative interactive renderings and the lead for the tools group at ATI
+  Research. She has published papers and articles in various computer graphics
+  conferences and technical book series, and has presented her work at graphics
+  and game developer conferences worldwide.</span><o:p></o:p></span></p>
+  </span><span style='mso-bookmark:syllabus'></span>
+  <p class=MsoNormal style='text-align:justify'><span style='mso-bookmark:syllabus'><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'><o:p>&nbsp;</o:p></span></span></p>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+ </tr>
+ <tr style='mso-yfti-irow:5'>
+  <td width=428 valign=top style='width:321.3pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 align=right style='margin-right:.5in;text-align:right'><span
+  style='mso-bookmark:syllabus'><i style='mso-bidi-font-style:normal'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'>Materials</span></i></span><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'>: <br>
+  (<i style='mso-bidi-font-style:normal'>Updated August 11<sup>th</sup>, 2013</i>)<o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+  <td width=658 valign=top style='width:493.7pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 style='margin-right:.5in;text-align:justify'><span style='mso-bookmark:
+  syllabus'></span><a href="Tatarchuk-Destiny-SIGGRAPH2013.pptx"><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'>PowerPoint Slides
+  (525 MB)</span></span><span style='mso-bookmark:syllabus'></span></a><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'><o:p></o:p></span></span></h2>
+  <h2 style='margin-right:.5in;text-align:justify'><span style='mso-bookmark:
+  syllabus'></span><a href="Tatarchuk-Destiny-SIGGRAPH2013.pdf"><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'>PDF Slides (15 MB)</span></span><span
+  style='mso-bookmark:syllabus'></span></a><span style='mso-bookmark:syllabus'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'><o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+ </tr>
+ <tr style='mso-yfti-irow:6;mso-yfti-lastrow:yes'>
+  <td width=428 valign=top style='width:321.3pt;padding:0in 5.4pt 0in 5.4pt'><span
+  style='mso-bookmark:syllabus'></span>
+  <h2 align=right style='margin-right:.5in;text-align:right'><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'><o:p>&nbsp;</o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+  <td width=658 valign=top style='width:493.7pt;padding:0in 5.4pt 0in 5.4pt'><span
+  style='mso-bookmark:syllabus'></span>
+  <h2 style='margin-right:.5in;text-align:justify'><span style='mso-bookmark:
+  syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'><o:p>&nbsp;</o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+ </tr>
+</table>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><span style='mso-fareast-font-family:
+"Times New Roman"'><o:p>&nbsp;</o:p></span></span></p>
+
+<div class=MsoNormal align=center style='text-align:center'><span
+style='mso-bookmark:syllabus'><span style='mso-fareast-font-family:"Times New Roman"'>
+
+<hr size=2 width="100%" noshade style='color:#A0A0A0' align=center>
+
+</span></span></div>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><span style='mso-fareast-font-family:
+"Times New Roman"'><o:p>&nbsp;</o:p></span></span></p>
+
+</blockquote>
+
+<h2 style='margin-top:5.0pt;margin-right:.5in;margin-bottom:5.0pt;margin-left:
+.5in'><span style='mso-bookmark:syllabus'><span style='font-family:"Arial","sans-serif";
+mso-fareast-font-family:"Times New Roman"'>PIXEL SYNCHRONIZATION: SOLVING OLD
+GRAPHICS PROBLEMS WITH NEW DATA STRUCTURES<o:p></o:p></span></span></h2>
+
+<table class=MsoTableGrid border=0 cellspacing=0 cellpadding=0
+ style='border-collapse:collapse;border:none;mso-yfti-tbllook:1184;mso-padding-alt:
+ 0in 5.4pt 0in 5.4pt;mso-border-insideh:none;mso-border-insidev:none'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes'>
+  <td width=428 valign=top style='width:321.3pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 align=right style='margin-right:.5in;text-align:right'><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold;mso-no-proof:yes'><!--[if gte vml 1]><v:shape
+   id="Picture_x0020_6" o:spid="_x0000_i1037" type="#_x0000_t75" style='width:261pt;
+   height:164.25pt;visibility:visible;mso-wrap-style:square'>
+   <v:imagedata src="index_files/image005.jpg" o:title=""/>
+  </v:shape><![endif]--><![if !vml]><img border=0 width=348 height=219
+  src="index_files/image006.jpg" v:shapes="Picture_x0020_6"><![endif]></span></span><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'><o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+  <td width=742 valign=top style='width:556.2pt;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal><span style='mso-bookmark:syllabus'><i style='mso-bidi-font-style:
+  normal'><span style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin'>Abstract</span></i></span><span
+  style='mso-bookmark:syllabus'><b style='mso-bidi-font-weight:normal'><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:minor-latin;
+  mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin'>: </span></b></span><span
+  style='mso-bookmark:syllabus'><span style='font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+  Calibri;mso-bidi-theme-font:minor-latin'>In this session, we will introduce a
+  new synchronization primitive for pixel shaders that enables a whole new way
+  of attacking graphics problems on the GPU. The new method is easy to use,
+  requires a fixed amount of memory and provides stable and consistent
+  performance.<o:p></o:p></span></span></p>
+  <p class=MsoNormal style='text-align:justify'><span style='mso-bookmark:syllabus'><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'><br>
+  Several applications will be detailed and demonstrated in real-time,
+  including programmable blending, single pass depth peeling, <span
+  class=GramE>order</span>-independent transparency and deep shadow maps.<o:p></o:p></span></span></p>
+  <span style='mso-bookmark:syllabus'></span>
+  <h2 style='margin-right:.5in;text-align:justify'><span style='mso-bookmark:
+  syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'><o:p>&nbsp;</o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+ </tr>
+ <tr style='mso-yfti-irow:1'>
+  <td width=428 valign=top style='width:321.3pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 align=right style='margin-right:.5in;text-align:right'><span
+  style='mso-bookmark:syllabus'><i style='mso-bidi-font-style:normal'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'>Presenter</span></i></span><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'>:<o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+  <td width=742 valign=top style='width:556.2pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 style='margin-right:.5in;text-align:justify'><span style='mso-bookmark:
+  syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'>Marco <span
+  class=SpellE>Salvi</span> (Intel) <o:p></o:p></span></span></h2>
+  <span style='mso-bookmark:syllabus'></span>
+  <h2 style='margin-right:.5in;text-align:justify'><span style='mso-bookmark:
+  syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'><o:p>&nbsp;</o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+ </tr>
+ <tr style='mso-yfti-irow:2'>
+  <td width=428 valign=top style='width:321.3pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 align=right style='margin-right:.5in;text-align:right'><span
+  style='mso-bookmark:syllabus'><i style='mso-bidi-font-style:normal'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'>Bios</span></i></span><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'>: <o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+  <td width=742 valign=top style='width:556.2pt;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='text-align:justify'><span style='mso-bookmark:syllabus'><i><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'>Marco <span class=SpellE>Salvi</span> </span></i></span><span
+  style='mso-bookmark:syllabus'><span style='font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+  Calibri;mso-bidi-theme-font:minor-latin'>is a Research Lead focusing on new
+  graphics hardware &amp; software algorithms and architectures at Intel. Prior
+  to joining Intel Marco was responsible for architecting advanced graphics
+  engines, performing low-level optimizations and developing new rendering
+  techniques for PC and console games. Marco has a M.S. in Physics from the
+  University of Bologna (2001).<i style='mso-bidi-font-style:normal'><o:p></o:p></i></span></span></p>
+  <span style='mso-bookmark:syllabus'></span>
+  <p class=MsoNormal style='text-align:justify'><span style='mso-bookmark:syllabus'><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'><o:p>&nbsp;</o:p></span></span></p>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+ </tr>
+ <tr style='mso-yfti-irow:3;mso-yfti-lastrow:yes'>
+  <td width=428 valign=top style='width:321.3pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 align=right style='margin-right:.5in;text-align:right'><span
+  style='mso-bookmark:syllabus'><i style='mso-bidi-font-style:normal'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'>Materials</span></i></span><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'>: <br>
+  (<i style='mso-bidi-font-style:normal'>Updated August 11<sup>th</sup>, 2013</i>)<o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+  <td width=742 valign=top style='width:556.2pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 style='margin-right:.5in'><span style='mso-bookmark:syllabus'></span><a
+  href="2013-07-23-SIGGRAPH-PixelSync.pdf"><span style='mso-bookmark:syllabus'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'>Slides (PDF, 1.3 MB)</span></span><span
+  style='mso-bookmark:syllabus'></span></a><span style='mso-bookmark:syllabus'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'><o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+ </tr>
+</table>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><span style='mso-fareast-font-family:
+"Times New Roman"'><o:p>&nbsp;</o:p></span></span></p>
+
+<div class=MsoNormal align=center style='text-align:center'><span
+style='mso-bookmark:syllabus'><span style='mso-fareast-font-family:"Times New Roman"'>
+
+<hr size=2 width="100%" noshade style='color:#A0A0A0' align=center>
+
+</span></span></div>
+
+<h2 style='margin-right:.5in;text-indent:.5in'><span style='mso-bookmark:syllabus'><span
+style='font-family:"Arial","sans-serif";mso-fareast-font-family:"Times New Roman"'>PRACTICAL
+CLUSTERED DEFERRED AND FORWARD SHADING<o:p></o:p></span></span></h2>
+
+<table class=MsoTableGrid border=0 cellspacing=0 cellpadding=0
+ style='border-collapse:collapse;border:none;mso-yfti-tbllook:1184;mso-padding-alt:
+ 0in 5.4pt 0in 5.4pt;mso-border-insideh:none;mso-border-insidev:none'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes'>
+  <td width=426 valign=top style='width:319.5pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 align=right style='margin-right:.5in;text-align:right'><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold;mso-no-proof:yes'><!--[if gte vml 1]><v:shape
+   id="Picture_x0020_16" o:spid="_x0000_i1036" type="#_x0000_t75" style='width:247.5pt;
+   height:141.75pt;visibility:visible;mso-wrap-style:square'>
+   <v:imagedata src="index_files/image007.png" o:title=""/>
+  </v:shape><![endif]--><![if !vml]><img border=0 width=330 height=189
+  src="index_files/image008.jpg" v:shapes="Picture_x0020_16"><![endif]></span></span><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'><o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+  <td width=712 valign=top style='width:534.2pt;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal><span style='mso-bookmark:syllabus'><b style='mso-bidi-font-weight:
+  normal'><i style='mso-bidi-font-style:normal'><span style='font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'>Abstract: </span></i></b></span><span style='mso-bookmark:syllabus'><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'>Efficient and flexible lighting remain a challenge in modern
+  game engines. Clustered Shading [Olsson et. al. 2012] is a new lighting
+  technique that offers compelling advantages of previous methods such as Tiled
+  Deferred and Forward+. It scales better with complex scenes, while also
+  offering more flexibility and fewer hassles. It is a unified lighting
+  solution that works well with transparency, MSAA, custom material and
+  lighting models, without requiring extra passes or even necessarily a pre-z
+  pass.<o:p></o:p></span></span></p>
+  <p class=MsoNormal style='text-align:justify'><span style='mso-bookmark:syllabus'><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'><br>
+  This session will introduce the latest academic research on this technique,
+  as well as the adapted version of the technique that is currently in
+  production at Avalanche Studios. Key differences between the implementations
+  and their implications will be discussed.<o:p></o:p></span></span></p>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+ </tr>
+ <tr style='mso-yfti-irow:1'>
+  <td width=426 valign=top style='width:319.5pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 align=right style='margin-right:.5in;text-align:right'><span
+  style='mso-bookmark:syllabus'><i style='mso-bidi-font-style:normal'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'>Presenters</span></i></span><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'>:<o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+  <td width=712 valign=top style='width:534.2pt;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal><span style='mso-bookmark:syllabus'><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:minor-latin;
+  mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;mso-bidi-font-weight:
+  bold'>Emil Persson (Avalanche), &nbsp;Ola Olsson (Chalmers University of
+  Technology)<o:p></o:p></span></span></p>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+ </tr>
+ <tr style='mso-yfti-irow:2'>
+  <td width=426 valign=top style='width:319.5pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 align=right style='margin-right:.5in;text-align:right'><span
+  style='mso-bookmark:syllabus'><i style='mso-bidi-font-style:normal'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'>Bios</span></i></span><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'>: <o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+  <td width=712 valign=top style='width:534.2pt;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='text-align:justify'><span style='mso-bookmark:syllabus'><i
+  style='mso-bidi-font-style:normal'><span style='font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+  Calibri;mso-bidi-theme-font:minor-latin;mso-bidi-font-weight:bold'>Emil
+  Persson</span></i></span><span style='mso-bookmark:syllabus'><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'> is the Head of Research at Avalanche Studios, where he is
+  conducting forward-looking research, with the aim to be relevant and practical
+  for game development, as well as setting the future direction for the
+  Avalanche Engine. Previously, Emil was an ISV Engineer in the Developer
+  Relations team at ATI/AMD. He assisted tier-1 game developers with the latest
+  rendering techniques, identifying performance problems and applying
+  optimizations. He also made major contributions to SDK samples and technical
+  documentation.<o:p></o:p></span></span></p>
+  <p class=MsoNormal style='text-align:justify'><span style='mso-bookmark:syllabus'><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'><br>
+  <i style='mso-bidi-font-style:normal'><span style='mso-bidi-font-weight:bold'>Ola
+  Olsson</span></i> is currently a PhD student at Chalmers University of
+  Technology in Gothenburg, Sweden. He's a member of the Computer Graphics
+  group, and spends most of his time these days forcing pixels into boxes of
+  various shapes and sizes. His primary research focus is algorithms for
+  managing and shading thousands of lights in real time, resulting in several
+  influential publications on Tiled and, later, Clustered Shading. Before
+  becoming a PhD student, Ola was a games programmer for around 10 years with
+  roles ranging from game-play programmer on 'Ty the Tasmanian Tiger', to lead
+  rendering programmer on 'Race Pro'.<o:p></o:p></span></span></p>
+  <span style='mso-bookmark:syllabus'></span>
+  <h2 style='margin-right:.5in;text-align:justify'><span style='mso-bookmark:
+  syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'><o:p>&nbsp;</o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+ </tr>
+ <tr style='mso-yfti-irow:3;mso-yfti-lastrow:yes'>
+  <td width=426 valign=top style='width:319.5pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 align=right style='margin-right:.5in;text-align:right'><span
+  style='mso-bookmark:syllabus'><i style='mso-bidi-font-style:normal'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'>Materials</span></i></span><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'>: <br>
+  (<i style='mso-bidi-font-style:normal'>Updated August 11<sup>th</sup>, 2013</i>)<o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+  <td width=712 valign=top style='width:534.2pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 style='margin-right:.5in'><span style='mso-bookmark:syllabus'></span><a
+  href="Olsson-SIGGRAPH_2013.pptx"><span style='mso-bookmark:syllabus'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'>Part I: Introduction to
+  Clustered Shading (PowerPoint Slides, 26 MB)</span></span><span
+  style='mso-bookmark:syllabus'></span></a><span style='mso-bookmark:syllabus'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'><o:p></o:p></span></span></h2>
+  <h2 style='margin-right:.5in'><span style='mso-bookmark:syllabus'></span><a
+  href="Practical%20Clustered%20Shading.ppt"><span style='mso-bookmark:syllabus'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'>Part II: Practical
+  Implementation at Avalanche (PowerPoint Slides, 9 MB)</span></span><span
+  style='mso-bookmark:syllabus'></span></a><span style='mso-bookmark:syllabus'><i
+  style='mso-bidi-font-style:normal'><span style='font-size:12.0pt;font-family:
+  "Calibri","sans-serif";mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+  "Times New Roman";mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;
+  mso-bidi-theme-font:minor-latin;font-weight:normal;mso-bidi-font-weight:bold'><o:p></o:p></span></i></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+ </tr>
+</table>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><span style='mso-fareast-font-family:
+"Times New Roman"'><o:p>&nbsp;</o:p></span></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><span style='mso-fareast-font-family:
+"Times New Roman"'><o:p>&nbsp;</o:p></span></span></p>
+
+<div class=MsoNormal align=center style='text-align:center'><span
+style='mso-bookmark:syllabus'><span style='mso-fareast-font-family:"Times New Roman"'>
+
+<hr size=2 width="100%" noshade style='color:#A0A0A0' align=center>
+
+</span></span></div>
+
+<h2 style='text-indent:.5in'><span style='mso-bookmark:syllabus'><span
+style='font-family:"Arial","sans-serif";mso-fareast-font-family:"Times New Roman"'>THE
+<i>REDENGINE 3 </i>CHARACTER PIPELINE<o:p></o:p></span></span></h2>
+
+<table class=MsoTableGrid border=0 cellspacing=0 cellpadding=0
+ style='border-collapse:collapse;border:none;mso-yfti-tbllook:1184;mso-padding-alt:
+ 0in 5.4pt 0in 5.4pt;mso-border-insideh:none;mso-border-insidev:none'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes'>
+  <td width=404 valign=top style='width:303.3pt;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal><span style='mso-bookmark:syllabus'><span
+  style='font-size:10.0pt;mso-fareast-font-family:"Times New Roman";color:windowtext;
+  mso-no-proof:yes'><!--[if gte vml 1]><v:shape id="Picture_x0020_2" o:spid="_x0000_i1035"
+   type="#_x0000_t75" style='width:311.25pt;height:158.25pt;visibility:visible;
+   mso-wrap-style:square'>
+   <v:imagedata src="index_files/image009.jpg" o:title=""/>
+  </v:shape><![endif]--><![if !vml]><img border=0 width=415 height=211
+  src="index_files/image010.jpg" v:shapes="Picture_x0020_2"><![endif]></span></span><span
+  style='mso-bookmark:syllabus'><span style='font-size:10.0pt;mso-fareast-font-family:
+  "Times New Roman";color:windowtext'><o:p></o:p></span></span></p>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+  <td width=742 valign=top style='width:556.7pt;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal><span style='mso-bookmark:syllabus'><i style='mso-bidi-font-style:
+  normal'><span style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin'>Abstract</span></i></span><span
+  style='mso-bookmark:syllabus'><b style='mso-bidi-font-weight:normal'><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:minor-latin;
+  mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin'>: </span></b></span><span
+  style='mso-bookmark:syllabus'><span style='font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+  Calibri;mso-bidi-theme-font:minor-latin'>In The <span class=SpellE><i
+  style='mso-bidi-font-style:normal'>Witcher</i></span><i style='mso-bidi-font-style:
+  normal'> 2</i> we were using a DirectX 9 based deferred renderer to support a
+  massive world filled with exciting characters and fearsome monsters. These
+  elements are <span class=GramE>key</span> to a mature story driven RPG. This
+  pipeline had a lot of restrictions, some of them caused by the hardware of
+  the target platforms some of them just results of time constraints.<o:p></o:p></span></span></p>
+  <p class=MsoNormal style='text-align:justify'><span style='mso-bookmark:syllabus'><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'><o:p>&nbsp;</o:p></span></span></p>
+  <p class=MsoNormal style='text-align:justify'><span style='mso-bookmark:syllabus'><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'>Now we are making the third iteration of our engine, we learned
+  a lot from the development process of the previous ones and we have a lot of
+  new ideas. Additionally to this we released our editor to the public and we
+  got lots of feedback from the community. Assembling all this information we
+  set out to create a new character pipeline for rendering and animating
+  humans, animals and monsters in our games. <o:p></o:p></span></span></p>
+  <p class=MsoNormal style='text-align:justify'><span style='mso-bookmark:syllabus'><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'><o:p>&nbsp;</o:p></span></span></p>
+  <p class=MsoNormal style='text-align:justify'><span style='mso-bookmark:syllabus'><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'>In our talk we first give an overview of the character pipeline
+  used in the production of The <span class=SpellE><i style='mso-bidi-font-style:
+  normal'>Witcher</i></span><i style='mso-bidi-font-style:normal'> 2</i>
+  detailing the problems and the solutions that we used. We talk about the
+  shaders that we used, the budgets that we set for our artists, the
+  specialties of the lighting of characters especially in cutscenes and finally
+  the animations and mimics that make those characters really believable. <o:p></o:p></span></span></p>
+  <p class=MsoNormal style='text-align:justify'><span style='mso-bookmark:syllabus'><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'><o:p>&nbsp;</o:p></span></span></p>
+  <p class=MsoNormal style='text-align:justify'><span style='mso-bookmark:syllabus'><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'>We briefly talk about the differences between the PC and Xbox
+  360 in terms of our characters both from the rendering and the animation
+  point of view, the challenges of making this really complex system run on a
+  much more constrained platform. In the main part of the talk we present our
+  new system that utilizes DX11 and Forward+ rendering to achieve much better
+  results. We talk specifically about hair simulation and rendering, skin
+  shading with a completely revised mimics animation system. We share details
+  about how the animations get from our motion capture studio into the game and
+  how we create the animations for monsters and animals. Furthermore we talk
+  about the difficulties of creating a consistent lighting and environment
+  system with so many features created specifically for characters.<o:p></o:p></span></span></p>
+  <p class=MsoNormal style='text-align:justify'><span style='mso-bookmark:syllabus'><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'><br>
+  At the end of the talk we provide some ideas for further development of these
+  features.<o:p></o:p></span></span></p>
+  <span style='mso-bookmark:syllabus'></span>
+  <p class=MsoNormal style='text-align:justify'><span style='mso-bookmark:syllabus'><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'><o:p>&nbsp;</o:p></span></span></p>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+ </tr>
+ <tr style='mso-yfti-irow:1'>
+  <td width=404 valign=top style='width:303.3pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 align=right style='margin-right:.5in;text-align:right'><span
+  style='mso-bookmark:syllabus'><i style='mso-bidi-font-style:normal'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'>Presenters</span></i></span><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'>:<o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+  <td width=742 valign=top style='width:556.7pt;padding:0in 5.4pt 0in 5.4pt'>
+  <p style='margin:0in;margin-bottom:.0001pt'><span style='mso-bookmark:syllabus'><span
+  class=SpellE><span style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-hansi-theme-font:minor-latin;color:black;mso-bidi-font-weight:
+  bold'>Balázs</span></span></span><span style='mso-bookmark:syllabus'><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-hansi-theme-font:minor-latin;color:black;mso-bidi-font-weight:bold'> <span
+  class=SpellE>Török</span> (CD <span class=SpellE>Projekt</span> RED ),
+  Krzysztof <span class=SpellE>Krzyscin</span> (CD <span class=SpellE>Projekt</span>
+  RED)<o:p></o:p></span></span></p>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+ </tr>
+ <tr style='mso-yfti-irow:2'>
+  <td width=404 valign=top style='width:303.3pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 align=right style='margin-right:.5in;text-align:right'><span
+  style='mso-bookmark:syllabus'><i style='mso-bidi-font-style:normal'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'>Bio</span></i></span><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'>: <o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+  <td width=742 valign=top style='width:556.7pt;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='text-align:justify'><span style='mso-bookmark:syllabus'><span
+  class=SpellE><i style='mso-bidi-font-style:normal'><span style='font-family:
+  "Calibri","sans-serif";mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  mso-bidi-font-weight:bold'>Balázs</span></i></span></span><span
+  style='mso-bookmark:syllabus'><i style='mso-bidi-font-style:normal'><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;mso-bidi-font-weight:bold'> <span class=SpellE>Török</span>,</span></i></span><span
+  style='mso-bookmark:syllabus'><i style='mso-bidi-font-style:normal'><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'> </span></i></span><span style='mso-bookmark:syllabus'><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'>Lead Engine Programmer. Over 5 years of experience in the games
+  industry. Started as a junior in <span class=SpellE>Eidos</span> Hungary, on
+  the <span class=SpellE>Battlestations</span>: Pacific project where he
+  quickly proved himself to be valuable member of the team. Then went to
+  Digital Reality where he became a senior while building a data driven
+  multithreaded render engine that supported <span class=SpellE>SkyDrift</span>
+  and Bang <span class=SpellE>Bang</span> Racing. He started working in CD <span
+  class=SpellE>Projekt</span> RED after the <span class=SpellE>Witcher</span> 2
+  PC release, as an Xbox 360 specialist, and took his part from the <span
+  class=SpellE>Witcher</span> 1 MAC version also. Right now works as lead of
+  the newly formed engine team where he defines the future of the engine that
+  was used to make one of the best looking games of the current generation.<i
+  style='mso-bidi-font-style:normal'><o:p></o:p></i></span></span></p>
+  <p class=MsoNormal style='text-align:justify'><span style='mso-bookmark:syllabus'><i
+  style='mso-bidi-font-style:normal'><span style='font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+  Calibri;mso-bidi-theme-font:minor-latin'><br>
+  <span style='mso-bidi-font-weight:bold'>Krzysztof <span class=SpellE>Krzyscin</span></span></span></i></span><span
+  style='mso-bookmark:syllabus'><span style='font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+  Calibri;mso-bidi-theme-font:minor-latin'>, Lead Technical Artist. Krzysztof
+  started his development adventure with small indie games, worked also on the
+  first <span class=SpellE>Witcher</span> and on a few unannounced Star Wars
+  universe games. He works at CD <span class=SpellE>Projekt</span> RED since
+  2009, started as Environmental Artist, and right now he is in charge of all
+  technical matters covering all projects. Krzysztof specializes in new tools,
+  R&amp;D, optimizations and simulations. <o:p></o:p></span></span></p>
+  <span style='mso-bookmark:syllabus'></span>
+  <h2 style='margin-right:.5in;text-align:justify'><span style='mso-bookmark:
+  syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'><o:p>&nbsp;</o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+ </tr>
+ <tr style='mso-yfti-irow:3;mso-yfti-lastrow:yes'>
+  <td width=404 valign=top style='width:303.3pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 align=right style='margin-right:.5in;text-align:right'><span
+  style='mso-bookmark:syllabus'><i style='mso-bidi-font-style:normal'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'>Materials</span></i></span><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'>: <br>
+  (<i style='mso-bidi-font-style:normal'>Updated August 11<sup>th</sup>, 2013</i>)<o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+  <td width=742 valign=top style='width:556.7pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 style='margin-right:.5in'><span style='mso-bookmark:syllabus'></span><a
+  href="ppt_Sig2013_CDPR_Characters_v10.ppt"><span style='mso-bookmark:syllabus'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'>PowerPoint Slides (26 MB)</span></span><span
+  style='mso-bookmark:syllabus'></span></a><span style='mso-bookmark:syllabus'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'><o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+ </tr>
+</table>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><span style='mso-fareast-font-family:
+"Times New Roman"'><o:p>&nbsp;</o:p></span></span></p>
+
+<div class=MsoNormal align=center style='text-align:center'><span
+style='mso-bookmark:syllabus'><span style='mso-fareast-font-family:"Times New Roman"'>
+
+<hr size=2 width="100%" noshade style='color:#A0A0A0' align=center>
+
+</span></span></div>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><span style='mso-fareast-font-family:
+"Times New Roman"'><o:p>&nbsp;</o:p></span></span></p>
+
+<h2 style='margin-top:5.0pt;margin-right:.5in;margin-bottom:5.0pt;margin-left:
+.5in'><span style='mso-bookmark:syllabus'><span style='font-family:"Arial","sans-serif";
+background:white'>OCEANS ON A SHOESTRING: SHAPE REPRESENTATION, MESHING AND
+SHADING<o:p></o:p></span></span></h2>
+
+<table class=MsoTableGrid border=0 cellspacing=0 cellpadding=0
+ style='border-collapse:collapse;border:none;mso-yfti-tbllook:1184;mso-padding-alt:
+ 0in 5.4pt 0in 5.4pt;mso-border-insideh:none;mso-border-insidev:none'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes'>
+  <td width=428 valign=top style='width:321.3pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 align=right style='margin-right:.5in;text-align:right'><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold;mso-no-proof:yes'><!--[if gte vml 1]><v:shape
+   id="Picture_x0020_19" o:spid="_x0000_i1034" type="#_x0000_t75" style='width:225.75pt;
+   height:126.75pt;visibility:visible;mso-wrap-style:square'>
+   <v:imagedata src="index_files/image011.png" o:title=""/>
+  </v:shape><![endif]--><![if !vml]><img border=0 width=301 height=169
+  src="index_files/image012.jpg" v:shapes="Picture_x0020_19"><![endif]></span></span><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'><o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+  <td width=742 valign=top style='width:556.2pt;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='text-align:justify'><span style='mso-bookmark:syllabus'><i
+  style='mso-bidi-font-style:normal'><span style='font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'>Abstract</span></i></span><span style='mso-bookmark:syllabus'><b
+  style='mso-bidi-font-weight:normal'><span style='font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'>: </span></b></span><span style='mso-bookmark:syllabus'><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'>This talk will cover the current state of the art and introduce
+  new techniques for ocean rendering. It will start by comparing some different
+  shape representations. A number of simple improvements to existing
+  representations will be presented, and then a new procedural representation
+  will be described that allows efficient height queries. Next, techniques for
+  meshing will be discussed, and a new 'Pinned Grid' meshing technique will be
+  described that significantly reduces aliasing. Finally, our experiences with
+  surface shading will be described and our final shipping ocean shader will be
+  presented.<o:p></o:p></span></span></p>
+  <span style='mso-bookmark:syllabus'></span>
+  <h2 style='margin-right:.5in;text-align:justify'><span style='mso-bookmark:
+  syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'><o:p>&nbsp;</o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+ </tr>
+ <tr style='mso-yfti-irow:1'>
+  <td width=428 valign=top style='width:321.3pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 align=right style='margin-right:.5in;text-align:right'><span
+  style='mso-bookmark:syllabus'><i style='mso-bidi-font-style:normal'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'>Presenter</span></i></span><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'>:<o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+  <td width=742 valign=top style='width:556.2pt;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal><span style='mso-bookmark:syllabus'><span class=SpellE><span
+  style='mso-bidi-font-size:11.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'>Huw</span></span></span><span style='mso-bookmark:syllabus'><span
+  style='mso-bidi-font-size:11.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'> Bowles (Studio Gobo)</span></span><span style='mso-bookmark:
+  syllabus'><b style='mso-bidi-font-weight:normal'><span style='font-family:
+  "Calibri","sans-serif";mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+  "Times New Roman";mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;
+  mso-bidi-theme-font:minor-latin'><br style='mso-special-character:line-break'>
+  <![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
+  <![endif]></span></b></span><span style='mso-bookmark:syllabus'><span
+  style='mso-bidi-font-size:11.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'><o:p></o:p></span></span></p>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+ </tr>
+ <tr style='mso-yfti-irow:2'>
+  <td width=428 valign=top style='width:321.3pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 align=right style='margin-right:.5in;text-align:right'><span
+  style='mso-bookmark:syllabus'><i style='mso-bidi-font-style:normal'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'>Bio</span></i></span><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'>: <o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+  <td width=742 valign=top style='width:556.2pt;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='text-align:justify'><span style='mso-bookmark:syllabus'><span
+  class=SpellE><i><span style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;
+  mso-bidi-theme-font:minor-latin'>Huw</span></i></span></span><span
+  style='mso-bookmark:syllabus'><i><span style='font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+  Calibri;mso-bidi-theme-font:minor-latin'> Bowles </span></i></span><span
+  style='mso-bookmark:syllabus'><span style='font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+  Calibri;mso-bidi-theme-font:minor-latin'>is a graphics developer and
+  researcher at Studio Gobo, a boutique developer in Brighton/UK. He has
+  previously worked for Disney Research and did applied real-time rendering
+  research at Black Rock Studio/Disney Interactive Studios.<i style='mso-bidi-font-style:
+  normal'><o:p></o:p></i></span></span></p>
+  <span style='mso-bookmark:syllabus'></span>
+  <p class=MsoNormal style='text-align:justify'><span style='mso-bookmark:syllabus'><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'><o:p>&nbsp;</o:p></span></span></p>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+ </tr>
+ <tr style='mso-yfti-irow:3;mso-yfti-lastrow:yes'>
+  <td width=428 valign=top style='width:321.3pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 align=right style='margin-right:.5in;text-align:right'><span
+  style='mso-bookmark:syllabus'><i style='mso-bidi-font-style:normal'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'>Materials</span></i></span><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'>: <o:p></o:p></span></span></h2>
+  <h2 align=right style='margin-right:.5in;text-align:right'><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'>(<i
+  style='mso-bidi-font-style:normal'>Updated August 11<sup>th</sup>, 2013</i>)<br
+  style='mso-special-character:line-break'>
+  <![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
+  <![endif]><o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+  <td width=742 valign=top style='width:556.2pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 style='margin-right:.5in;text-align:justify'><span style='mso-bookmark:
+  syllabus'></span><a href="OceanShoestring_SIGGRAPH2013_Online.pptx"><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'>PowerPoint Slides (248
+  MB)</span></span><span style='mso-bookmark:syllabus'></span></a><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'><o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+ </tr>
+</table>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><span style='mso-fareast-font-family:
+"Times New Roman"'><o:p>&nbsp;</o:p></span></span></p>
+
+<div class=MsoNormal align=center style='text-align:center'><span
+style='mso-bookmark:syllabus'><span style='mso-fareast-font-family:"Times New Roman"'>
+
+<hr size=2 width="100%" noshade style='color:#A0A0A0' align=center>
+
+</span></span></div>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><span style='mso-fareast-font-family:
+"Times New Roman"'><o:p>&nbsp;</o:p></span></span></p>
+
+<h2><span style='mso-bookmark:syllabus'><span style='font-family:"Calibri","sans-serif";
+mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+Calibri;mso-bidi-theme-font:minor-latin'>GRAPHICS GEMS FROM <i
+style='mso-bidi-font-style:normal'>CRYENGINE 3</i><o:p></o:p></span></span></h2>
+
+<table class=MsoTableGrid border=0 cellspacing=0 cellpadding=0
+ style='border-collapse:collapse;border:none;mso-yfti-tbllook:1184;mso-padding-alt:
+ 0in 5.4pt 0in 5.4pt;mso-border-insideh:none;mso-border-insidev:none'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes'>
+  <td width=428 valign=top style='width:321.3pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 align=right style='margin-right:.5in;text-align:right'><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold;mso-no-proof:yes'><!--[if gte vml 1]><v:shape
+   id="Picture_x0020_20" o:spid="_x0000_i1033" type="#_x0000_t75" style='width:264.75pt;
+   height:149.25pt;visibility:visible;mso-wrap-style:square'>
+   <v:imagedata src="index_files/image013.jpg" o:title=""/>
+  </v:shape><![endif]--><![if !vml]><img border=0 width=353 height=199
+  src="index_files/image014.jpg" v:shapes="Picture_x0020_20"><![endif]></span></span><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'><o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+  <td width=741 valign=top style='width:555.4pt;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='text-align:justify'><span style='mso-bookmark:syllabus'><i
+  style='mso-bidi-font-style:normal'><span style='font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'>Abstract</span></i></span><span style='mso-bookmark:syllabus'><b
+  style='mso-bidi-font-weight:normal'><span style='font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'>: </span></b></span><span style='mso-bookmark:syllabus'><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'>This lecture will cover rendering topics related to <span
+  class=SpellE>Crytek’s</span> latest engine iteration, the technology which
+  powers titles such as <span class=SpellE>Ryse</span>, <span class=SpellE>Warface</span>,
+  and <span class=SpellE>Crysis</span> 3. Among covered topics, the speaker
+  will present SMAA 1TX: an update featuring a robust and simple temporal
+  antialising component; performant and physically-plausible camera related
+  post-processing techniques such as motion blur and depth of field will also
+  be covered.</span></span><span style='mso-bookmark:syllabus'><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:minor-latin;
+  mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin'><o:p></o:p></span></span></p>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+ </tr>
+ <tr style='mso-yfti-irow:1'>
+  <td width=428 valign=top style='width:321.3pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 align=right style='margin-right:.5in;text-align:right'><span
+  style='mso-bookmark:syllabus'><i style='mso-bidi-font-style:normal'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'>Presenter</span></i></span><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'>:<o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+  <td width=741 valign=top style='width:555.4pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 style='margin-right:.5in'><span style='mso-bookmark:syllabus'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'>Tiago Sousa (<span
+  class=SpellE>Crytek</span>)<o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+ </tr>
+ <tr style='mso-yfti-irow:2'>
+  <td width=428 valign=top style='width:321.3pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 align=right style='margin-right:.5in;text-align:right'><span
+  style='mso-bookmark:syllabus'><i style='mso-bidi-font-style:normal'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'>Bio</span></i></span><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'>: <o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+  <td width=741 valign=top style='width:555.4pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 style='margin-top:0in;margin-right:0in;margin-bottom:4.0pt;margin-left:
+  0in;text-align:justify'><span style='mso-bookmark:syllabus'><i><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";background:white;
+  font-weight:normal'>Tiago Sousa </span></i></span><span style='white-space:
+  pre-wrap'><span style='mso-bookmark:syllabus'><span style='font-size:12.0pt;
+  font-family:"Calibri","sans-serif";background:white;font-weight:normal'>is <span
+  class=SpellE>Crytek's</span> R&amp;D Principal Graphics Engineer, where he
+  has worked for over a decade on all engine versions, shipped game titles such
+  as Far Cry, <span class=SpellE>Crysis</span> 1 (PC + Consoles), <span
+  class=SpellE>Crysis</span> 2, and <span class=SpellE>Crysis</span> 3. He has
+  also given a helping hand to ongoing projects such as <span class=SpellE>Warface</span>,
+  <span class=SpellE>Ryse</span>, and other undisclosed projects. You can
+  follow him on twitter @<span class=SpellE>Crytek_Tiago</span></span></span></span><span
+  style='mso-bookmark:syllabus'><span style='font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:
+  Calibri;mso-bidi-theme-font:minor-latin'><o:p></o:p></span></span></h2>
+  <span style='mso-bookmark:syllabus'></span>
+  <p class=MsoNormal style='text-align:justify'><span style='mso-bookmark:syllabus'><span
+  style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin'><o:p>&nbsp;</o:p></span></span></p>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+ </tr>
+ <tr style='mso-yfti-irow:3;mso-yfti-lastrow:yes'>
+  <td width=428 valign=top style='width:321.3pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 align=right style='margin-right:.5in;text-align:right'><span
+  style='mso-bookmark:syllabus'><i style='mso-bidi-font-style:normal'><span
+  style='font-size:12.0pt;font-family:"Calibri","sans-serif";mso-ascii-theme-font:
+  minor-latin;mso-fareast-font-family:"Times New Roman";mso-hansi-theme-font:
+  minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  font-weight:normal;mso-bidi-font-weight:bold'>Materials</span></i></span><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'>: <o:p></o:p></span></span></h2>
+  <h2 align=right style='margin-right:.5in;text-align:right'><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'>(<i
+  style='mso-bidi-font-style:normal'>Updated August 11<sup>th</sup>, 2013</i>)<o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+  <td width=741 valign=top style='width:555.4pt;padding:0in 5.4pt 0in 5.4pt'>
+  <h2 style='margin-right:.5in;text-align:justify'><span style='mso-bookmark:
+  syllabus'></span><a href="Sousa_Graphics_Gems_CryENGINE3.pptx"><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'>PowerPoint Slides (32
+  MB)</span></span><span style='mso-bookmark:syllabus'></span></a><span
+  style='mso-bookmark:syllabus'><span style='font-size:12.0pt;font-family:"Calibri","sans-serif";
+  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:"Times New Roman";
+  mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+  minor-latin;font-weight:normal;mso-bidi-font-weight:bold'><o:p></o:p></span></span></h2>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+ </tr>
+</table>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><span style='mso-fareast-font-family:
+"Times New Roman"'><o:p>&nbsp;</o:p></span></span></p>
+
+<p class=MsoNormal style='text-align:justify'><span style='mso-bookmark:syllabus'><span
+style='font-family:"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;
+mso-hansi-theme-font:minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:
+minor-latin'><o:p>&nbsp;</o:p></span></span></p>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><span style='font-family:
+"Calibri","sans-serif";color:black'><o:p>&nbsp;</o:p></span></span></p>
+
+<table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0
+ style='border-collapse:collapse;border:none;mso-border-alt:solid windowtext .5pt;
+ mso-yfti-tbllook:1184;mso-padding-alt:0in 5.4pt 0in 5.4pt;mso-border-insideh:
+ none;mso-border-insidev:none'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes;mso-yfti-lastrow:yes;
+  height:4.9pt'>
+  <td width=71 valign=top style='width:53.1pt;border:solid windowtext 1.0pt;
+  border-right:none;mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:
+  solid windowtext .5pt;mso-border-bottom-alt:solid windowtext .5pt;padding:
+  0in 5.4pt 0in 5.4pt;height:4.9pt'>
+  <p class=MsoNormal><span style='mso-bookmark:syllabus'><span
+  style='mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin'>Contact:</span></span><span
+  style='mso-bookmark:syllabus'><span style='font-size:6.0pt;mso-bidi-font-size:
+  12.0pt;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin'> </span></span><span
+  style='mso-bookmark:syllabus'><span style='mso-bidi-font-family:Calibri;
+  mso-bidi-theme-font:minor-latin'><o:p></o:p></span></span></p>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+  <td width=737 valign=top style='width:552.75pt;border:solid windowtext 1.0pt;
+  border-left:none;mso-border-top-alt:solid windowtext .5pt;mso-border-bottom-alt:
+  solid windowtext .5pt;mso-border-right-alt:solid windowtext .5pt;padding:
+  0in 5.4pt 0in 5.4pt;height:4.9pt'>
+  <p class=MsoNormal><span style='mso-bookmark:syllabus'><span
+  style='mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin;
+  mso-no-proof:yes'><!--[if gte vml 1]><v:shape id="Picture_x0020_1" o:spid="_x0000_i1032"
+   type="#_x0000_t75" style='width:175.5pt;height:17.25pt;visibility:visible;
+   mso-wrap-style:square'>
+   <v:imagedata src="index_files/image015.jpg" o:title=""/>
+  </v:shape><![endif]--><![if !vml]><img border=0 width=234 height=23
+  src="index_files/image016.jpg" v:shapes="Picture_x0020_1"><![endif]></span></span><span
+  style='mso-bookmark:syllabus'><span style='font-size:2.0pt;mso-bidi-font-size:
+  12.0pt;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin'><o:p></o:p></span></span></p>
+  </td>
+  <span style='mso-bookmark:syllabus'></span>
+ </tr>
+</table>
+
+<p class=MsoNormal><span style='mso-bookmark:syllabus'><span style='font-family:
+"Calibri","sans-serif";mso-ascii-theme-font:minor-latin;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin'><o:p>&nbsp;</o:p></span></span></p>
+
+<span style='mso-bookmark:syllabus'></span>
+
+<p class=MsoNormal><span style='mso-fareast-font-family:"Times New Roman"'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal><span style='mso-fareast-font-family:"Times New Roman"'><o:p>&nbsp;</o:p></span></p>
+
+</div>
+
+</body>
+
+</html>
